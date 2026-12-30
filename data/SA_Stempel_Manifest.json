@@ -1,0 +1,3389 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json",
+ "type": "Manifest",
+ "label": {
+  "de": [
+   "Stempelabdrucke im Archiv der Sing-Akademie zu Berlin"
+  ]
+ },
+ "summary": {
+  "de": [
+   "27 Abdrucke von 15 Stempelformen auf 23 Seiten. Bilder: Bildserver der Staatsbibliothek zu Berlin (IIIF). Rahmen und Beschreibungen: Maria Bogdanovich."
+  ]
+ },
+ "requiredStatement": {
+  "label": {
+   "de": [
+    "Digitalisate"
+   ]
+  },
+  "value": {
+   "de": [
+    "Staatsbibliothek zu Berlin – Preußischer Kulturbesitz"
+   ]
+  }
+ },
+ "homepage": [
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/",
+   "type": "Text",
+   "label": {
+    "de": [
+     "Projektseite"
+    ]
+   },
+   "format": "text/html"
+  }
+ ],
+ "seeAlso": [
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Annotationen.jsonld",
+   "type": "Dataset",
+   "label": {
+    "de": [
+     "Annotationen (W3C Web Annotation)"
+    ]
+   },
+   "format": "application/ld+json"
+  }
+ ],
+ "behavior": [
+  "individuals"
+ ],
+ "items": [
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/1",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 3645, 1r [1]"
+    ]
+   },
+   "width": 2820,
+   "height": 4359,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Sing-Akademie (A); Levy, Sara"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 3645"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "1r [1]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN1677328738/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN1677328738/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/1/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/1/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/1",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/1677328738-0001/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2820,
+        "height": 4359,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/1677328738-0001",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/1/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/6415e543-b95b-4740-8de3-474ea623a315",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Sing-Akademie",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Sing-Akademie</b> – A: Harfe, „SING-AKADEMIE ZU BERLIN“</p><p>Stempelform: SA-A</p><p>Lesung: SING-AKADEMIE ZU BERLIN</p><p>Form: rund; Farbe: violett; Technik: Farbstempel; Motiv: Harfe; Größe: ca. 27.4 × 28.3 mm; Lage: oben rechts; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: im Katalog nicht erwähnt</p><p><a href=\"https://rism.online/sources/469364500\">RISM</a> · <a href=\"https://d-nb.info/gnd/2118215-2\">GND Besitzer</a> · <a href=\"https://d-nb.info/gnd/1140057324\">GND Stempel</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/1#xywh=1956,169,329,340"
+      },
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/b3d94efe-8cf4-440a-aab6-24ab697a1df1",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Levy, Sara",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Levy, Sara</b> – „SSLev“, Kursive mit verschlungenem Doppel-S, hochgestelltes i, Doppelkreis</p><p>Stempelform: LEVY</p><p>Lesung: SSLev</p><p>Form: rund; Farbe: blau; Technik: Farbstempel; Größe: ca. 28.3 × 29.3 mm; Lage: oben rechts; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: stimmt überein</p><p><a href=\"https://rism.online/sources/469364500\">RISM</a> · <a href=\"https://d-nb.info/gnd/124505937\">GND Besitzer</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/1#xywh=2285,319,340,351"
+      }
+     ]
+    }
+   ],
+   "rights": "http://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/2",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 330, [1]"
+    ]
+   },
+   "width": 2577,
+   "height": 3819,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Sing-Akademie (A); Kiew Archiv-Museum"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 330"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "[1]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN779447921/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN779447921/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/2/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/2/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/2",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/779447921-0001/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2577,
+        "height": 3819,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/779447921-0001",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/2/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/195de1ae-ddf7-4357-b9f9-497c7111f35d",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Sing-Akademie",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Sing-Akademie</b> – A: Harfe, „SING-AKADEMIE ZU BERLIN“</p><p>Stempelform: SA-A</p><p>Lesung: SING-AKADEMIE ZU BERLIN</p><p>Form: rund; Farbe: violett; Technik: Farbstempel; Motiv: Harfe; Größe: ca. 25.7 × 24.9 mm; Lage: oben Mitte; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: im Katalog nicht erwähnt</p><p><a href=\"https://rism.online/sources/469033000\">RISM</a> · <a href=\"https://d-nb.info/gnd/2118215-2\">GND Besitzer</a> · <a href=\"https://d-nb.info/gnd/1140057324\">GND Stempel</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/2#xywh=1128,807,298,288"
+      },
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/41854a4f-2e99-4933-b1b4-7b0600f9e184",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Kiew Archiv-Museum",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Kiew Archiv-Museum</b></p><p>Stempelform: KIEW-AM</p><p>Lesung: Державний комітет архівів України | Центральний державний архів-музей літератури і мистецтва України | Ідентифікаційний код 03494296 | 01025, м. Київ, вул. Володимирська, 22-а</p><p>Form: rechteckig; Farbe: blau; Technik: Farbstempel; Größe: ca. 60.3 × 27.4 mm; Lage: unten links; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: stimmt überein</p><p>Kommentar: &quot;Stempel Archiv-Museum Kiew.&quot;</p><p><a href=\"https://rism.online/sources/469033000\">RISM</a> · <a href=\"https://d-nb.info/gnd/10082385-3\">GND Besitzer</a> · <a href=\"https://d-nb.info/gnd/1140058126\">GND Stempel</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/2#xywh=313,3278,698,317"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/3",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 5127, III [3]"
+    ]
+   },
+   "width": 2526,
+   "height": 4134,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Sing-Akademie (B)"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 5127"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "III [3]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN766163857/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN766163857/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/3/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/3/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/3",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/766163857-0003/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2526,
+        "height": 4134,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/766163857-0003",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/3/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/04d6421a-ffd7-4e35-a942-8641e7233c14",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Sing-Akademie",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Sing-Akademie</b> – B: Lyra im Kranz, „SINGACADEMIE“</p><p>Stempelform: SA-B</p><p>Lesung: SINGACADEMIE</p><p>Form: rund; Farbe: schwarz; Technik: Farbstempel; Motiv: Lyra im Kranz; Größe: ca. 27.3 × 26.4 mm; Lage: unten Mitte; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: stimmt überein</p><p><a href=\"https://rism.online/sources/469512700\">RISM</a> · <a href=\"https://d-nb.info/gnd/2118215-2\">GND Besitzer</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/3#xywh=946,2829,328,317"
+      }
+     ]
+    }
+   ],
+   "rights": "http://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/4",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 167, III [3]"
+    ]
+   },
+   "width": 4103,
+   "height": 3351,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Sing-Akademie (B); Rungenhagens Vermächtnis (Sing-Akademie)"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 167"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "III [3]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN1927249597/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN1927249597/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/4/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/4/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/4",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/1927249597-0003/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 4103,
+        "height": 3351,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/1927249597-0003",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/4/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/a1a7aef9-82d9-42db-888a-09d1f21f1082",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Sing-Akademie",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Sing-Akademie</b> – B: Lyra im Kranz, „SINGACADEMIE“</p><p>Stempelform: SA-B</p><p>Lesung: SINGACADEMIE</p><p>Form: rund; Farbe: schwarz; Technik: Farbstempel; Motiv: Lyra im Kranz; Lage: Mitte; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: im Katalog nicht erwähnt</p><p><a href=\"https://rism.online/sources/469016700\">RISM</a> · <a href=\"https://d-nb.info/gnd/2118215-2\">GND Besitzer</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/4#xywh=2031,1425,280,280"
+      },
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/1cd54055-941f-48d9-bf8a-082c89e71e7a",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Rungenhagens Vermächtnis (Sing-Akademie)",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Rungenhagens Vermächtnis (Sing-Akademie)</b></p><p>Stempelform: RUNG</p><p>Lesung: RUNGENHAGEN&#x27;S VERMAECHTNISS AN DIE SING ACADEMIE</p><p>Form: rund; Farbe: schwarz; Technik: Farbstempel; Lage: Mitte; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: stimmt überein</p><p>Kommentar: Stempel &quot;Rungenhagen&#x27;s Vermaechtniss an die Sing-Academie&quot;.</p><p><a href=\"https://rism.online/sources/469016700\">RISM</a> · <a href=\"https://d-nb.info/gnd/116707801\">GND Besitzer</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/4#xywh=1739,1483,330,330"
+      }
+     ]
+    }
+   ],
+   "rights": "http://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/5",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 2039, 1r [1]"
+    ]
+   },
+   "width": 2749,
+   "height": 4390,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Levy, Sara"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 2039"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "1r [1]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN84574660X/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN84574660X/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/5/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/5/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/5",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/84574660X-0001/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2749,
+        "height": 4390,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/84574660X-0001",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/5/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/7dc9a468-e254-48ae-a925-390e2fcaff98",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Levy, Sara",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Levy, Sara</b> – „SSLev“, Kursive mit verschlungenem Doppel-S, hochgestelltes i, Doppelkreis</p><p>Stempelform: LEVY</p><p>Lesung: SSLev</p><p>Form: rund; Farbe: blau; Technik: Farbstempel; Größe: ca. 28.0 × 30.4 mm; Lage: oben rechts; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: stimmt überein</p><p>Kommentar: Beschaffungsquelle: Mit Besitzstempel &quot;S Levi&quot;.</p><p><a href=\"https://rism.online/sources/469203900\">RISM</a> · <a href=\"https://d-nb.info/gnd/124505937\">GND Besitzer</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/5#xywh=1948,552,326,354"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/6",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 3966, [1]"
+    ]
+   },
+   "width": 2930,
+   "height": 4459,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Schmidt, G. F."
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 3966"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "[1]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN1016191731/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN1016191731/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/6/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/6/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/6",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/1016191731-0001/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2930,
+        "height": 4459,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/1016191731-0001",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/6/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/ff73d51f-6b45-47fd-aff4-dbd421a95d4d",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Schmidt, G. F.",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Schmidt, G. F.</b> – Spiegelmonogramm im Doppelkreis</p><p>Stempelform: SCHM</p><p>Form: rund; Farbe: schwarz; Technik: Farbstempel; Größe: ca. 40.8 × 40.8 mm; Lage: unten links; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: stimmt überein</p><p>Kommentar: mit schwarzem Rundstempel versehen</p><p><a href=\"https://rism.online/sources/469396600\">RISM</a> · <a href=\"https://d-nb.info/gnd/104160802\">GND Besitzer</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/6#xywh=382,3645,496,496"
+      }
+     ]
+    }
+   ],
+   "rights": "http://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/7",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 4046 (9), 33r [67]"
+    ]
+   },
+   "width": 3108,
+   "height": 4656,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Schmidt, G. F."
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 4046 (9)"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "33r [67]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN855620366/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN855620366/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/7/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/7/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/7",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/855620366-0067/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3108,
+        "height": 4656,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/855620366-0067",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/7/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/4aa03d62-875d-49fe-b837-8b0046344675",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Schmidt, G. F.",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Schmidt, G. F.</b> – Spiegelmonogramm im Doppelkreis</p><p>Stempelform: SCHM</p><p>Form: rund; Farbe: schwarz; Technik: Farbstempel; Größe: ca. 35.7 × 36.7 mm; Lage: unten links; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: im Katalog nicht erwähnt</p><p>Kommentar: Monogrammstempel identisch mit SA 3966; Abdruck in RISM nicht verzeichnet</p><p><a href=\"https://rism.online/sources/469404609\">RISM</a> · <a href=\"https://d-nb.info/gnd/104160802\">GND Besitzer</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/7#xywh=607,3216,464,476"
+      }
+     ]
+    }
+   ],
+   "rights": "http://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/8",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 4046 (10), 37r [75]"
+    ]
+   },
+   "width": 2803,
+   "height": 4655,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Schmidt, G. F."
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 4046 (10)"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "37r [75]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN855620366/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN855620366/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/8/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/8/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/8",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/855620366-0075/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2803,
+        "height": 4655,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/855620366-0075",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/8/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/e0ad2a63-9482-413d-9b54-868f22920cb3",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Schmidt, G. F.",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Schmidt, G. F.</b> – Spiegelmonogramm im Doppelkreis</p><p>Stempelform: SCHM</p><p>Form: rund; Farbe: schwarz; Technik: Farbstempel; Größe: ca. 39.4 × 40.9 mm; Lage: unten links; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: teilweise</p><p>Kommentar: Monogrammstempel identisch mit SA 3966<br>Über dem Possessorvermerk auf dem Titelblatt ein schwarzer Rundstempel.<br>Besitzer und Monogramm im Katalog nicht angegeben.</p><p><a href=\"https://rism.online/sources/469404610\">RISM</a> · <a href=\"https://d-nb.info/gnd/104160802\">GND Besitzer</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/8#xywh=411,3221,488,506"
+      }
+     ]
+    }
+   ],
+   "rights": "http://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/9",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 4046 (13), 47r [95]"
+    ]
+   },
+   "width": 2887,
+   "height": 4452,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Schmidt, G. F."
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 4046 (13)"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "47r [95]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN855620366/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN855620366/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/9/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/9/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/9",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/855620366-0095/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2887,
+        "height": 4452,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/855620366-0095",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/9/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/8751a21b-333d-4e8e-9c14-56c476aa1679",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Schmidt, G. F.",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Schmidt, G. F.</b> – Spiegelmonogramm im Doppelkreis</p><p>Stempelform: SCHM</p><p>Form: rund; Farbe: schwarz; Technik: Farbstempel; Größe: ca. 39.0 × 43.3 mm; Lage: unten links; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: teilweise</p><p>Kommentar: Monogrammstempel identisch mit SA 3966<br>Neben dem Possessorvermerk auf dem Titelblatt ein schwarzer Rundstempel.<br>Besitzer und Monogramm im Katalog nicht angegeben.</p><p><a href=\"https://rism.online/sources/469404613\">RISM</a> · <a href=\"https://d-nb.info/gnd/104160802\">GND Besitzer</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/9#xywh=353,3440,467,518"
+      }
+     ]
+    }
+   ],
+   "rights": "http://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/10",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 4046 (15), 55r [111]"
+    ]
+   },
+   "width": 2948,
+   "height": 4539,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Schmidt, G. F."
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 4046 (15)"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "55r [111]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN855620366/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN855620366/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/10/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/10/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/10",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/855620366-0111/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2948,
+        "height": 4539,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/855620366-0111",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/10/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/d0c093ec-3e89-4dbe-aad2-ff1c4d9b8d2d",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Schmidt, G. F.",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Schmidt, G. F.</b> – Spiegelmonogramm im Doppelkreis</p><p>Stempelform: SCHM</p><p>Form: rund; Farbe: schwarz; Technik: Farbstempel; Größe: ca. 39.5 × 40.5 mm; Lage: Mitte; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: teilweise</p><p>Kommentar: Monogrammstempel identisch mit SA 3966<br>Auf dem Titelblatt oben und unten jeweils ein schwarzer Rundstempel.<br>Besitzer und Monogramm im Katalog nicht angegeben.</p><p><a href=\"https://rism.online/sources/469404615\">RISM</a> · <a href=\"https://d-nb.info/gnd/104160802\">GND Besitzer</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/10#xywh=754,2677,470,482"
+      }
+     ]
+    }
+   ],
+   "rights": "http://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/11",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 2635, 31r [65]"
+    ]
+   },
+   "width": 2994,
+   "height": 4585,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Wulff, Zippora"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 2635"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "31r [65]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN806870508/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN806870508/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/11/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/11/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/11",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/806870508-0065/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2994,
+        "height": 4585,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/806870508-0065",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/11/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/d14af6a9-c482-45f7-9eee-48ed410119f9",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Wulff, Zippora",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Wulff, Zippora</b></p><p>Stempelform: WULF</p><p>Lesung: ZWulff</p><p>Form: rund; Farbe: rot; Technik: Farbstempel; Größe: ca. 27.0 × 24.5 mm; Lage: oben Mitte; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: stimmt überein</p><p><a href=\"https://rism.online/sources/469263500\">RISM</a> · <a href=\"https://d-nb.info/gnd/1065846525\">GND Besitzer</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/11#xywh=1278,1057,322,293"
+      }
+     ]
+    }
+   ],
+   "rights": "http://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/12",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 4617, 1r [1]"
+    ]
+   },
+   "width": 4539,
+   "height": 2811,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Wulff, Zippora"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 4617"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "1r [1]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN832853755/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN832853755/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/12/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/12/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/12",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/832853755-0001/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 4539,
+        "height": 2811,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/832853755-0001",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/12/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/ab691186-247f-4c06-92dc-4b20dd268779",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Wulff, Zippora",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Wulff, Zippora</b></p><p>Stempelform: WULF</p><p>Lesung: ZWulff</p><p>Form: rund; Farbe: rot; Technik: Farbstempel; Größe: ca. 27.3 × 24.8 mm; Lage: oben rechts; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: stimmt überein</p><p><a href=\"https://rism.online/sources/469461700\">RISM</a> · <a href=\"https://d-nb.info/gnd/1065846525\">GND Besitzer</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/12#xywh=3009,364,326,296"
+      }
+     ]
+    }
+   ],
+   "rights": "http://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/13",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 2801, 3r [5]"
+    ]
+   },
+   "width": 2598,
+   "height": 4170,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Itzig, Daniel"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 2801"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "3r [5]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN798795433/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN798795433/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/13/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/13/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/13",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/798795433-0005/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2598,
+        "height": 4170,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/798795433-0005",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/13/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/d70bb83e-53e7-4180-b124-6c64dddf6fa5",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Itzig, Daniel",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Itzig, Daniel</b></p><p>Stempelform: ITZI</p><p>Lesung: D Itz.</p><p>Form: rund; Farbe: rotbraun; Technik: Farbstempel; Größe: ca. 27.4 × 27.0 mm; Lage: oben rechts; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: stimmt überein</p><p><a href=\"https://rism.online/sources/469280100\">RISM</a> · <a href=\"https://d-nb.info/gnd/117212822\">GND Besitzer</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/13#xywh=1749,449,325,320"
+      }
+     ]
+    }
+   ],
+   "rights": "http://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/14",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 2118, [1]"
+    ]
+   },
+   "width": 2620,
+   "height": 4178,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "unbekannt (rot-braun, drei Köpfe); Kiew Archiv-Museum"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 2118"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "[1]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN84362115X/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN84362115X/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/14/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/14/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/14",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/84362115X-0001/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2620,
+        "height": 4178,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/84362115X-0001",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/14/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/19564a23-8ce2-4c2d-b258-59bfdedd26be",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "unbekannt (rot-braun, drei Köpfe)",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>unbekannt (rot-braun, drei Köpfe)</b></p><p>Stempelform: KOEPFE</p><p>Form: rund; Farbe: rotbraun; Technik: Farbstempel; Motiv: drei Köpfe; Größe: ca. 27.7 × 29.6 mm; Lage: oben Mitte; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: stimmt überein</p><p>Kommentar: &quot;...einen rot-braunen Rundstempel (vermutlich drei Köpfe).&quot;</p><p><a href=\"https://rism.online/sources/469211800\">RISM</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/14#xywh=1074,637,315,337"
+      },
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/62347d70-c3ef-465a-bdc4-2f8f2b28dc52",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Kiew Archiv-Museum",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Kiew Archiv-Museum</b></p><p>Stempelform: KIEW-AM</p><p>Lesung: Державний комітет архівів України | Центральний державний архів-музей літератури і мистецтва України | Ідентифікаційний код 03494296 | 01025, м. Київ, вул. Володимирська, 22-а</p><p>Form: rechteckig; Farbe: blau; Technik: Farbstempel; Größe: ca. 61.1 × 30.3 mm; Lage: unten links; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: stimmt überein</p><p>Kommentar: &quot;Stempel Archiv-Museum Kiew.&quot;</p><p><a href=\"https://rism.online/sources/469211800\">RISM</a> · <a href=\"https://d-nb.info/gnd/10082385-3\">GND Besitzer</a> · <a href=\"https://d-nb.info/gnd/1140058126\">GND Stempel</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/14#xywh=508,3431,700,347"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/15",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 3060, [1]"
+    ]
+   },
+   "width": 2895,
+   "height": 4442,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Stempel „K“ (Besitzer unbekannt)"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 3060"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "[1]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN777446480/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN777446480/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/15/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/15/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/15",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/777446480-0001/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2895,
+        "height": 4442,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/777446480-0001",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/15/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/374186e5-b258-4672-97a1-085c519ebc26",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Stempel „K“ (Besitzer unbekannt)",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Stempel „K“ (Besitzer unbekannt)</b></p><p>Stempelform: K</p><p>Lesung: K</p><p>Form: sonstige; Farbe: schwarz; Technik: Farbstempel; Größe: ca. 9.0 × 10.4 mm; Lage: unten rechts; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: stimmt überein</p><p>Kommentar: [bottom down black stamp &quot;K&quot;]</p><p><a href=\"https://rism.online/sources/469306000\">RISM</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/15#xywh=2636,4126,108,125"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/16",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 2062, [2]"
+    ]
+   },
+   "width": 2712,
+   "height": 4482,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Kiew Konservatorium"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 2062"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "[2]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN843636262/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN843636262/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/16/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/16/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/16",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/843636262-0002/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2712,
+        "height": 4482,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/843636262-0002",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/16/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/0ba885ef-d93f-4f05-9495-0cf69080c0fb",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Kiew Konservatorium",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Kiew Konservatorium</b></p><p>Stempelform: KIEW-K</p><p>Lesung: Киевская ордена Ленина Госконсерватория | Библиотека | Инвент. №</p><p>Form: rechteckig; Farbe: violett; Technik: Farbstempel; Größe: ca. 57.5 × 27.8 mm; Lage: unten rechts; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: stimmt überein</p><p>Kommentar: &quot;Stempel Konservatorium Kiew&quot;</p><p><a href=\"https://rism.online/sources/469206200\">RISM</a> · <a href=\"https://d-nb.info/gnd/3008379-5\">GND Besitzer</a> · <a href=\"https://d-nb.info/gnd/114006097X\">GND Stempel</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/16#xywh=1651,3961,676,327"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/17",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 3749, 1r [1]"
+    ]
+   },
+   "width": 2784,
+   "height": 4561,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Kiew Konservatorium"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 3749"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "1r [1]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN844119547/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN844119547/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/17/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/17/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/17",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/844119547-0001/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2784,
+        "height": 4561,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/844119547-0001",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/17/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/cea75b3e-2504-40bd-b43c-9d8c833963f1",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Kiew Konservatorium",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Kiew Konservatorium</b></p><p>Stempelform: KIEW-K</p><p>Lesung: Киевская ордена Ленина Госконсерватория | Библиотека | Инвент. №</p><p>Form: rechteckig; Farbe: violett; Technik: Farbstempel; Größe: ca. 57.4 × 26.5 mm; Lage: unten rechts; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: stimmt überein</p><p>Kommentar: &quot;Stempel Konservatorium Kiew&quot;<br>Inventarnummer handschriftlich, noch nicht gelesen</p><p><a href=\"https://rism.online/sources/469374900\">RISM</a> · <a href=\"https://d-nb.info/gnd/3008379-5\">GND Besitzer</a> · <a href=\"https://d-nb.info/gnd/114006097X\">GND Stempel</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/17#xywh=1616,3776,694,321"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/18",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 2471, [1]"
+    ]
+   },
+   "width": 2582,
+   "height": 3703,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Nicolai, Friedrich (Sinfonie NICOLAJ)"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 2471"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "[1]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN776719424/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN776719424/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/18/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/18/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/18",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/776719424-0001/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2582,
+        "height": 3703,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/776719424-0001",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/18/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/2eb6dcb3-1de2-4fcd-81c8-a65abb245139",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Nicolai, Friedrich",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Nicolai, Friedrich</b> – Sinfonie: „FR. NICOLAJ | SINFONIE NO.“</p><p>Stempelform: NIC-SINF-J</p><p>Lesung: FR. NICOLAJ | SINFONIE NO. 4</p><p>Form: sonstige; Farbe: rot; Technik: Farbstempel; Größe: ca. 51.4 × 23.2 mm; Lage: unten rechts; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: stimmt überein</p><p>Kommentar: Beschaffungsquelle: Mit Besitzstempel &quot;FR NICOLAJ | SINFONIE NO. 4&quot;.</p><p><a href=\"https://rism.online/sources/469247100\">RISM</a> · <a href=\"https://d-nb.info/gnd/118587668\">GND Besitzer</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/18#xywh=1723,3273,568,256"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/19",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 2265, 5r [9]"
+    ]
+   },
+   "width": 2996,
+   "height": 4593,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Nicolai, Friedrich (Sinfonie NICOLAI)"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 2265"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "5r [9]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN1837946159/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN1837946159/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/19/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/19/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/19",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/1837946159-0009/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2996,
+        "height": 4593,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/1837946159-0009",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/19/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/88422477-e215-4bd0-868b-846fc543de2d",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Nicolai, Friedrich",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Nicolai, Friedrich</b> – Sinfonie: „FR. NICOLAI | SINFONIE NO.“</p><p>Stempelform: NIC-SINF-I</p><p>Lesung: FR. NICOLAI | SINFONIE NO. 37</p><p>Form: sonstige; Farbe: rotbraun; Technik: Farbstempel; Größe: ca. 46.7 × 15.9 mm; Lage: unten rechts; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: stimmt überein</p><p>Kommentar: Mit rotem Besitzstempel &quot;FR. NICOLAI | SINFONIE NO. 37&quot;</p><p><a href=\"https://rism.online/sources/469226500\">RISM</a> · <a href=\"https://d-nb.info/gnd/118587668\">GND Besitzer</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/19#xywh=2155,3725,552,188"
+      }
+     ]
+    }
+   ],
+   "rights": "http://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/20",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 3600, 1r [1]"
+    ]
+   },
+   "width": 2778,
+   "height": 4272,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Nicolai, Friedrich (Trio NICOLAI)"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 3600"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "1r [1]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN818114649/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN818114649/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/20/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/20/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/20",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/818114649-0001/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2778,
+        "height": 4272,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/818114649-0001",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/20/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/94dddac5-088b-4c06-9d1e-6fa86b4b731b",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Nicolai, Friedrich",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Nicolai, Friedrich</b> – Trio: „FR.NICOLAI TRIO NO“</p><p>Stempelform: NIC-TRIO-AI</p><p>Lesung: FR.NICOLAI TRIO NO 36</p><p>Form: sonstige; Farbe: rotbraun; Technik: Farbstempel; Größe: ca. 70.8 × 10.9 mm; Lage: unten Mitte; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: stimmt überein</p><p><a href=\"https://rism.online/sources/469360000\">RISM</a> · <a href=\"https://d-nb.info/gnd/118587668\">GND Besitzer</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/20#xywh=1333,3525,852,131"
+      }
+     ]
+    }
+   ],
+   "rights": "http://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/21",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 3624, 1r [1]"
+    ]
+   },
+   "width": 2674,
+   "height": 4000,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Nicolai, Friedrich (Trio NICOLAI)"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 3624"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "1r [1]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN833606093/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN833606093/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/21/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/21/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/21",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/833606093-0001/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2674,
+        "height": 4000,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/833606093-0001",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/21/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/81b351e5-8730-4088-87c3-e6d2efa92b77",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Nicolai, Friedrich",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Nicolai, Friedrich</b> – Trio: „FR.NICOLAI TRIO NO“</p><p>Stempelform: NIC-TRIO-AI</p><p>Lesung: FR.NICOLAI TRIO NO 20</p><p>Form: sonstige; Farbe: rotbraun; Technik: Farbstempel; Größe: ca. 76.4 × 15.0 mm; Lage: unten Mitte; Zustand: teilweise abgedruckt</p><p>Zuordnung: sicher; Katalog: stimmt überein</p><p><a href=\"https://rism.online/sources/469362400\">RISM</a> · <a href=\"https://d-nb.info/gnd/118587668\">GND Besitzer</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/21#xywh=1253,2886,859,169"
+      }
+     ]
+    }
+   ],
+   "rights": "http://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/22",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 3872, [1]"
+    ]
+   },
+   "width": 2695,
+   "height": 4255,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Nicolai, Friedrich (Trio NICOLIA)"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 3872"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "[1]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN846313987/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN846313987/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/22/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/22/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/22",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/846313987-0001/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2695,
+        "height": 4255,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/846313987-0001",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/22/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/626211b2-1a57-4378-8926-573b47679097",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Nicolai, Friedrich",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Nicolai, Friedrich</b> – Trio: „FR.NICOLIA TRIO NO“ (Druckfehler im Stempel)</p><p>Stempelform: NIC-TRIO-IA</p><p>Lesung: FR.NICOLIA TRIO NO 29</p><p>Form: sonstige; Farbe: rotbraun; Technik: Farbstempel; Größe: ca. 72.4 × 18.2 mm; Lage: unten rechts; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: stimmt überein</p><p>Kommentar: Druckfehler im Stempel „NICOLIA“<br>[stamp: &quot;FR.NICOLIA [!] TRIO NO 29&quot;]</p><p><a href=\"https://rism.online/sources/469387200\">RISM</a> · <a href=\"https://d-nb.info/gnd/118587668\">GND Besitzer</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/22#xywh=1589,3081,865,218"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/23",
+   "type": "Canvas",
+   "label": {
+    "de": [
+     "SA 3850, 2r [1]"
+    ]
+   },
+   "width": 2979,
+   "height": 4217,
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Stempel"
+      ]
+     },
+     "value": {
+      "de": [
+       "Nicolai, Friedrich (Trio NICOLIA)"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Signatur"
+      ]
+     },
+     "value": {
+      "de": [
+       "SA 3850"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Seite"
+      ]
+     },
+     "value": {
+      "de": [
+       "2r [1]"
+      ]
+     }
+    },
+    {
+     "label": {
+      "de": [
+       "Digitalisat"
+      ]
+     },
+     "value": {
+      "de": [
+       "<a href=\"https://content.staatsbibliothek-berlin.de/dc/PPN780476093/manifest\">IIIF-Manifest der Staatsbibliothek</a>"
+      ]
+     }
+    }
+   ],
+   "partOf": [
+    {
+     "id": "https://content.staatsbibliothek-berlin.de/dc/PPN780476093/manifest",
+     "type": "Manifest"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/23/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/23/seite/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/23",
+       "body": {
+        "id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/780476093-0001/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2979,
+        "height": 4217,
+        "service": [
+         {
+          "@id": "https://ngcs-chula.staatsbibliothek-berlin.de/dc/780476093-0001",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/23/stempel",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/annotation/1a60bfd1-2336-44c9-88c5-d953e7be2f9e",
+       "type": "Annotation",
+       "motivation": "commenting",
+       "created": "2026-12-26",
+       "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "purpose": "tagging",
+         "value": "Nicolai, Friedrich",
+         "language": "de"
+        },
+        {
+         "type": "TextualBody",
+         "value": "<p><b>Nicolai, Friedrich</b> – Trio: „FR.NICOLIA TRIO NO“ (Druckfehler im Stempel)</p><p>Stempelform: NIC-TRIO-IA</p><p>Lesung: FR.NICOLIA TRIO NO 26</p><p>Form: sonstige; Farbe: rotbraun; Technik: Farbstempel; Größe: ca. 73.6 × 13.6 mm; Lage: unten rechts; Zustand: vollständig</p><p>Zuordnung: sicher; Katalog: teilweise</p><p>Kommentar: Druckfehler im Stempel „NICOLIA“; RISM normalisiert hier zu „NICOLAI“<br> [stamp: &quot;FR. NICOLAI TRIO NO 26&quot;]</p><p><a href=\"https://rism.online/sources/469385000\">RISM</a> · <a href=\"https://d-nb.info/gnd/118587668\">GND Besitzer</a></p>",
+         "format": "text/html",
+         "language": "de"
+        }
+       ],
+       "target": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/23#xywh=1645,3323,879,162"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "structures": [
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/range/SA-A",
+   "type": "Range",
+   "label": {
+    "de": [
+     "Sing-Akademie – A (2)"
+    ]
+   },
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/1",
+     "type": "Canvas"
+    },
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/2",
+     "type": "Canvas"
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/range/SA-B",
+   "type": "Range",
+   "label": {
+    "de": [
+     "Sing-Akademie – B (2)"
+    ]
+   },
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/3",
+     "type": "Canvas"
+    },
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/4",
+     "type": "Canvas"
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/range/RUNG",
+   "type": "Range",
+   "label": {
+    "de": [
+     "Rungenhagens Vermächtnis (Sing-Akademie) (1)"
+    ]
+   },
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/4",
+     "type": "Canvas"
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/range/LEVY",
+   "type": "Range",
+   "label": {
+    "de": [
+     "Levy, Sara (2)"
+    ]
+   },
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/5",
+     "type": "Canvas"
+    },
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/1",
+     "type": "Canvas"
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/range/SCHM",
+   "type": "Range",
+   "label": {
+    "de": [
+     "Schmidt, G. F. (5)"
+    ]
+   },
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/6",
+     "type": "Canvas"
+    },
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/7",
+     "type": "Canvas"
+    },
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/8",
+     "type": "Canvas"
+    },
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/9",
+     "type": "Canvas"
+    },
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/10",
+     "type": "Canvas"
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/range/WULF",
+   "type": "Range",
+   "label": {
+    "de": [
+     "Wulff, Zippora (2)"
+    ]
+   },
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/11",
+     "type": "Canvas"
+    },
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/12",
+     "type": "Canvas"
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/range/ITZI",
+   "type": "Range",
+   "label": {
+    "de": [
+     "Itzig, Daniel (1)"
+    ]
+   },
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/13",
+     "type": "Canvas"
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/range/KOEPFE",
+   "type": "Range",
+   "label": {
+    "de": [
+     "unbekannt (rot-braun, drei Köpfe) (1)"
+    ]
+   },
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/14",
+     "type": "Canvas"
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/range/K",
+   "type": "Range",
+   "label": {
+    "de": [
+     "Stempel „K“ (Besitzer unbekannt) (1)"
+    ]
+   },
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/15",
+     "type": "Canvas"
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/range/KIEW-AM",
+   "type": "Range",
+   "label": {
+    "de": [
+     "Kiew Archiv-Museum (2)"
+    ]
+   },
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/2",
+     "type": "Canvas"
+    },
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/14",
+     "type": "Canvas"
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/range/KIEW-K",
+   "type": "Range",
+   "label": {
+    "de": [
+     "Kiew Konservatorium (2)"
+    ]
+   },
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/16",
+     "type": "Canvas"
+    },
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/17",
+     "type": "Canvas"
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/range/NIC-SINF-J",
+   "type": "Range",
+   "label": {
+    "de": [
+     "Nicolai, Friedrich – Sinfonie NICOLAJ (1)"
+    ]
+   },
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/18",
+     "type": "Canvas"
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/range/NIC-SINF-I",
+   "type": "Range",
+   "label": {
+    "de": [
+     "Nicolai, Friedrich – Sinfonie NICOLAI (1)"
+    ]
+   },
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/19",
+     "type": "Canvas"
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/range/NIC-TRIO-AI",
+   "type": "Range",
+   "label": {
+    "de": [
+     "Nicolai, Friedrich – Trio NICOLAI (2)"
+    ]
+   },
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/20",
+     "type": "Canvas"
+    },
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/21",
+     "type": "Canvas"
+    }
+   ]
+  },
+  {
+   "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/range/NIC-TRIO-IA",
+   "type": "Range",
+   "label": {
+    "de": [
+     "Nicolai, Friedrich – Trio NICOLIA (2)"
+    ]
+   },
+   "items": [
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/22",
+     "type": "Canvas"
+    },
+    {
+     "id": "https://mariabogdanovichberlin.github.io/sa-stempel/data/SA_Stempel_Manifest.json/canvas/23",
+     "type": "Canvas"
+    }
+   ]
+  }
+ ]
+}
