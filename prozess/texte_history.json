@@ -1,0 +1,314 @@
+[
+  {
+    "op": "core/column-reorder",
+    "columnNames": [
+      "rism_id",
+      "Gruppe",
+      "Signatur_DBsa",
+      "100$a",
+      "245$a",
+      "260$c_Material",
+      "300$c",
+      "300$c_Material",
+      "500$a",
+      "500$a_Material",
+      "541$a",
+      "561$a",
+      "563$a",
+      "563$a_Material",
+      "592$a",
+      "592$a_Material",
+      "593$a",
+      "593$a_Material",
+      "691$a",
+      "691$n",
+      "700$0",
+      "700$0_Material",
+      "700$4",
+      "700$4_Material",
+      "700$a",
+      "700$a_Material",
+      "700$j",
+      "700$j_Material",
+      "710$0",
+      "710$0_Material",
+      "710$4",
+      "710$4_Material",
+      "710$a",
+      "710$a_Material",
+      "852$c",
+      "852$d",
+      "856$u",
+      "856$x"
+    ],
+    "description": "Reorder columns"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "563$a",
+    "expression": "grel:(forNonBlank(cells[\"563$a\"].value, v, v, \"\") + \" \" + forNonBlank(cells[\"563$a_Material\"].value, v, v, \"\")).trim()",
+    "onError": "set-to-blank",
+    "newColumnName": "Einband",
+    "columnInsertIndex": 14,
+    "description": "Create column Einband at index 14 based on column 563$a using expression grel:(forNonBlank(cells[\"563$a\"].value, v, v, \"\") + \" \" + forNonBlank(cells[\"563$a_Material\"].value, v, v, \"\")).trim()"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "500$a",
+    "newColumnName": "Anmerkungen",
+    "description": "Rename column 500$a to Anmerkungen"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Anmerkungen",
+    "newColumnName": "500$a",
+    "description": "Rename column Anmerkungen to 500$a"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "500$a",
+    "expression": "grel:(forNonBlank(cells[\"500$a\"].value,v,v,\"\") + \" || \" + forNonBlank(cells[\"500$a_Material\"].value,v,v,\"\") + \" || \" + forNonBlank(cells[\"541$a\"].value,v,v,\"\") + \" || \" + forNonBlank(cells[\"561$a\"].value,v,v,\"\")).replace(/( \\|\\| )+/, \" || \").replace(/^ \\|\\| | \\|\\| $/, \"\")",
+    "onError": "set-to-blank",
+    "newColumnName": "Anmerkungen",
+    "columnInsertIndex": 12,
+    "description": "Create column Anmerkungen at index 12 based on column 500$a using expression grel:(forNonBlank(cells[\"500$a\"].value,v,v,\"\") + \" || \" + forNonBlank(cells[\"500$a_Material\"].value,v,v,\"\") + \" || \" + forNonBlank(cells[\"541$a\"].value,v,v,\"\") + \" || \" + forNonBlank(cells[\"561$a\"].value,v,v,\"\")).replace(/( \\|\\| )+/, \" || \").replace(/^ \\|\\| | \\|\\| $/, \"\")"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Anmerkungen",
+    "expression": "grel:filter(value.split(/\\s*\\|\\|\\s*|(?<=[a-zäöüß]{2}\\.)\\s+(?=[A-ZÄÖÜ])/), s, s.toLowercase().contains(\"stempel\")).join(\" || \")",
+    "onError": "set-to-blank",
+    "newColumnName": "Stempelangaben",
+    "columnInsertIndex": 13,
+    "description": "Create column Stempelangaben at index 13 based on column Anmerkungen using expression grel:filter(value.split(/\\s*\\|\\|\\s*|(?<=[a-zäöüß]{2}\\.)\\s+(?=[A-ZÄÖÜ])/), s, s.toLowercase().contains(\"stempel\")).join(\" || \")"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Stempelangaben",
+    "expression": "grel:forEach(value.split(\" || \"), f, with(f.cross(\"SA_Stempel_Formulierungen\", \"Formulierung\"), r, if(r.length() > 0, r[0].cells[\"Stempel_Maria\"].value, \"?\"))).join(\" + \").split(\" + \").uniques().join(\" + \")",
+    "onError": "set-to-blank",
+    "newColumnName": "Stempel",
+    "columnInsertIndex": 14,
+    "description": "Create column Stempel at index 14 based on column Stempelangaben using expression grel:forEach(value.split(\" || \"), f, with(f.cross(\"SA_Stempel_Formulierungen\", \"Formulierung\"), r, if(r.length() > 0, r[0].cells[\"Stempel_Maria\"].value, \"?\"))).join(\" + \").split(\" + \").uniques().join(\" + \")"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "245$a",
+    "expression": "grel:value.find(/(?i)\\[[^\\]]*stamp[^\\]]*\\][^|\\[]*/).join(\" || \")",
+    "onError": "set-to-blank",
+    "newColumnName": "Stempel_245",
+    "columnInsertIndex": 5,
+    "description": "Create column Stempel_245 at index 5 based on column 245$a using expression grel:value.find(/(?i)\\[[^\\]]*stamp[^\\]]*\\][^|\\[]*/).join(\" || \")"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Stempel_245",
+    "expression": "grel:\"\"",
+    "onError": "set-to-blank",
+    "newColumnName": "Stempel_245_Maria",
+    "columnInsertIndex": 6,
+    "description": "Create column Stempel_245_Maria at index 6 based on column Stempel_245 using expression grel:\"\""
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Stempel",
+    "expression": "grel:filter([forNonBlank(cells[\"Stempelangaben\"].value, v, forEach(v.split(\" || \"), f, with(f.cross(\"SA_Stempel_Formulierungen\", \"Formulierung\"), r, if(r.length() > 0, r[0].cells[\"Stempel_Maria\"].value, \"?\")) + \" ← \" + f).join(\" || \"), \"\"), forNonBlank(cells[\"Stempel_245_Maria\"].value, v, v + \" ← [245] \" + cells[\"Stempel_245\"].value, \"\")], x, isNonBlank(x)).join(\" || \")",
+    "onError": "set-to-blank",
+    "newColumnName": "Stempel_Belege",
+    "columnInsertIndex": 17,
+    "description": "Create column Stempel_Belege at index 17 based on column Stempel using expression grel:filter([forNonBlank(cells[\"Stempelangaben\"].value, v, forEach(v.split(\" || \"), f, with(f.cross(\"SA_Stempel_Formulierungen\", \"Formulierung\"), r, if(r.length() > 0, r[0].cells[\"Stempel_Maria\"].value, \"?\")) + \" ← \" + f).join(\" || \"), \"\"), forNonBlank(cells[\"Stempel_245_Maria\"].value, v, v + \" ← [245] \" + cells[\"Stempel_245\"].value, \"\")], x, isNonBlank(x)).join(\" || \")"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Stempel_245_Maria",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Levy, Sara"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Variante offen"
+      }
+    ],
+    "description": "Mass edit cells in column Stempel_245_Maria"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Stempel_245_Maria",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Sing-Akademie + RUNGENHAGENS VERMAECHTNISS AN DIE SING ACADEMIE"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sing-Akademie + Rungenhagens Vermächtnis (Sing-Akademie)"
+      }
+    ],
+    "description": "Mass edit cells in column Stempel_245_Maria"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Stempel_245_Maria",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Unbekannt"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "unbekannt"
+      }
+    ],
+    "description": "Mass edit cells in column Stempel_245_Maria"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Stempel_245_Maria",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "K"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Stempel „K“ (Besitzer unbekannt)"
+      }
+    ],
+    "description": "Mass edit cells in column Stempel_245_Maria"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Stempel_245_Maria",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Baumann"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Itzig, Benjamin"
+      }
+    ],
+    "description": "Mass edit cells in column Stempel_245_Maria"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Stempel",
+    "expression": "grel:filter((forNonBlank(cells[\"Stempel\"].value, v, v, \"\") + \" + \" + forNonBlank(cells[\"Stempel_245_Maria\"].value, v, v, \"\")).split(\" + \"), x, isNonBlank(x)).uniques().join(\" + \")",
+    "onError": "set-to-blank",
+    "newColumnName": "Stempel_gesamt",
+    "columnInsertIndex": 17,
+    "description": "Create column Stempel_gesamt at index 17 based on column Stempel using expression grel:filter((forNonBlank(cells[\"Stempel\"].value, v, v, \"\") + \" + \" + forNonBlank(cells[\"Stempel_245_Maria\"].value, v, v, \"\")).split(\" + \"), x, isNonBlank(x)).uniques().join(\" + \")"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Stempel",
+    "expression": "grel:forEach(cells[\"Stempelangaben\"].value.split(\" || \"), f, with(f.cross(\"SA_Stempel_Formulierungen\", \"Formulierung\"), r, if(r.length() > 0, r[0].cells[\"Stempel_Maria\"].value, \"?\"))).join(\" + \").split(\" + \").uniques().join(\" + \")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Stempel using expression grel:forEach(cells[\"Stempelangaben\"].value.split(\" || \"), f, with(f.cross(\"SA_Stempel_Formulierungen\", \"Formulierung\"), r, if(r.length() > 0, r[0].cells[\"Stempel_Maria\"].value, \"?\"))).join(\" + \").split(\" + \").uniques().join(\" + \")"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Stempel_gesamt",
+    "expression": "grel:filter((forNonBlank(cells[\"Stempel\"].value, v, v, \"\") + \" + \" + forNonBlank(cells[\"Stempel_245_Maria\"].value, v, v, \"\")).split(\" + \"), x, isNonBlank(x)).uniques().join(\" + \")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Stempel_gesamt using expression grel:filter((forNonBlank(cells[\"Stempel\"].value, v, v, \"\") + \" + \" + forNonBlank(cells[\"Stempel_245_Maria\"].value, v, v, \"\")).split(\" + \"), x, isNonBlank(x)).uniques().join(\" + \")"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Stempel_Belege",
+    "expression": "grel:filter((forNonBlank(cells[\"Stempel\"].value, v, v, \"\") + \" + \" + forNonBlank(cells[\"Stempel_245_Maria\"].value, v, v, \"\")).split(\" + \"), x, isNonBlank(x)).uniques().join(\" + \")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Stempel_Belege using expression grel:filter((forNonBlank(cells[\"Stempel\"].value, v, v, \"\") + \" + \" + forNonBlank(cells[\"Stempel_245_Maria\"].value, v, v, \"\")).split(\" + \"), x, isNonBlank(x)).uniques().join(\" + \")"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Stempel_Belege",
+    "expression": "grel:filter([forNonBlank(cells[\"Stempelangaben\"].value, v, forEach(v.split(\" || \"), f, with(f.cross(\"SA_Stempel_Formulierungen\", \"Formulierung\"), r, if(r.length() > 0, r[0].cells[\"Stempel_Maria\"].value, \"?\")) + \" ← \" + f).join(\" || \"), \"\"), forNonBlank(cells[\"Stempel_245\"].value, t, forNonBlank(cells[\"Stempel_245_Maria\"].value, v, v, \"ohne Zuordnung\") + \" ← [245] \" + t, \"\")], x, isNonBlank(x)).join(\" || \")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Stempel_Belege using expression grel:filter([forNonBlank(cells[\"Stempelangaben\"].value, v, forEach(v.split(\" || \"), f, with(f.cross(\"SA_Stempel_Formulierungen\", \"Formulierung\"), r, if(r.length() > 0, r[0].cells[\"Stempel_Maria\"].value, \"?\")) + \" ← \" + f).join(\" || \"), \"\"), forNonBlank(cells[\"Stempel_245\"].value, t, forNonBlank(cells[\"Stempel_245_Maria\"].value, v, v, \"ohne Zuordnung\") + \" ← [245] \" + t, \"\")], x, isNonBlank(x)).join(\" || \")"
+  }
+]

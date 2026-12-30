@@ -1,0 +1,245 @@
+Formulierung,Anzahl,Cluster,Vorschlag_Stempel,Stempel_Maria
+"Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew.",5234,fp 1 | ngram 1 | lev2 5 | lev2 11 | lev2 12 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 7 | ppm 8 | ppm 9,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+"Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew",119,fp 1 | ngram 1 | lev2 5 | lev2 11 | lev2 12 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 8 | ppm 9,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+"Alle Stimmen mit Stempel ""SLev"".",87,fp 16 | ngram 6 | lev2 7 | lev2 16 | lev2 20 | ppm 13 | ppm 15 | ppm 19 | ppm 23 | ppm 24 | ppm 25 | ppm 57 | ppm 72,"Levy ""SLev""","Levy, Variante offen"
+"Stempel Konservatorium Kiew, Stempel Archivmuseum Kiew.",84,fp 1 | ngram 1 | lev2 5 | lev2 11 | lev2 12 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 7 | ppm 8 | ppm 9,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+"Stempel Archiv-Museum Kiew, Stempel Konservatorium Kiew.",40,fp 1 | ngram 1 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 7 | ppm 8 | ppm 9,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+Alle Stimmen tragen den Stempel der Sammlung von Sara Levy.,38,,Levy,"Levy, Variante offen"
+"Mit Besitzstempel ""S Levi"".",35,fp 17 | ngram 12 | lev2 19 | lev2 31 | lev2 35 | ppm 21 | ppm 40 | ppm 68,"Levy ""S Levi""","Levy, Variante offen"
+"[02] Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew.",31,fp 3 | ngram 5 | lev2 1 | lev2 4 | lev2 10 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 7 | ppm 8 | ppm 9,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+"Mit blauem Besitzstempel ""S Levi"".",18,fp 8 | ngram 3 | lev2 8 | lev2 14 | lev2 17 | lev2 21 | lev2 27 | ppm 21 | ppm 22 | ppm 26 | ppm 27 | ppm 40,"Levy ""S Levi""","Levy, Variante offen"
+Mit Possessoren-Stempel (vermutlich von G. F. Schmidt).,17,ppm 41 | ppm 74,Schmidt (G. F.?),"Schmidt, G. F."
+"Mit blauem Besitzstempel ""S Lev[i]"".",16,fp 8 | ngram 3 | lev2 8 | lev2 18 | lev2 21 | ppm 21 | ppm 22 | ppm 26 | ppm 30 | ppm 64,"Levy ""S Lev[i]""","Levy, Variante offen"
+"Titelblatt mit blauem Rundstempel ""SLev"".",16,lev2 33 | ppm 67,"Levy ""SLev""","Levy, Variante offen"
+"Mit Stempel ""SLev"".",15,,"Levy ""SLev""","Levy, Variante offen"
+Auf diversen Seiten Stempel des Kiewer Konservatoriums sowie des Archiv-Museums Kiew.,14,ppm 42 | ppm 52 | ppm 71,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+"[03] Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew.",11,fp 2 | ngram 17 | lev2 1 | lev2 4 | lev2 10 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 7 | ppm 8 | ppm 9,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+Mit Stempel von Zippora Wulff.,11,,Wulff,"Wulff, Zippora"
+"Alle Stimmen tragen den Stempel ""SLev"".",10,,"Levy ""SLev""","Levy, Variante offen"
+Stempel Archiv-Museum Kiew.,10,fp 15 | ngram 13 | lev2 44 | ppm 46 | ppm 65,Kiew Archiv-Museum,Kiew Archiv-Museum
+"Alle Stimmen mit blauem Besitzstempel ""SLevi"".",8,fp 18 | ngram 2 | lev2 13 | lev2 22 | lev2 26 | ppm 28 | ppm 35 | ppm 38,"Levy ""SLevi""","Levy, Variante offen"
+"Mit blauem Tinten-Stempel ""Sing-Akademie"".",7,,Sing-Akademie,Sing-Akademie
+"Stempel Konservatorium Kiew, Archivmuseum Kiew.",7,fp 1 | ngram 14 | lev2 30 | ppm 1 | ppm 3 | ppm 4 | ppm 5 | ppm 7 | ppm 8 | ppm 9,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+"Alle Stimmen mit blauem Besitzstempel ""S Levi"".",6,fp 11 | ngram 2 | lev2 13 | lev2 22 | lev2 26 | ppm 28 | ppm 35,"Levy ""S Levi""","Levy, Variante offen"
+"Mit blauem Besitzstempel ""SLev"".",6,ngram 4 | lev2 8 | lev2 14 | lev2 17 | ppm 21 | ppm 22 | ppm 27 | ppm 30,"Levy ""SLev""","Levy, Variante offen"
+"Stempel ""SLev"" auf dem Titelblatt der fl 1.",6,,"Levy ""SLev""","Levy, Variante offen"
+"Stempel Konservatorium Kiew, Archiv-Museum Kiew.",6,fp 1 | ngram 14 | lev2 30 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 8 | ppm 9,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+"Alle Stimmen mit Stempel ""SLev""",5,fp 16 | ngram 6 | lev2 7 | lev2 16 | ppm 13 | ppm 15 | ppm 19 | ppm 23 | ppm 24 | ppm 25,"Levy ""SLev""","Levy, Variante offen"
+Stempel Konservatorium Kiew.,5,fp 5 | ngram 16 | lev2 40 | ppm 16 | ppm 17 | ppm 47,Kiew Konservatorium,Kiew Konservatorium
+Alle Stimmen mit Stempel der Sammlung Sara Levys.,4,,Levy,"Levy, Variante offen"
+Besitzstempel Sara und Samuel Levy.,4,,Levy (Sara und Samuel),"Levy, Sara + Levy, Samuel"
+"Mit blauem Besitzstempel ""S Lev.""",4,fp 4 | ngram 4 | lev2 8 | lev2 27 | lev2 41 | ppm 21 | ppm 22 | ppm 26 | ppm 27 | ppm 63,"Levy ""S Lev.""","Levy, Variante offen"
+"Stempel ""SING-AKADEMIE ZU BERLIN""",4,fp 13 | ngram 18 | lev2 39,Sing-Akademie,Sing-Akademie
+"Stempel Konservatorium Kiew, Stempel Archivmuseum Kiew",4,fp 1 | ngram 1 | lev2 5 | lev2 12 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 7 | ppm 8 | ppm 9,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+Auf sämtlichen Stimmen Stempel des Kiewer Konservatoriums sowie teilweise auch des Archiv-Museums Kiew.,3,ppm 29 | ppm 48,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+"Mit blauem Besitzstempel ""SLev[i]"".",3,fp 20 | ngram 3 | lev2 14 | lev2 18 | lev2 21 | ppm 26 | ppm 27 | ppm 30,"Levy ""SLev[i]""","Levy, Variante offen"
+"Mit blauem Tintenstempel ""Sing-Akademie zu Berlin"".",3,,Sing-Akademie,Sing-Akademie
+"Mit Stempel ""SLev"" versehen.",3,,"Levy ""SLev""","Levy, Variante offen"
+"[02] Stempel Konservatorium Kiew, Stempel Archivmuseum Kiew.",2,fp 3 | ngram 5 | lev2 1 | lev2 4 | lev2 10 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 7,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+[04] Stempel Konservatorium Kiew.,2,lev2 6 | ppm 16 | ppm 17 | ppm 20,Kiew Konservatorium,Kiew Konservatorium
+"Alle Stimmen mit blauem Besitzstempel ""S. Levi"".",2,fp 11 | ngram 2 | lev2 13 | lev2 26 | ppm 28 | ppm 35,"Levy ""S. Levi""","Levy, Variante offen"
+"Alle Stimmen mit Rundstempel ""SLev"" versehen.",2,ppm 25 | ppm 34 | ppm 51,"Levy ""SLev""","Levy, Variante offen"
+"Alle Stimmen mit Rundstempel ""SLev"".",2,ppm 13 | ppm 15 | ppm 23 | ppm 25 | ppm 34 | ppm 60,"Levy ""SLev""","Levy, Variante offen"
+"Alle Stimmen mit Stempel ""S. Lev"".",2,ngram 6 | lev2 7 | lev2 20 | ppm 13 | ppm 15 | ppm 19 | ppm 23 | ppm 24,"Levy ""S. Lev""","Levy, Variante offen"
+"Alle Stimmen mit Stempel ""Sara Levy"".",2,ppm 19 | ppm 61,"Levy ""Sara Levy""","Levy, Variante offen"
+"Alle Stimmen mit Stempel ""SSLev"".",2,lev2 7 | lev2 16 | lev2 20 | ppm 13 | ppm 15 | ppm 19 | ppm 23 | ppm 24,"Levy ""SSLev""","Levy, Variante offen"
+Auf dem Titelblatt oben und unten jeweils ein schwarzer Rundstempel.,2,fp 6 | ppm 50,,unbekannt (schwarzer Rundstempel; Schmidt?)
+Auf dem Titelblatt zwei Rundstempel mit innenliegender Rankenornamentik (vermutlich von G. F. Schmidt).,2,ppm 37 | ppm 75,Schmidt (G. F.?),"Schmidt, G. F."
+"Beide Stimmen mit Stempel ""SLev"".",2,ppm 13 | ppm 15 | ppm 72,"Levy ""SLev""","Levy, Variante offen"
+"f. 1r mit schwarzem Rundstempel versehen, der in Musikalien aus dem ehemaligen Besitz des Berliner Kupferstechers G. F. Schmidt auftritt.",2,,Schmidt (G. F.?),"Schmidt, G. F."
+"Mit Besitzstempel ""S. Levi"".",2,fp 17 | ngram 12 | lev2 19 | lev2 35 | ppm 40 | ppm 68,"Levy ""S. Levi""","Levy, Variante offen"
+"Mit blauem Rundstempel ""SLev"".",2,ppm 44 | ppm 73,"Levy ""SLev""","Levy, Variante offen"
+Mit Possessor-Stempel (vermutlich von Schmidt).,2,lev2 43 | ppm 41 | ppm 74 | ppm 77,Schmidt (G. F.?),"Schmidt, G. F."
+"Mit rotem Besitzstempel in allen Stimmen: ""FR. NICOLAI SINFONIE NO.23"".",2,,Nicolai,"Nicolai, Friedrich"
+"Sämtlich mit Stempel ""Sing-Akademie"".",2,,Sing-Akademie,Sing-Akademie
+"Schwarzer Rundstempel ""SING-ACADEMIE"".",2,fp 19 | ngram 19 | lev2 34 | ppm 58,,Sing-Akademie
+"Stempel ""Rungenhagen's Vermaechtniss an die Sing-Akademie"".",2,lev2 29 | lev2 36 | ppm 32,Sing-Akademie + Rungenhagen,Rungenhagens Vermächtnis (Sing-Akademie)
+"Stempel ""Sing-Academie"", Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew.",2,,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum + Sing-Akademie
+Stempel Konservatorium Kiew,2,fp 5 | ngram 16 | lev2 40 | ppm 17 | ppm 20 | ppm 47,Kiew Konservatorium,Kiew Konservatorium
+Stempel Sing-Akademie zu Berlin,2,fp 13 | ngram 18 | lev2 39 | ppm 54,Sing-Akademie,Sing-Akademie
+"Stempeln der Sing-Akademie zu Berlin, des Kiewer Konservatoriums und des Archiv-Museums Kiew.",2,,Kiew Konservatorium + Kiew Archiv-Museum + Sing-Akademie,Kiew Konservatorium + Kiew Archiv-Museum + Sing-Akademie
+"Stimme mit Stempel ""SLev"".",2,ppm 13 | ppm 57,"Levy ""SLev""","Levy, Variante offen"
+Stimmen und Umschlag tragen einen rot-braunen Rundstempel (vermutlich drei Köpfe).,2,,,"unbekannt (rot-braun, drei Köpfe)"
+"Titelblatt mit Namenszug ""CFRungenhagen""; Stempel ""RUNGENHAGEN'S VERMÄCHTNISS AN DIE SING-ACADEMIE.""",2,,Rungenhagen,Rungenhagens Vermächtnis (Sing-Akademie)
+"[02] f.23: es fehlen Stempel Konservatorium, Archiv-Museum Kiew.",1,,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+"[02] Pappmappe aus der Notensammlung Sara Levys (innen Stempel ""SLevy""), wo sie der Aufbewahrung von Flötensoli u.a. von ""Bach"", Friedrich d. Gr., ""Graun"", Benda, Hofmann und Pleyel diente.",1,,"Levy ""SLevy""","Levy, Variante offen"
+[02] Stempel Archiv-Museum Kiew,1,ppm 46 | ppm 69,Kiew Archiv-Museum,Kiew Archiv-Museum
+"[02] Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew",1,fp 3 | ngram 5 | lev2 1 | lev2 10 | ppm 1 | ppm 2 | ppm 3 | ppm 5 | ppm 7 | ppm 8 | ppm 9,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+[02] Stempel Konservatorium Kiew.,1,lev2 6 | ppm 16 | ppm 17 | ppm 20,Kiew Konservatorium,Kiew Konservatorium
+[03] Stempel Konservatorium Kiew,1,fp 12 | ngram 9 | lev2 6 | ppm 16 | ppm 20 | ppm 47,Kiew Konservatorium,Kiew Konservatorium
+"[03] Stempel Konservatorium Kiew, Archivmuseum Kiew.",1,fp 2 | ppm 1 | ppm 2 | ppm 4 | ppm 5 | ppm 7 | ppm 8,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+"[03] Stempel Konservatorium Kiew, Stempel Archivmuseum Kiew.",1,fp 2 | ngram 17 | lev2 1 | lev2 4 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 7,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+[03] Stempel Konservatorium Kiew.,1,fp 12 | ngram 9 | lev2 6 | ppm 16 | ppm 17 | ppm 20,Kiew Konservatorium,Kiew Konservatorium
+"[04] Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew.",1,fp 10 | ngram 20 | lev2 1 | lev2 4 | lev2 10 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 7 | ppm 8 | ppm 9,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+"[04] Stempel Konservatorium Kiew, Stempel Archivmuseum Kiew.",1,fp 10 | ngram 20 | lev2 1 | lev2 4 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 7,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+[05] Stempel Konservatorium Kiew.,1,lev2 6 | ppm 16 | ppm 17 | ppm 20,Kiew Konservatorium,Kiew Konservatorium
+"[Stimmen 1:] fl 1 (f. 3-6); fl 1 (f. 7-10); fl 2 (f. 12-15); vl 1 (f. 17-20); vl 2 (f. 23-26); vla (f. 1-2); b (f. 33-34). Alle Stimmen mit Stempel ""S:Lev."".",1,,"Levy ""S:Lev.""","Levy, Variante offen"
+"Alle Stimen mit Stempel ""DItz."".",1,,,"Itzig, Daniel"
+"Alle Stimmen (mit Ausnahme der Gambenstimme) mit Stempel ""SLev"".",1,,"Levy ""SLev""","Levy, Variante offen"
+"Alle Stimmen mit Besitzstempel ""FR. NICOLAI | SINFONIE NO 14"".",1,,Nicolai,"Nicolai, Friedrich"
+"Alle Stimmen mit Besitzstempel ""SLev"" versehen.",1,ppm 34 | ppm 51,"Levy ""SLev""","Levy, Variante offen"
+"Alle Stimmen mit blauem Besitzstempel ""SLev"".",1,lev2 13 | lev2 22 | ppm 28 | ppm 35 | ppm 38,"Levy ""SLev""","Levy, Variante offen"
+Alle Stimmen mit blauem Besitzstempel SLev[i].,1,fp 18 | ngram 2 | ppm 28 | ppm 38,Levy,"Levy, Variante offen"
+"Alle Stimmen mit blauem Rundstempel ""SLev"".",1,ppm 25 | ppm 60,"Levy ""SLev""","Levy, Variante offen"
+"Alle Stimmen mit rotem Besitzstempel ""D Itzig"".",1,,,"Itzig, Daniel"
+Alle Stimmen mit rotem Besitzstempel (3 Köpfe?).,1,,,"unbekannt (rot-braun, drei Köpfe)"
+"Alle Stimmen mit Stempel ""FR. NICOLAI TRIO NO 17"".",1,lev2 15 | ppm 36,Nicolai,"Nicolai, Friedrich"
+"Alle Stimmen mit Stempel ""FR. NICOLAI TRIO NO 36"".",1,lev2 15 | ppm 36,Nicolai,"Nicolai, Friedrich"
+"Alle Stimmen mit Stempel ""FR. NICOLAI TRIO NO 4"".",1,lev2 15 | ppm 36,Nicolai,"Nicolai, Friedrich"
+"Alle Stimmen mit Stempel ""FR. NICOLAI TRIO NO 6"".",1,lev2 15 | ppm 36,Nicolai,"Nicolai, Friedrich"
+"Alle Stimmen mit Stempel ""SLev"" und von der Hand von Anon.",1,,"Levy ""SLev""","Levy, Variante offen"
+"Alle Stimmen mit Stempel ""SLev"" versehen.",1,ppm 34 | ppm 51,"Levy ""SLev""","Levy, Variante offen"
+"Alle Stimmen mit Stempel ""SLev"". Titel der einzelnen Stimmen von weiterer Hand.",1,,"Levy ""SLev""","Levy, Variante offen"
+"Alle Stimmen mit Stempel ""SLevy"".",1,lev2 7 | lev2 16 | ppm 13 | ppm 15 | ppm 19 | ppm 23 | ppm 24 | ppm 61,"Levy ""SLevy""","Levy, Variante offen"
+"Alle Stimmen mit Stempel ""Z Wulff"".",1,,Wulff,"Wulff, Zippora"
+"Alle Stimmen tragen den blauen Besitzstempel ""SLev"".",1,,"Levy ""SLev""","Levy, Variante offen"
+"Alle Stimmen tragen den Stempel ""SLev"". Stimmen von der Hand von Anon.",1,,"Levy ""SLev""","Levy, Variante offen"
+"Alle Stimmen tragen den Stempel der Sammlung von Sara Levy (innerhalb der Sammlung ""No: 42"").",1,,Levy,"Levy, Variante offen"
+Alle Stimmen weisen die Besitzstempel von Sara Levy auf.,1,,Levy,"Levy, Variante offen"
+"Anmerkung von Zelters Hand mit brauner Tinte auf dem Titelblatt, vol. 1: ""Geschenk der Verlagshandlung.""; beide Titelblätter mit Besitzstempel  (undeutliche Initialen).",1,,Zelter,unbekannt (Initialen)
+"Auf allen Stimmen ist eine zusätzliche Komponistenzuweisung ""di Graun jun"" angegeben; jeweils mit Besitzstempel ""S Lev[i]"".",1,,"Levy ""S Lev[i]""","Levy, Variante offen"
+"Auf Blatt 1r blauer Rundstempel ""SLev"" (verblichen).",1,,"Levy ""SLev""","Levy, Variante offen"
+Auf dem Titelblatt jeweils oben und unten ein schwarzer Rundstempel.,1,fp 6 | ppm 50,,unbekannt (schwarzer Rundstempel; Schmidt?)
+Auf dem Titelblatt oben und unten ein schwarzer Rundstempel.,1,ppm 50,,unbekannt (schwarzer Rundstempel; Schmidt?)
+"Auf dem Titelblatt schwarzer Rundstempel (Motiv: gekreuzte Schwerter auf Schild, umrankt von Zweigen).",1,,,unbekannt (gekreuzte Schwerter auf Schild)
+"Auf dem Titelblatt und den Stimmen jeweils der Stempel ""SLevy"".",1,,"Levy ""SLevy""","Levy, Variante offen"
+Auf dem Titelblatt unten Stempel Konservatorium Kiew sowie Stempel Archiv-Museum Kiew.,1,,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+"Auf dem Umschlag und den Stimmen jeweils der Stempel ""SLevy"".",1,,"Levy ""SLevy""","Levy, Variante offen"
+"Auf dem Umschlagtitel sowohl Stempel ""SLevy"" als auch (verdeckt) Stempel ""B I"" (Benjamin Itzig).",1,,"Levy ""SLevy""","Itzig, Benjamin + Levy, Variante offen"
+"Auf dem vorderen blauen Vorsatzblatt oben alte Zählung mit schwarzer Tinte: ""№ 1792""; darunter Stempel der Sing-Akademie zu Berlin.",1,,Sing-Akademie,Sing-Akademie
+Auf den meisten Stimmen Stempel des Kiewer Konservatoriums sowie des Archiv-Museums Kiew.,1,ppm 29 | ppm 42 | ppm 52,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+"Auf den Stimmen jeweils der Stempel ""SLevy"".",1,,"Levy ""SLevy""","Levy, Variante offen"
+"Auf den Titelblättern der Stimmen mit den sechs Duos jeweils rechts oben der Eintrag ""No: 17. | in duplo | transport"" sowie in der Mitte der Stempel ""SLev"".",1,,"Levy ""SLev""","Levy, Variante offen"
+Auf den Titelseiten fast aller Sonaten Possessor-Stempel (vermutlich von Schmidt).,1,,Schmidt (G. F.?),"Schmidt, G. F."
+Auf der ersten Seite überdies Stempel des Kiewer Konservatoriums sowie des Archiv-Museums Kiew.,1,ppm 52 | ppm 71,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+"Auf der Rückseite des Titelblatts: ""Ce Livres apartes à moy qui mapelles Antoine Laurens"" [sic]. Auf dem hinteren Spiegel Stempel ""CWP"", mit Blei ergänzt zu ""[P]ossin"". Es könnte sich dabei um Christoph Wilhelm Possin handeln, den 1762 geborenen jüngeren Bruder Johann Samuel Carl Possins (vgl.",1,,,"Possin, Christoph Wilhelm (vermutlich, ""CWP"")"
+"Auf der Titelseite als Bestandteil des Drucks Stempel mit den Initialen des Komponisten (""JH"").",1,,,kein Provenienzstempel (Teil des Drucks)
+"Auf der Titelseite der Partitur Stempel der Sing-Akademie zu Berlin, des Kiewer Konservatoriums sowie des Archiv-Museums Kiew.",1,,Kiew Konservatorium + Kiew Archiv-Museum + Sing-Akademie,Kiew Konservatorium + Kiew Archiv-Museum + Sing-Akademie
+"Auf der Titelseite die Tintennotiz ""aud"" im ersten (vermutlich Schmidt zugehörigen) Stempel.",1,,Schmidt (G. F.?),"Schmidt, G. F."
+Auf der Titelseite Rundstempel mit innenliegender Rankenmotivik (vermutlich von G. F. Schmidt).,1,ppm 37 | ppm 53,Schmidt (G. F.?),"Schmidt, G. F."
+Auf der Titelseite zwei Rundstempel mit innenliegender Rankenmotivik (vermutlich von G. F. Schmidt).,1,ppm 37 | ppm 53,Schmidt (G. F.?),"Schmidt, G. F."
+Auf der Titelseite zwei Rundstempel mit innenliegender Rankenornamentik (vermutlich von G. F. Schmidt).,1,ppm 37 | ppm 53 | ppm 75,Schmidt (G. F.?),"Schmidt, G. F."
+Auf diversen Seiten Stempel des Kiewer Konservatoriums; auf dem ersten Umschlag Stempel des Archiv-Museums Kiew.,1,,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+Auf diversen Seiten Stempel des Kiewer Konservatoriums.,1,,Kiew Konservatorium,Kiew Konservatorium
+Auf sämtlichen Stimmen Stempel des Kiewer Konservatoriums sowie des Archiv-Museums Kiew.,1,ppm 29 | ppm 42 | ppm 48,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+Auf sämtlichen Stimmen Stempel des Kiewer Konservatoriums sowie größtenteils auch des Archiv-Museums Kiew.,1,ppm 29 | ppm 48,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+"Bis auf die Dublette der Flötenstimme (f. 9-12), die ursprünglich wohl nicht zu diesem Stimmensatz gehörte, weisen alle Stimmen den Stempel der Sammlung von Sara Levy auf.",1,,Levy,"Levy, Variante offen"
+"Blauer Besitzstempel ""SLevi"" auf allen Stimmen (außer vlne, b).",1,,"Levy ""SLevi""","Levy, Variante offen"
+Blauer Umschlag mit Stempel: Zippora Wulff.,1,,Wulff,"Wulff, Zippora"
+Cembalo-Stimme mit Stempel von Zippora Wulff.,1,,Wulff,"Wulff, Zippora"
+"Das Impressum Imbault ist zweifach überklebt, 1. Überklebung nicht identifizierbar; Titelseite mit Verlagsstempel.",1,,,Verlagsstempel (kein Vorbesitz)
+"Das Titelblatt enthält unter dem Incipit einen schwarzen Stempel: gekrönter Schild mit gekreuzten Schwertern, darüber stehender Löwe mit Zepter.",1,,,"unbekannt (gekrönter Schild, Schwerter, Löwe)"
+"Dem Kirnberger-Druck liegt (fälschlich) ein autographer Umschlag zu einem Quadro von J. G. Janitsch aus dem ehemaligen Besitz von J. F. Nicolai bei (alte Zelter-Signatur ZD 1699x). Der Umschlagtitel lautet: ""Dis dur | Suonata da Camera | a 4tro | 1 Oboe | 1 Violino | 1 Viola | con | Cembalo | di Janitsch."". Darunter der Stempel von Nicolai: ""FR NICOLAI TRIO NO 44"". Die Stimmen dazu sind offenbar verloren.",1,,Nicolai + Zelter,"Nicolai, Friedrich"
+"Die Mappe stammt aus der Musiksammlung von Sara Levy (Stempel ""SLevy""), wo sie der Beschriftung auf der Innenseite zufolge der Aufbewahrung von Trios diente.",1,,"Levy ""SLevy""","Levy, Variante offen"
+"f. 1-2: Umschlag von F. Baumann (ungewiss, ob dieser ursprünglich zum Stimmensatz gehörte); f. 3-8: Unbekannter Berliner Kopist (mit eigenem Titelblatt auf der Basso-Stimme). Alle Stimmen und Umschlag mit Stempel ""SLev"".",1,,"Levy ""SLev""","Levy, Variante offen"
+"f. 1r mit rotem Rundstempel ""Z. Wulff"".",1,,Wulff,"Wulff, Zippora"
+f. 1r: Rundstempel von Zippora Wulff.,1,,Wulff,"Wulff, Zippora"
+"Folio 1 - 4 mit Stempel ""SLev"".",1,,"Levy ""SLev""","Levy, Variante offen"
+"Im ersten Possessoren-Stempel auf dem Titelblatt die Tintennotiz ""aud.""",1,ppm 55,,"Schmidt, G. F."
+"Im ersten Possessoren-Stempel auf dem Titelblatt die Tintennotiz ""audire"" (?).",1,ppm 55,,"Schmidt, G. F."
+"Im Zelter-Katalog ist unter ""No: 1483"" der Hinweis zu finden: ""ist theilweise mit dem Stempel der Mad.",1,,Zelter,"Levy, Variante offen (laut Zelter-Katalog)"
+"Im ZelterKatalog ist der Hinweis mit roter Tinte vorhanden: ""No: 1382. ist mit dem Stempel der Mad.",1,,Zelter,"Levy, Variante offen (laut Zelter-Katalog)"
+"Konvolut in einer braunen Pappmappe, die der Sammlung Sara Levy entstammt (f. I Stempel) und ursprünglich für andere Zwecke bestimmt war.",1,,Levy,"Levy, Variante offen"
+"Loses, wohl später hinzugefügtes Titelblatt (p. I/II) mit handschriftlichem Titel und Stempel ""SSLev"". Außerdem mit dem Vermerk ""Nom: 4. 5. et 6"" in roter Tinte, der sich  -  ebenso wie der ""SSLev""-Stempel  -  auch auf den Titelblättern der gedruckten Stimmen befindet.",1,,"Levy ""SSLev""","Levy, Variante offen"
+"Mit Ausnahme der Dublette der Cembalostimme (f. 9-18) tragen die übrigen Stimmen den Stempel ""SLev"". Auch die Dublette der Cembalostimme entstammt der Sammlung von Sara Levy, wie der Besitzvermerk auf dem Titelblatt (f. 9r) belegt.",1,,"Levy ""SLev""","Levy, Variante offen"
+"Mit Ausnahme der offenbar später dem Stimmensatz hinzugefügten Dublette der Flötenstimme (f. 5-8) weisen alle übrigen Stimmen den Rundstempel ""SLev"" auf.",1,,"Levy ""SLev""","Levy, Variante offen"
+"Mit Besitzstempel ""D ItZ"".",1,ppm 62,,"Itzig, Daniel"
+"Mit Besitzstempel ""FR NICOLAI SINFONIEN No. 050""",1,,Nicolai,"Nicolai, Friedrich"
+"Mit Besitzstempel ""FR NICOLAJ | SINFONIE NO. 4"".",1,ppm 10 | ppm 45,,"Nicolai, Friedrich"
+"Mit Besitzstempel ""FR. NICOLAI | SINFONIE NO. 22"".",1,lev2 28 | ppm 6 | ppm 10 | ppm 33,Nicolai,"Nicolai, Friedrich"
+"Mit Besitzstempel ""FR. NICOLAI | SINFONIE NO. 45"".",1,lev2 28 | ppm 6 | ppm 10 | ppm 11 | ppm 12 | ppm 33 | ppm 45,Nicolai,"Nicolai, Friedrich"
+"Mit Besitzstempel ""FR. NICOLAI | SINFONIE NO. 47"".",1,lev2 28 | ppm 6 | ppm 10 | ppm 11 | ppm 12 | ppm 33 | ppm 45,Nicolai,"Nicolai, Friedrich"
+"Mit Besitzstempel ""S Levi"": Stimmen von Hesses Hand.",1,,"Levy ""S Levi""","Levy, Variante offen"
+"Mit Besitzstempel ""S Levy"": Stimmen von Hesses und Baumanns Hand sowie fl/ob.",1,,"Levy ""S Levy""","Levy, Variante offen"
+"Mit Besitzstempel ""Z. Wulff"".",1,ngram 8 | lev2 32 | ppm 39 | ppm 56,Wulff,"Wulff, Zippora"
+"Mit Besitzstempel ""ZWulff"".",1,ngram 8 | lev2 32 | ppm 39 | ppm 49 | ppm 56,Wulff,"Wulff, Zippora"
+"Mit Besitzstempel (p. I), Monogramm ""DKC"".",1,lev2 24 | lev2 37 | ppm 43,,unbekannt (Monogramm DLC/DKC)
+"Mit Besitzstempel (p.1), Monogramm ""DLC""",1,lev2 24 | lev2 42 | ppm 43,,unbekannt (Monogramm DLC/DKC)
+"Mit Besitzstempel (p.I), Monogramm ""DLC"".",1,lev2 24 | lev2 37 | lev2 42 | ppm 43,,unbekannt (Monogramm DLC/DKC)
+"Mit Besitzstempel: ""S Levy"".",1,lev2 19 | lev2 31,"Levy ""S Levy""","Levy, Variante offen"
+Mit Besitzstempel: gekröntes Monogramm CLB.,1,,,"Bachmann, Carl Ludwig (vermutlich, ""CLB"")"
+"Mit blauem Besitzstempel ""S Levi""; der Name ""Z Wulff"" im früheren ovalen roten Besitzstempel wurde unkenntlich gemacht.",1,fp 14 | ngram 10 | ppm 76,"Levy ""S Levi"" + Wulff","Levy, Variante offen + Wulff, Zippora (getilgt)"
+"Mit blauem Besitzstempel ""S Levi""; der Name ""Z Wulff""(?) im früheren ovalen roten Besitzstempel wurde unkenntlich gemacht.",1,fp 14 | ngram 10 | ppm 76,"Levy ""S Levi"" + Wulff","Levy, Variante offen + Wulff, Zippora (getilgt)"
+"Mit blauem Besitzstempel ""SLevi"".",1,fp 20 | ngram 3 | lev2 8 | lev2 14 | lev2 17 | lev2 18 | ppm 21 | ppm 22 | ppm 27 | ppm 30,"Levy ""SLevi""","Levy, Variante offen"
+"Mit blauem Besitzstempel: ""S Lev.""",1,fp 4 | ngram 4 | lev2 27 | lev2 41 | ppm 22 | ppm 63,"Levy ""S Lev.""","Levy, Variante offen"
+"Mit blauem Tinten-Rundstempel ""SING-AKADEMIE ZU BERLIN"".",1,,Sing-Akademie,Sing-Akademie
+"Mit handschriftlichem Namenszug auf dem Titelblatt: ""CL. Bachmann"" und Besitzstempel.",1,,,"Bachmann, Carl Ludwig (vermutlich, ""CLB"")"
+Mit Possessor-Stempeln (vermutlich von Schmidt).,1,lev2 43 | ppm 41 | ppm 77,Schmidt (G. F.?),"Schmidt, G. F."
+"Mit rotem Besitzstempel ""D ItZ"".",1,fp 9 | ngram 21 | ppm 62,,"Itzig, Daniel"
+"Mit rotem Besitzstempel ""FR. NICOLAI | SINFONIE NO. 29"", bei beiden Ex. der vl 2 auch als handschriftlicher Vermerk vorhanden.",1,,Nicolai,"Nicolai, Friedrich"
+"Mit rotem Besitzstempel ""FR. NICOLAI | SINFONIE NO. 30""",1,lev2 2 | lev2 3 | lev2 9 | lev2 25 | ppm 6 | ppm 10 | ppm 11 | ppm 12 | ppm 14,Nicolai,"Nicolai, Friedrich"
+"Mit rotem Besitzstempel ""FR. NICOLAI | SINFONIE NO. 33""",1,lev2 2 | lev2 3 | lev2 9 | ppm 6 | ppm 10 | ppm 11 | ppm 12 | ppm 14,Nicolai,"Nicolai, Friedrich"
+"Mit rotem Besitzstempel ""FR. NICOLAI | SINFONIE NO. 37""",1,lev2 2 | lev2 3 | lev2 9 | ppm 6 | ppm 10 | ppm 11 | ppm 12 | ppm 14,Nicolai,"Nicolai, Friedrich"
+"Mit rotem Besitzstempel ""FR. NICOLAI | SINFONIE NO. 39""",1,lev2 2 | lev2 3 | lev2 9 | ppm 6 | ppm 10 | ppm 11 | ppm 12 | ppm 14,Nicolai,"Nicolai, Friedrich"
+"Mit rotem Besitzstempel ""FR. NICOLAI | SINFONIE NO. 40"".",1,lev2 2 | lev2 3 | lev2 25 | ppm 6 | ppm 10 | ppm 11 | ppm 12 | ppm 14 | ppm 18 | ppm 31 | ppm 33,Nicolai,"Nicolai, Friedrich"
+"Mit rotem Besitzstempel ""FR. NICOLAI | SINFONIE NO. 46.""",1,lev2 2 | lev2 45 | ppm 6 | ppm 10 | ppm 11 | ppm 12 | ppm 18,Nicolai,"Nicolai, Friedrich"
+"Mit rotem Besitzstempel ""FR. NICOLAI | SINFONIE NO. 49""",1,lev2 2 | lev2 3 | lev2 9 | lev2 25 | lev2 45 | ppm 6 | ppm 10 | ppm 11 | ppm 12 | ppm 18,Nicolai,"Nicolai, Friedrich"
+"Mit rotem Besitzstempel ""S Lev[i]"".",1,ppm 26 | ppm 64,"Levy ""S Lev[i]""","Levy, Variante offen"
+"Mit rotem Besitzstempel ""Z Wulff"".",1,fp 7 | ngram 7 | ppm 39 | ppm 49 | ppm 70,Wulff,"Wulff, Zippora"
+"Mit rotem Besitzstempel ""ZWulff.""",1,ngram 7 | ppm 49 | ppm 70,Wulff,"Wulff, Zippora"
+"Mit rotem Besitzstempel: ""D Itz.""",1,fp 9 | ngram 21,,"Itzig, Daniel"
+"Mit rotem Besitzstempel: ""FR. NICOLAI SINFONIE NO. 31"".",1,lev2 23 | ppm 6 | ppm 12 | ppm 14 | ppm 18 | ppm 31,Nicolai,"Nicolai, Friedrich"
+"Mit rotem Besitzstempel: ""FR. NICOLAI SINFONIE NO. 48"".",1,lev2 23 | ppm 6 | ppm 11 | ppm 14 | ppm 18 | ppm 31,Nicolai,"Nicolai, Friedrich"
+"Mit rotem Besitzstempel: ""FR. NICOLAI SINFONIE NO. 51"".",1,lev2 23 | ppm 6 | ppm 14 | ppm 18 | ppm 31,Nicolai,"Nicolai, Friedrich"
+Mit rotem Besitzstempel: Z. Wulff.,1,fp 7 | ngram 7,Wulff,"Wulff, Zippora"
+"Mit Rundstempel ""S. Lev"".",1,ngram 15 | lev2 38 | ppm 44 | ppm 59,"Levy ""S. Lev""","Levy, Variante offen"
+"Mit Rundstempel ""SLev"".",1,ngram 15 | lev2 38 | ppm 44 | ppm 59 | ppm 73,"Levy ""SLev""","Levy, Variante offen"
+Mit schwarzem Stempel auf dem Titelblatt.,1,,,unbekannt (schwarzer Stempel)
+"Mit Stempel ""Sing-Akademie"".",1,,Sing-Akademie,Sing-Akademie
+"Mit Stempel ""Z. Wulff"" (f. 1r).",1,,Wulff,"Wulff, Zippora"
+"Mit Stempel ""ZWulff"".",1,,Wulff,"Wulff, Zippora"
+Mit Tinten-Rundstempel der Sing-Akademie zu Berlin.,1,,Sing-Akademie,Sing-Akademie
+Neben dem Possessorvermerk auf dem Titelblatt ein schwarzer Rundstempel.,1,ppm 66,,unbekannt (schwarzer Rundstempel)
+"p. (V) und (VII): jeweils Stempel ""RUNGENHAGENS VERMAECHTNISS AN DIE SING ACADEMIE"" sowie Stempel ""SINGACADEMIE"".",1,,Rungenhagen,Rungenhagens Vermächtnis (Sing-Akademie) + Sing-Akademie
+"p. 113 oben rechts Stempel ""CLB"". Sollte mit dem Kürzel Carl Ludwig Bachmann gemeint sein, würde dies auf die Provenienz der Stimme aus dem von ihm geleiteten ""Konzert der Musikliebhaber"" hinweisen.",1,,,"Bachmann, Carl Ludwig (vermutlich, ""CLB"")"
+"p. V. und VII Stempel ""ZWulff"".",1,,Wulff,"Wulff, Zippora"
+"p.LXII: Besitzstempel, Monogramm ""DLC"".",1,,,unbekannt (Monogramm DLC/DKC)
+"Pappmappe aus dem Bestand der Notensammlung Sara Levys (Stempel ""SLevy"").",1,,"Levy ""SLevy""","Levy, Variante offen"
+"Pappmappe aus der Musikaliensammlung Sara Levys (Stempel ""SLevy""), wo sie der Aufbewahrung von Konzerten diente.",1,,"Levy ""SLevy""","Levy, Variante offen"
+"Pappmappe aus der Notensammlung Sara Levys (innen Stempel ""SLevy""), wo sie der Aufbewahrung von Sonatinen von C. Ph. E. Bach diente.",1,,"Levy ""SLevy""","Levy, Variante offen"
+"Rötelsignaturen auf allen Stimmen von weiterer Hand, ebenso die Autorzuweisung auf den Orchesterstimmen (""di Richter""). Alle Stimmen mit Rundstempel ""ZWulff"".",1,,Wulff,"Wulff, Zippora"
+"Roter Besitzstempel auf allen Stimmen: ""F. NICOLAI | SINFONIE NO. 13""",1,,Nicolai,"Nicolai, Friedrich"
+"Roter Besitzstempel auf dem Titelblatt: ""FR. NICOLAI | SINFONIE NO. 28"".",1,,Nicolai,"Nicolai, Friedrich"
+Roter Besitzstempel auf dem Titelblatt: Zippora Wulff.,1,,Wulff,"Wulff, Zippora"
+"Rundstempel ""RUNGENHAGENS VERMAECHTNIS AN DIE SING-ACADEMIE"".",1,,Rungenhagen,Rungenhagens Vermächtnis (Sing-Akademie)
+"Sämtliche Stimmen mit Stempel ""SLev"".",1,,"Levy ""SLev""","Levy, Variante offen"
+"Sämtliche Stimmen mit Stempel ""Z Wulff"".",1,,Wulff,"Wulff, Zippora"
+"Schwarzer Rundstempel ""RUNGENHAGENS | VERMAECHTNISS | AN DIE | SING ACADEMIE"".",1,,Rungenhagen,Rungenhagens Vermächtnis (Sing-Akademie)
+"Schwarzer Rundstempel ""SINGACADEMIE"".",1,fp 19 | ngram 19 | lev2 34 | ppm 58,,Sing-Akademie
+"Sing-Akademie 515 (mit eigenem Titelblatt auf der Basso-Stimme). Alle Stimmen und Umschlag mit Stempel ""SLev"".",1,,"Levy ""SLev"" + Sing-Akademie","Levy, Variante offen"
+"Stempel ""Rungenhagen's Vermächtniss an die Sing-Academie""",1,ppm 32,Rungenhagen,Rungenhagens Vermächtnis (Sing-Akademie)
+"Stempel ""RUNGENHAGEN'S VERMAECHTNISS AN DIE SING ACADEMIE""",1,ngram 11 | lev2 29 | lev2 46,Rungenhagen,Rungenhagens Vermächtnis (Sing-Akademie)
+"Stempel ""Rungenhagen's Vermaechtniss an die Sing-Academie"".",1,ngram 11 | lev2 29 | lev2 36 | lev2 46 | ppm 32,Rungenhagen,Rungenhagens Vermächtnis (Sing-Akademie)
+"Stempel ""Rungenhagens Vermächtniss an die Sing-Akademie"".",1,ppm 32,Sing-Akademie + Rungenhagen,Rungenhagens Vermächtnis (Sing-Akademie)
+"Stempel ""Sing-Akademie zu Berlin"" auf dem zweiten Umschlag, Stempel des Archiv-Museums Kiew auf der ersten Notenseite, Stempel des Kiewer Konservatoriums in allen Stimmen.",1,,Kiew Konservatorium + Kiew Archiv-Museum + Sing-Akademie,Kiew Konservatorium + Kiew Archiv-Museum + Sing-Akademie
+"Stempel ""Sing-Akademie zu Berlin"" auf der ersten Partiturseite (f. 2r).",1,,Sing-Akademie,Sing-Akademie
+"Stempel ""Sing-Akademie zu Berlin"" auf p. III, Stempel des Archiv-Museums Kiew auf dem Titelblatt, auf p. III und auf p. 9, Stempel des Kiewer Konservatoriums in allen Stimmen.",1,,Kiew Konservatorium + Kiew Archiv-Museum + Sing-Akademie,Kiew Konservatorium + Kiew Archiv-Museum + Sing-Akademie
+"Stempel ""SLev"" (beide Stimmen).",1,,"Levy ""SLev""","Levy, Variante offen"
+"Stempel ""SLev"" auf dem Titelblatt der ersten Flöte.",1,,"Levy ""SLev""","Levy, Variante offen"
+Stempel Archiv-Museum Kiew,1,fp 15 | ngram 13 | lev2 44 | ppm 46 | ppm 65 | ppm 69,Kiew Archiv-Museum,Kiew Archiv-Museum
+Stempel der Sing-Akademie auf dem Deckeletikett und auf der Titelseite sämtlicher Stimmen.,1,,Sing-Akademie,Sing-Akademie
+"Stempel der Sing-Akademie auf den Vorsatzblättern, auf dem Titelblatt (mehrmals) und auf p. 1, 3 und 147.",1,,Sing-Akademie,Sing-Akademie
+Stempel der Sing-Akademie auf der (sonst leeren) Rückseite des Blatts.,1,,Sing-Akademie,Sing-Akademie
+Stempel der Sing-Akademie oben auf p. 1 beider Stimmen.,1,,Sing-Akademie,Sing-Akademie
+Stempel der Sing-Akademie zu Berlin,1,ppm 54,Sing-Akademie,Sing-Akademie
+Stempel des Archiv-Museums Kiew sowie des Kiewer Konservatoriums auf dem Umschlag und auf dem Titelblatt.,1,,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+"Stempel Konservatorium  Kiew, Stempel Archiv-Museum Kiew.",1,fp 1 | ngram 1 | lev2 5 | lev2 11 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 8 | ppm 9,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+"Stempel Konservatorium Kiew (fälschlich ""396"" eingetragen), Stempel Archiv-Museum Kiew.",1,,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+Stempel Konservatorium Kiew und Stempel Archiv-Museum Kiew (mehrmals).,1,,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+"Stempel Sing-Akademie zu Berlin, Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew.",1,,Kiew Konservatorium + Kiew Archiv-Museum + Sing-Akademie,Kiew Konservatorium + Kiew Archiv-Museum + Sing-Akademie
+Stempeln des Kiewer Konservatoriums und des Archiv-Museums Kiew.,1,,Kiew Konservatorium + Kiew Archiv-Museum,Kiew Konservatorium + Kiew Archiv-Museum
+"Stimme mit Stempel ""SLev""; fehlende Stimmen in SA 3396.",1,,"Levy ""SLev""","Levy, Variante offen"
+"Stimme mit Stempel ""SLev"". In der Satzfolge steht der 2. Satz an erster Stelle.",1,,"Levy ""SLev""","Levy, Variante offen"
+"Stimmen des ersten Stimmensatzes mit Stempel ""SLev"".",1,,"Levy ""SLev""","Levy, Variante offen"
+"Stimmen mit Rundstempel ""Z Wulff"".",1,,Wulff,"Wulff, Zippora"
+"Stimmen tragen jeweils den roten Rundstempel ""D Itzig"".",1,,,"Itzig, Daniel"
+Stimmensatz mit zwei Ouverturen zu Werken von G. F. Händel aus dem Besitz von Daniel Itzig (roter Stempel).,1,,,"Itzig, Daniel"
+Stimmensatz mit zwei Ouvertüren zu Werken von G. F. Händel aus dem Besitz von Sarah Levy (blauer Stempel).,1,,Levy,"Levy, Variante offen"
+"Titelblatt enthält Stempel: ""RUNGENHAGEN'S VERMAECHTNISS AN DIE SING ACADEMIE""",1,,Rungenhagen,Rungenhagens Vermächtnis (Sing-Akademie)
+"Titelseite mit Verlagsstempel und Stempel ""Cherubini"".",1,,,"Verlagsstempel + Stempel ""Cherubini"""
+"Titleblatt mit blauem Rundstempel ""SLev"".",1,lev2 33 | ppm 67,"Levy ""SLev""","Levy, Variante offen"
+Über dem Possessorvermerk auf dem Titelblatt ein schwarzer Rundstempel.,1,ppm 66,,unbekannt (schwarzer Rundstempel)
+"Unter dem Besitzstempel ""Sing-Akademie zu Berlin"" ist mit Blaustift eine nicht genau erkennbare Numerierung ""4357"" notiert.",1,,Sing-Akademie,Sing-Akademie
+Verschiedene Stempel der Sing-Akademie auf der Titelseite sämtlicher Stimmen.,1,,Sing-Akademie,Sing-Akademie
+"Violinstimme (f. 1 - 4) mit Stempel ""SLev"".",1,,"Levy ""SLev""","Levy, Variante offen"
+"Vorbesitzer: G. F. Schmidt (s. Stempel) und A. Kohne (vgl. ""No XI."")",1,,Schmidt (G. F.?),"Schmidt, G. F."

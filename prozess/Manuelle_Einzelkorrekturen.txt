@@ -1,0 +1,18 @@
+Manuelle Einzelkorrekturen (nicht in den Operationsverläufen enthalten)
+
+SA_Stempel_Vorkommen
+- SA 4110 (16): Stempel_Bild „unbekannt“ → „Schmidt, G. F.“ (Bildabgleich)
+- SA 3349: Stempel_Bild zurück auf „unbekannt (schwarzer Stempel)“ (Rücknahme einer irrtümlichen Sammeländerung)
+- SA 3850: Form „Trio NICOLAI“ → „Trio NICOLIA“ (Bildabgleich; RISM normalisiert die Lesung)
+- N.Mus. SA 6: Form „A“ → „unbestimmt“, GND_Stempel gelöscht („blau“ bezieht sich auf das Vorsatzblatt)
+
+SA_Stempel_Register
+- „Sing-Akademie zu Berlin“ → „Sing-Akademie“, GND_Stempel gelöscht (gilt nur für Form A)
+- GND_Stempel der beiden Kiewer Stempel manuell eingetragen (1140058126, 114006097X 
+)
+
+SA_Stempel_Formulierungen
+- Einzelentscheidungen in Stempel_Maria; das Ergebnis ist im CSV vollständig enthalten
+
+SA_Stempel_Texte
+- Stempel_245_Maria: Zuordnung der englischsprachigen [stamp]-Angaben aus 245 einzeln eingetragen; das Ergebnis steht in Stempel_gesamt (SA_Stempel_Texte.tsv)

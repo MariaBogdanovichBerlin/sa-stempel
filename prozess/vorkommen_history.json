@@ -1,0 +1,303 @@
+[
+  {
+    "op": "core/multivalued-cell-split",
+    "columnName": "Stempel_gesamt",
+    "keyColumnName": "rism_id",
+    "mode": "separator",
+    "separator": " + ",
+    "regex": false,
+    "description": "Split multi-valued cells in column Stempel_gesamt"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Stempel_gesamt",
+    "newColumnName": "Stempel",
+    "description": "Rename column Stempel_gesamt to Stempel"
+  },
+  {
+    "op": "core/fill-down",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "rism_id",
+    "description": "Fill down cells in column rism_id"
+  },
+  {
+    "op": "core/fill-down",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "852$c",
+    "description": "Fill down cells in column 852$c"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Stempel",
+    "expression": "grel:cell.cross(\"SA_Stempel_Register\", \"Stempel\")[0].cells[\"GND\"].value",
+    "onError": "set-to-blank",
+    "newColumnName": "GND",
+    "columnInsertIndex": 2,
+    "description": "Create column GND at index 2 based on column Stempel using expression grel:cell.cross(\"SA_Stempel_Register\", \"Stempel\")[0].cells[\"GND\"].value"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Stempel",
+    "expression": "grel:cell.cross(\"SA_Stempel_Register\", \"Stempel\")[0].cells[\"GND_Stempel\"].value",
+    "onError": "set-to-blank",
+    "newColumnName": "GND_Stempel",
+    "columnInsertIndex": 2,
+    "description": "Create column GND_Stempel at index 2 based on column Stempel using expression grel:cell.cross(\"SA_Stempel_Register\", \"Stempel\")[0].cells[\"GND_Stempel\"].value"
+  },
+  {
+    "op": "core/row-removal",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "text",
+          "name": "Stempel",
+          "columnName": "Stempel",
+          "query": "verl",
+          "mode": "text",
+          "caseSensitive": false,
+          "invert": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "description": "Remove rows"
+  },
+  {
+    "op": "core/row-removal",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "text",
+          "name": "Stempel",
+          "columnName": "Stempel",
+          "query": "kein",
+          "mode": "text",
+          "caseSensitive": false,
+          "invert": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "description": "Remove rows"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Stempel",
+    "expression": "grel:with(cells[\"rism_id\"].value.cross(\"SA_Stempel_Texte\", \"rism_id\")[0].cells[\"Stempel_Belege\"].value, b, forEach(filter(b.split(/ \\|\\| (?=[^|]*? ← )/), seg, inArray(seg.split(\" ← \")[0].split(\" + \"), value)), seg, seg.substring(seg.indexOf(\" ← \") + 3)).uniques().join(\" || \"))",
+    "onError": "set-to-blank",
+    "newColumnName": "Beschreibung",
+    "columnInsertIndex": 2,
+    "description": "Create column Beschreibung at index 2 based on column Stempel using expression grel:with(cells[\"rism_id\"].value.cross(\"SA_Stempel_Texte\", \"rism_id\")[0].cells[\"Stempel_Belege\"].value, b, forEach(filter(b.split(/ \\|\\| (?=[^|]*? ← )/), seg, inArray(seg.split(\" ← \")[0].split(\" + \"), value)), seg, seg.substring(seg.indexOf(\" ← \") + 3)).uniques().join(\" || \"))"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "rism_id",
+    "expression": "grel:with(filter(forNonBlank(value.cross(\"SA_Stempel_Texte\", \"rism_id\")[0].cells[\"856$u\"].value, u, u, \"\").split(\" || \"), s, s.contains(\"staatsbibliothek-berlin.de\")), own, if(own.length() > 0, own[0], with(cells[\"852$c\"].value.replace(/ \\(\\d+\\)$/, \"\").cross(\"SA_Stempel_Texte\", \"852$c\"), p, if(p.length() > 0, with(filter(forNonBlank(p[0].cells[\"856$u\"].value, u, u, \"\").split(\" || \"), s, s.contains(\"staatsbibliothek-berlin.de\")), pu, if(pu.length() > 0, \"Band: \" + pu[0], \"\")), \"\"))))",
+    "onError": "set-to-blank",
+    "newColumnName": "Digitalisat",
+    "columnInsertIndex": 1,
+    "description": "Create column Digitalisat at index 1 based on column rism_id using expression grel:with(filter(forNonBlank(value.cross(\"SA_Stempel_Texte\", \"rism_id\")[0].cells[\"856$u\"].value, u, u, \"\").split(\" || \"), s, s.contains(\"staatsbibliothek-berlin.de\")), own, if(own.length() > 0, own[0], with(cells[\"852$c\"].value.replace(/ \\(\\d+\\)$/, \"\").cross(\"SA_Stempel_Texte\", \"852$c\"), p, if(p.length() > 0, with(filter(forNonBlank(p[0].cells[\"856$u\"].value, u, u, \"\").split(\" || \"), s, s.contains(\"staatsbibliothek-berlin.de\")), pu, if(pu.length() > 0, \"Band: \" + pu[0], \"\")), \"\"))))"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Stempel",
+    "expression": "grel:value",
+    "onError": "set-to-blank",
+    "newColumnName": "Stempel_Bild",
+    "columnInsertIndex": 3,
+    "description": "Create column Stempel_Bild at index 3 based on column Stempel using expression grel:value"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Stempel_Bild",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Levy, Variante offen"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Sara"
+      }
+    ],
+    "description": "Mass edit cells in column Stempel_Bild"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Stempel_Bild",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Levy, Samuel"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Sara"
+      }
+    ],
+    "description": "Mass edit cells in column Stempel_Bild"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Stempel_Bild",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "unbekannt (schwarzer Rundstempel; Schmidt?)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Schmidt, G. F."
+      }
+    ],
+    "description": "Mass edit cells in column Stempel_Bild"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Stempel_Bild",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "unbekannt (schwarzer Stempel)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Schmidt, G. F."
+      }
+    ],
+    "description": "Mass edit cells in column Stempel_Bild"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Stempel_Bild",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "unbekannt (schwarzer Rundstempel)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Schmidt, G. F."
+      }
+    ],
+    "description": "Mass edit cells in column Stempel_Bild"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Beschreibung",
+    "expression": "grel:with(cells[\"Stempel_Bild\"].value, s,\n if(s == \"Sing-Akademie\",\n  if(or(value.contains(\"SINGACADEMIE\"), value.contains(\"SING-ACADEMIE\"), value.contains(\"Sing-Academie\"), value.contains(\"Schwarzer Rundstempel\")), \"B\",\n   if(or(value.contains('ZU BERLIN\"'), value.contains('zu Berlin\"'), value.contains(\"blau\")), \"A\", \"unbestimmt\")),\n if(s == \"Nicolai, Friedrich\",\n  if(value.contains(\"NICOLAJ\"), \"Sinfonie NICOLAJ\",\n   if(value.contains(\"NICOLIA\"), \"Trio NICOLIA\",\n    if(value.contains(\"SINFONIE\"), \"Sinfonie NICOLAI\",\n     if(value.contains(\"TRIO\"), \"Trio NICOLAI\", \"unbestimmt\")))),\n \"\")))",
+    "onError": "set-to-blank",
+    "newColumnName": "Form",
+    "columnInsertIndex": 5,
+    "description": "Create column Form at index 5 based on column Beschreibung using expression grel:with(cells[\"Stempel_Bild\"].value, s,\n if(s == \"Sing-Akademie\",\n  if(or(value.contains(\"SINGACADEMIE\"), value.contains(\"SING-ACADEMIE\"), value.contains(\"Sing-Academie\"), value.contains(\"Schwarzer Rundstempel\")), \"B\",\n   if(or(value.contains('ZU BERLIN\"'), value.contains('zu Berlin\"'), value.contains(\"blau\")), \"A\", \"unbestimmt\")),\n if(s == \"Nicolai, Friedrich\",\n  if(value.contains(\"NICOLAJ\"), \"Sinfonie NICOLAJ\",\n   if(value.contains(\"NICOLIA\"), \"Trio NICOLIA\",\n    if(value.contains(\"SINFONIE\"), \"Sinfonie NICOLAI\",\n     if(value.contains(\"TRIO\"), \"Trio NICOLAI\", \"unbestimmt\")))),\n \"\")))"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Stempel_Bild",
+    "expression": "grel:with(cells[\"852$c\"].value + \"|\" + cells[\"Stempel_Bild\"].value, k,\n if(inArray([\n  \"SA 330|Kiew Archiv-Museum\", \"SA 2039|Levy, Sara\", \"SA 2062|Kiew Konservatorium\",\n  \"SA 2118|unbekannt (rot-braun, drei Köpfe)\", \"SA 2118|Kiew Archiv-Museum\",\n  \"SA 2471|Nicolai, Friedrich\", \"SA 3060|Stempel „K“ (Besitzer unbekannt)\",\n  \"SA 3749|Kiew Konservatorium\", \"SA 3850|Nicolai, Friedrich\", \"SA 3872|Nicolai, Friedrich\",\n  \"SA 4617|Wulff, Zippora\", \"SA 3966|Schmidt, G. F.\", \"SA 3645|Levy, Sara\",\n  \"SA 3624|Nicolai, Friedrich\", \"SA 3600|Nicolai, Friedrich\", \"SA 2801|Itzig, Daniel\",\n  \"SA 2635|Wulff, Zippora\", \"SA 2265|Nicolai, Friedrich\",\n  \"SA 167|Rungenhagens Vermächtnis (Sing-Akademie)\", \"SA 5127|Sing-Akademie\",\n  \"SA 4046 (10)|Schmidt, G. F.\", \"SA 4046 (11)|Schmidt, G. F.\", \"SA 4046 (13)|Schmidt, G. F.\",\n  \"SA 4046 (14)|Schmidt, G. F.\", \"SA 4046 (15)|Schmidt, G. F.\", \"SA 4046 (26)|Schmidt, G. F.\",\n  \"SA 4110 (16)|Schmidt, G. F.\", \"SA 3921|Levy, Sara\", \"SA 4939|Sing-Akademie\",\n  \"SA 4659|Sing-Akademie\"], k), \"Bildabgleich\",\n  if(cells[\"Stempel_Bild\"].value != cells[\"Stempel\"].value, \"Analogie\", \"Katalog\")))",
+    "onError": "set-to-blank",
+    "newColumnName": "Grundlage",
+    "columnInsertIndex": 4,
+    "description": "Create column Grundlage at index 4 based on column Stempel_Bild using expression grel:with(cells[\"852$c\"].value + \"|\" + cells[\"Stempel_Bild\"].value, k,\n if(inArray([\n  \"SA 330|Kiew Archiv-Museum\", \"SA 2039|Levy, Sara\", \"SA 2062|Kiew Konservatorium\",\n  \"SA 2118|unbekannt (rot-braun, drei Köpfe)\", \"SA 2118|Kiew Archiv-Museum\",\n  \"SA 2471|Nicolai, Friedrich\", \"SA 3060|Stempel „K“ (Besitzer unbekannt)\",\n  \"SA 3749|Kiew Konservatorium\", \"SA 3850|Nicolai, Friedrich\", \"SA 3872|Nicolai, Friedrich\",\n  \"SA 4617|Wulff, Zippora\", \"SA 3966|Schmidt, G. F.\", \"SA 3645|Levy, Sara\",\n  \"SA 3624|Nicolai, Friedrich\", \"SA 3600|Nicolai, Friedrich\", \"SA 2801|Itzig, Daniel\",\n  \"SA 2635|Wulff, Zippora\", \"SA 2265|Nicolai, Friedrich\",\n  \"SA 167|Rungenhagens Vermächtnis (Sing-Akademie)\", \"SA 5127|Sing-Akademie\",\n  \"SA 4046 (10)|Schmidt, G. F.\", \"SA 4046 (11)|Schmidt, G. F.\", \"SA 4046 (13)|Schmidt, G. F.\",\n  \"SA 4046 (14)|Schmidt, G. F.\", \"SA 4046 (15)|Schmidt, G. F.\", \"SA 4046 (26)|Schmidt, G. F.\",\n  \"SA 4110 (16)|Schmidt, G. F.\", \"SA 3921|Levy, Sara\", \"SA 4939|Sing-Akademie\",\n  \"SA 4659|Sing-Akademie\"], k), \"Bildabgleich\",\n  if(cells[\"Stempel_Bild\"].value != cells[\"Stempel\"].value, \"Analogie\", \"Katalog\")))"
+  },
+  {
+    "op": "core/row-removal",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Stempel",
+          "expression": "value",
+          "columnName": "Stempel",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Levy, Samuel",
+                "l": "Levy, Samuel"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "description": "Remove rows"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "GND_Stempel",
+    "expression": "grel:if(and(cells[\"Stempel_Bild\"].value == \"Sing-Akademie\", cells[\"Form\"].value != \"A\"), \"\", value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column GND_Stempel using expression grel:if(and(cells[\"Stempel_Bild\"].value == \"Sing-Akademie\", cells[\"Form\"].value != \"A\"), \"\", value)"
+  }
+]

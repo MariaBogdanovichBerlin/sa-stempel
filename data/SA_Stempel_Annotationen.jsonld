@@ -1,0 +1,1953 @@
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "type": "AnnotationPage",
+  "label": "Stempelabdrucke im Archiv der Sing-Akademie zu Berlin",
+  "items": [
+    {
+      "id": "urn:uuid:195de1ae-ddf7-4357-b9f9-497c7111f35d",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Sing-Akademie",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "classifying",
+          "value": "Stempelform: A: Harfe, „SING-AKADEMIE ZU BERLIN“",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "identifying",
+          "source": "https://d-nb.info/gnd/1140057324"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/2118215-2"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "SING-AKADEMIE ZU BERLIN"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: rund; Farbe: violett; Technik: Farbstempel; Motiv: Harfe; Größe: ca. 25.7 × 24.9 mm; Lage: oben Mitte; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: im Katalog nicht erwähnt",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469033000"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/779447921-0001/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN779447921/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=1128,807,298,288"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/779447921-0001",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "1128,807,298,288"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:41854a4f-2e99-4933-b1b4-7b0600f9e184",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Kiew Archiv-Museum",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "identifying",
+          "source": "https://d-nb.info/gnd/1140058126"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/10082385-3"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "Державний комітет архівів України | Центральний державний архів-музей літератури і мистецтва України | Ідентифікаційний код 03494296 | 01025, м. Київ, вул. Володимирська, 22-а"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: rechteckig; Farbe: blau; Technik: Farbstempel; Größe: ca. 60.3 × 27.4 mm; Lage: unten links; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: stimmt überein; \"Stempel Archiv-Museum Kiew.\"",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469033000"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/779447921-0001/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN779447921/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=313,3278,698,317"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/779447921-0001",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "313,3278,698,317"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:7dc9a468-e254-48ae-a925-390e2fcaff98",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Levy, Sara",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "classifying",
+          "value": "Stempelform: „SSLev“, Kursive mit verschlungenem Doppel-S, hochgestelltes i, Doppelkreis",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/124505937"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "SSLev"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: rund; Farbe: blau; Technik: Farbstempel; Größe: ca. 28.0 × 30.4 mm; Lage: oben rechts; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: stimmt überein; Beschaffungsquelle: Mit Besitzstempel \"S Levi\".",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469203900"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/84574660X-0001/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN84574660X/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=1948,552,326,354"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/84574660X-0001",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "1948,552,326,354"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:0ba885ef-d93f-4f05-9495-0cf69080c0fb",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Kiew Konservatorium",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "identifying",
+          "source": "https://d-nb.info/gnd/114006097X"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/3008379-5"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "Киевская ордена Ленина Госконсерватория | Библиотека | Инвент. №"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: rechteckig; Farbe: violett; Technik: Farbstempel; Größe: ca. 57.5 × 27.8 mm; Lage: unten rechts; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: stimmt überein; \"Stempel Konservatorium Kiew\"",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469206200"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/843636262-0002/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN843636262/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=1374,2249,563,186"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/843636262-0002",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "1651,3961,676,327"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:19564a23-8ce2-4c2d-b258-59bfdedd26be",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "unbekannt (rot-braun, drei Köpfe)",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: rund; Farbe: rotbraun; Technik: Farbstempel; Motiv: drei Köpfe; Größe: ca. 27.7 × 29.6 mm; Lage: oben Mitte; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: stimmt überein; \"...einen rot-braunen Rundstempel (vermutlich drei Köpfe).\"",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469211800"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/84362115X-0001/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN84362115X/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=1074,637,315,337"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/84362115X-0001",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "1074,637,315,337"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:62347d70-c3ef-465a-bdc4-2f8f2b28dc52",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Kiew Archiv-Museum",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "identifying",
+          "source": "https://d-nb.info/gnd/1140058126"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/10082385-3"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "Державний комітет архівів України | Центральний державний архів-музей літератури і мистецтва України | Ідентифікаційний код 03494296 | 01025, м. Київ, вул. Володимирська, 22-а"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: rechteckig; Farbe: blau; Technik: Farbstempel; Größe: ca. 61.1 × 30.3 mm; Lage: unten links; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: stimmt überein; \"Stempel Archiv-Museum Kiew.\"",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469211800"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/84362115X-0001/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN84362115X/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=508,3431,700,347"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/84362115X-0001",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "508,3431,700,347"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:2eb6dcb3-1de2-4fcd-81c8-a65abb245139",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Nicolai, Friedrich",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "classifying",
+          "value": "Stempelform: Sinfonie: „FR. NICOLAJ | SINFONIE NO.“",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/118587668"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "FR. NICOLAJ | SINFONIE NO. 4"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: sonstige; Farbe: rot; Technik: Farbstempel; Größe: ca. 51.4 × 23.2 mm; Lage: unten rechts; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: stimmt überein; Beschaffungsquelle: Mit Besitzstempel \"FR NICOLAJ | SINFONIE NO. 4\".",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469247100"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/776719424-0001/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN776719424/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=1361,2774,449,217"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/776719424-0001",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "1723,3273,568,256"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:374186e5-b258-4672-97a1-085c519ebc26",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Stempel „K“ (Besitzer unbekannt)",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "K"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: sonstige; Farbe: schwarz; Technik: Farbstempel; Größe: ca. 9.0 × 10.4 mm; Lage: unten rechts; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: stimmt überein; [bottom down black stamp \"K\"]",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469306000"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/777446480-0001/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN777446480/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=1857,2689,76,81"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/777446480-0001",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "2636,4126,108,125"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:cea75b3e-2504-40bd-b43c-9d8c833963f1",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Kiew Konservatorium",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "identifying",
+          "source": "https://d-nb.info/gnd/114006097X"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/3008379-5"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "Киевская ордена Ленина Госконсерватория | Библиотека | Инвент. №"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: rechteckig; Farbe: violett; Technik: Farbstempel; Größe: ca. 57.4 × 26.5 mm; Lage: unten rechts; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: stimmt überein; \"Stempel Konservatorium Kiew\"\nInventarnummer handschriftlich, noch nicht gelesen",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469374900"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/844119547-0001/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN844119547/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=1304,2498,560,212"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/844119547-0001",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "1616,3776,694,321"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:1a60bfd1-2336-44c9-88c5-d953e7be2f9e",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Nicolai, Friedrich",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "classifying",
+          "value": "Stempelform: Trio: „FR.NICOLIA TRIO NO“ (Druckfehler im Stempel)",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/118587668"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "FR.NICOLIA TRIO NO 26"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: sonstige; Farbe: rotbraun; Technik: Farbstempel; Größe: ca. 73.6 × 13.6 mm; Lage: unten rechts; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: teilweise; Druckfehler im Stempel „NICOLIA“; RISM normalisiert hier zu „NICOLAI“\n [stamp: \"FR. NICOLAI TRIO NO 26\"]",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469385000"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/780476093-0001/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN780476093/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=1645,3323,879,162"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/780476093-0001",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "1645,3323,879,162"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:626211b2-1a57-4378-8926-573b47679097",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Nicolai, Friedrich",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "classifying",
+          "value": "Stempelform: Trio: „FR.NICOLIA TRIO NO“ (Druckfehler im Stempel)",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/118587668"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "FR.NICOLIA TRIO NO 29"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: sonstige; Farbe: rotbraun; Technik: Farbstempel; Größe: ca. 72.4 × 18.2 mm; Lage: unten rechts; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: stimmt überein; Druckfehler im Stempel „NICOLIA“\n[stamp: \"FR.NICOLIA [!] TRIO NO 29\"]",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469387200"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/846313987-0001/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN846313987/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=1380,2420,751,171"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/846313987-0001",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "1589,3081,865,218"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:ab691186-247f-4c06-92dc-4b20dd268779",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Wulff, Zippora",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/1065846525"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "ZWulff"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: rund; Farbe: rot; Technik: Farbstempel; Größe: ca. 27.3 × 24.8 mm; Lage: oben rechts; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: stimmt überein",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469461700"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/832853755-0001/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN832853755/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=398,117,43,95"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/832853755-0001",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "3009,364,326,296"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:4aa03d62-875d-49fe-b837-8b0046344675",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Schmidt, G. F.",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "classifying",
+          "value": "Stempelform: Spiegelmonogramm im Doppelkreis",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/104160802"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: rund; Farbe: schwarz; Technik: Farbstempel; Größe: ca. 35.7 × 36.7 mm; Lage: unten links; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: im Katalog nicht erwähnt; Monogrammstempel identisch mit SA 3966; Abdruck in RISM nicht verzeichnet",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469404609"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/855620366-0067/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN855620366/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=117,622,90,92"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/855620366-0067",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "607,3216,464,476"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:e0ad2a63-9482-413d-9b54-868f22920cb3",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Schmidt, G. F.",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "classifying",
+          "value": "Stempelform: Spiegelmonogramm im Doppelkreis",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/104160802"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Handschriftlicher Vermerk neben dem Stempel: Г. Ф. Шмитъ (hs. Besitzvermerk, kyrillisch)",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: rund; Farbe: schwarz; Technik: Farbstempel; Größe: ca. 39.4 × 40.9 mm; Lage: unten links; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: teilweise; Monogrammstempel identisch mit SA 3966\nÜber dem Possessorvermerk auf dem Titelblatt ein schwarzer Rundstempel.\nBesitzer und Monogramm im Katalog nicht angegeben.",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469404610"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/855620366-0075/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN855620366/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=88,623,104,98"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/855620366-0075",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "411,3221,488,506"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:8751a21b-333d-4e8e-9c14-56c476aa1679",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Schmidt, G. F.",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "classifying",
+          "value": "Stempelform: Spiegelmonogramm im Doppelkreis",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/104160802"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Handschriftlicher Vermerk neben dem Stempel: Г. Ф. Шмитъ (hs. Besitzvermerk, kyrillisch)",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: rund; Farbe: schwarz; Technik: Farbstempel; Größe: ca. 39.0 × 43.3 mm; Lage: unten links; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: teilweise; Monogrammstempel identisch mit SA 3966\nNeben dem Possessorvermerk auf dem Titelblatt ein schwarzer Rundstempel.\nBesitzer und Monogramm im Katalog nicht angegeben.",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469404613"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/855620366-0095/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN855620366/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=73,695,97,105"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/855620366-0095",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "353,3440,467,518"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:d0c093ec-3e89-4dbe-aad2-ff1c4d9b8d2d",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Schmidt, G. F.",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "classifying",
+          "value": "Stempelform: Spiegelmonogramm im Doppelkreis",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/104160802"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Handschriftlicher Vermerk neben dem Stempel: Г. Ф. Шмитъ (hs. Besitzvermerk, kyrillisch)",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: rund; Farbe: schwarz; Technik: Farbstempel; Größe: ca. 39.5 × 40.5 mm; Lage: Mitte; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: teilweise; Monogrammstempel identisch mit SA 3966\nAuf dem Titelblatt oben und unten jeweils ein schwarzer Rundstempel.\nBesitzer und Monogramm im Katalog nicht angegeben.",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469404615"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/855620366-0111/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN855620366/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=153,531,96,96"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/855620366-0111",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "754,2677,470,482"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:ff73d51f-6b45-47fd-aff4-dbd421a95d4d",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Schmidt, G. F.",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "classifying",
+          "value": "Stempelform: Spiegelmonogramm im Doppelkreis",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/104160802"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: rund; Farbe: schwarz; Technik: Farbstempel; Größe: ca. 40.8 × 40.8 mm; Lage: unten links; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: stimmt überein; mit schwarzem Rundstempel versehen",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469396600"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/1016191731-0001/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN1016191731/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=78,736,102,100"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/1016191731-0001",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "382,3645,496,496"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:6415e543-b95b-4740-8de3-474ea623a315",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Sing-Akademie",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "classifying",
+          "value": "Stempelform: A: Harfe, „SING-AKADEMIE ZU BERLIN“",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "identifying",
+          "source": "https://d-nb.info/gnd/1140057324"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/2118215-2"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "SING-AKADEMIE ZU BERLIN"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: rund; Farbe: violett; Technik: Farbstempel; Motiv: Harfe; Größe: ca. 27.4 × 28.3 mm; Lage: oben rechts; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: im Katalog nicht erwähnt",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469364500"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/1677328738-0001/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN1677328738/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=1956,169,329,340"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/1677328738-0001",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "1956,169,329,340"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:b3d94efe-8cf4-440a-aab6-24ab697a1df1",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Levy, Sara",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "classifying",
+          "value": "Stempelform: „SSLev“, Kursive mit verschlungenem Doppel-S, hochgestelltes i, Doppelkreis",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/124505937"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "SSLev"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: rund; Farbe: blau; Technik: Farbstempel; Größe: ca. 28.3 × 29.3 mm; Lage: oben rechts; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: stimmt überein",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469364500"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/1677328738-0001/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN1677328738/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=2285,319,340,351"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/1677328738-0001",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "2285,319,340,351"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:81b351e5-8730-4088-87c3-e6d2efa92b77",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Nicolai, Friedrich",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "classifying",
+          "value": "Stempelform: Trio: „FR.NICOLAI TRIO NO“",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/118587668"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "FR.NICOLAI TRIO NO 20"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: sonstige; Farbe: rotbraun; Technik: Farbstempel; Größe: ca. 76.4 × 15.0 mm; Lage: unten Mitte; Zustand: teilweise abgedruckt",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: stimmt überein",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469362400"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/833606093-0001/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN833606093/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=1253,2886,859,169"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/833606093-0001",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "1253,2886,859,169"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:94dddac5-088b-4c06-9d1e-6fa86b4b731b",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Nicolai, Friedrich",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "classifying",
+          "value": "Stempelform: Trio: „FR.NICOLAI TRIO NO“",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/118587668"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "FR.NICOLAI TRIO NO 36"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: sonstige; Farbe: rotbraun; Technik: Farbstempel; Größe: ca. 70.8 × 10.9 mm; Lage: unten Mitte; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: stimmt überein",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469360000"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/818114649-0001/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN818114649/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=288,743,184,28"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/818114649-0001",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "1333,3525,852,131"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:d70bb83e-53e7-4180-b124-6c64dddf6fa5",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Itzig, Daniel",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/117212822"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "D Itz."
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: rund; Farbe: rotbraun; Technik: Farbstempel; Größe: ca. 27.4 × 27.0 mm; Lage: oben rechts; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: stimmt überein",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469280100"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/798795433-0005/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN798795433/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=404,97,75,69"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/798795433-0005",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "1749,449,325,320"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:d14af6a9-c482-45f7-9eee-48ed410119f9",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Wulff, Zippora",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/1065846525"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "ZWulff"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: rund; Farbe: rot; Technik: Farbstempel; Größe: ca. 27.0 × 24.5 mm; Lage: oben Mitte; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: stimmt überein",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469263500"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/806870508-0065/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN806870508/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=256,207,65,58"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/806870508-0065",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "1278,1057,322,293"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:88422477-e215-4bd0-868b-846fc543de2d",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Nicolai, Friedrich",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "classifying",
+          "value": "Stempelform: Sinfonie: „FR. NICOLAI | SINFONIE NO.“",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/118587668"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "FR. NICOLAI | SINFONIE NO. 37"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: sonstige; Farbe: rotbraun; Technik: Farbstempel; Größe: ca. 46.7 × 15.9 mm; Lage: unten rechts; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: stimmt überein; Mit rotem Besitzstempel \"FR. NICOLAI | SINFONIE NO. 37\"",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469226500"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/1837946159-0009/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN1837946159/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=432,730,111,37"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/1837946159-0009",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "2155,3725,552,188"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:1cd54055-941f-48d9-bf8a-082c89e71e7a",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Rungenhagens Vermächtnis (Sing-Akademie)",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/116707801"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "RUNGENHAGEN'S VERMAECHTNISS AN DIE SING ACADEMIE"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: rund; Farbe: schwarz; Technik: Farbstempel; Lage: Mitte; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: stimmt überein; Stempel \"Rungenhagen's Vermaechtniss an die Sing-Academie\".",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469016700"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/1927249597-0003/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN1927249597/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=1739,1483,330,330"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/1927249597-0003",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "1739,1483,330,330"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:a1a7aef9-82d9-42db-888a-09d1f21f1082",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Sing-Akademie",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "classifying",
+          "value": "Stempelform: B: Lyra im Kranz, „SINGACADEMIE“",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/2118215-2"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "SINGACADEMIE"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: rund; Farbe: schwarz; Technik: Farbstempel; Motiv: Lyra im Kranz; Lage: Mitte; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: im Katalog nicht erwähnt",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469016700"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/1927249597-0003/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN1927249597/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=2031,1425,280,280"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/1927249597-0003",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "2031,1425,280,280"
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:uuid:04d6421a-ffd7-4e35-a942-8641e7233c14",
+      "type": "Annotation",
+      "motivation": [
+        "identifying",
+        "describing"
+      ],
+      "created": "2026-12-26",
+      "creator": {
+        "type": "Person",
+        "name": "Maria Bogdanovich"
+      },
+      "body": [
+        {
+          "type": "TextualBody",
+          "purpose": "tagging",
+          "value": "Sing-Akademie",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "classifying",
+          "value": "Stempelform: B: Lyra im Kranz, „SINGACADEMIE“",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://d-nb.info/gnd/2118215-2"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "transcribing",
+          "value": "SINGACADEMIE"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "describing",
+          "value": "Form: rund; Farbe: schwarz; Technik: Farbstempel; Motiv: Lyra im Kranz; Größe: ca. 27.3 × 26.4 mm; Lage: unten Mitte; Zustand: vollständig",
+          "language": "de"
+        },
+        {
+          "type": "TextualBody",
+          "purpose": "assessing",
+          "value": "Zuordnung: sicher; Katalog: stimmt überein",
+          "language": "de"
+        },
+        {
+          "type": "SpecificResource",
+          "purpose": "linking",
+          "source": "https://rism.online/sources/469512700"
+        }
+      ],
+      "target": [
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/766163857-0003/canvas",
+          "partOf": "https://content.staatsbibliothek-berlin.de/dc/PPN766163857/manifest",
+          "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=225,616,78,69"
+          }
+        },
+        {
+          "type": "SpecificResource",
+          "source": "https://content.staatsbibliothek-berlin.de/dc/766163857-0003",
+          "selector": {
+            "type": "ImageApiSelector",
+            "region": "946,2829,328,317"
+          }
+        }
+      ]
+    }
+  ]
+}

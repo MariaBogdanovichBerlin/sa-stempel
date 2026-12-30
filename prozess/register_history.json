@@ -1,0 +1,257 @@
+[
+  {
+    "op": "core/row-removal",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "text",
+          "name": "Stempel",
+          "columnName": "Stempel",
+          "query": "verlag",
+          "mode": "text",
+          "caseSensitive": false,
+          "invert": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "description": "Remove rows"
+  },
+  {
+    "op": "core/row-removal",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "text",
+          "name": "Stempel",
+          "columnName": "Stempel",
+          "query": "kein",
+          "mode": "text",
+          "caseSensitive": false,
+          "invert": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "description": "Remove rows"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Stempel",
+    "expression": "grel:value",
+    "onError": "set-to-blank",
+    "newColumnName": "GND_Name",
+    "columnInsertIndex": 1,
+    "description": "Create column GND_Name at index 1 based on column Stempel using expression grel:value"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "text",
+          "name": "GND_Name",
+          "columnName": "GND_Name",
+          "query": "unbek",
+          "mode": "text",
+          "caseSensitive": false,
+          "invert": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "GND_Name",
+    "expression": "grel:null",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column GND_Name using expression grel:null"
+  },
+  {
+    "op": "core/recon",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "GND_Name",
+    "config": {
+      "mode": "standard-service",
+      "service": "https://lobid.org/gnd/reconcile",
+      "identifierSpace": "https://d-nb.info/gnd/",
+      "schemaSpace": "https://d-nb.info/standards/elementset/gnd#AuthorityResource",
+      "type": {
+        "id": "DifferentiatedPerson",
+        "name": "Individualisierte Person"
+      },
+      "autoMatch": true,
+      "batchSize": 10,
+      "columnDetails": [],
+      "limit": 0
+    },
+    "description": "Reconcile cells in column GND_Name to type DifferentiatedPerson"
+  },
+  {
+    "op": "core/recon-discard-judgments",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "GND_Name: judgment",
+          "expression": "forNonBlank(cell.recon.judgment, v, v, if(isNonBlank(value), \"(unreconciled)\", \"(blank)\"))",
+          "columnName": "GND_Name",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "new",
+                "l": "new"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "GND_Name",
+    "clearData": true,
+    "description": "Discard recon judgments and clear recon data for cells in column GND_Name"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "GND_Name",
+    "expression": "grel:cell.recon.match.id",
+    "onError": "set-to-blank",
+    "newColumnName": "GND",
+    "columnInsertIndex": 2,
+    "description": "Create column GND at index 2 based on column GND_Name using expression grel:cell.recon.match.id"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "GND",
+    "expression": "grel:\"\"",
+    "onError": "set-to-blank",
+    "newColumnName": "GND_Stempel",
+    "columnInsertIndex": 3,
+    "description": "Create column GND_Stempel at index 3 based on column GND using expression grel:\"\""
+  },
+  {
+    "op": "core/row-removal",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Stempel",
+          "expression": "value",
+          "columnName": "Stempel",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "unbekannt (schwarzer Rundstempel)",
+                "l": "unbekannt (schwarzer Rundstempel)"
+              }
+            },
+            {
+              "v": {
+                "v": "Levy, Samuel",
+                "l": "Levy, Samuel"
+              }
+            },
+            {
+              "v": {
+                "v": "unbekannt (schwarzer Rundstempel; Schmidt?)",
+                "l": "unbekannt (schwarzer Rundstempel; Schmidt?)"
+              }
+            },
+            {
+              "v": {
+                "v": "Levy, Variante offen",
+                "l": "Levy, Variante offen"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "description": "Remove rows"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Stempel",
+    "expression": "grel:if(or(value.startsWith(\"unbekannt\"), value.startsWith(\"Stempel „K“\")), \"\",\n if(or(value.contains(\"vermutlich\"), value.contains(\"laut Zelter\"), value == \"Schmidt, G. F.\"), \"wahrscheinlich\", \"sicher\"))",
+    "onError": "set-to-blank",
+    "newColumnName": "Sicherheit",
+    "columnInsertIndex": 1,
+    "description": "Create column Sicherheit at index 1 based on column Stempel using expression grel:if(or(value.startsWith(\"unbekannt\"), value.startsWith(\"Stempel „K“\")), \"\",\n if(or(value.contains(\"vermutlich\"), value.contains(\"laut Zelter\"), value == \"Schmidt, G. F.\"), \"wahrscheinlich\", \"sicher\"))"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Sicherheit",
+    "expression": "grel:if(cells[\"Stempel\"].value.contains(\"laut Zelter\"), \"Zelter-Katalog\", if(value == \"sicher\", \"genannt\", if(value == \"wahrscheinlich\", \"vermutet\", value)))",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Sicherheit using expression grel:if(cells[\"Stempel\"].value.contains(\"laut Zelter\"), \"Zelter-Katalog\", if(value == \"sicher\", \"genannt\", if(value == \"wahrscheinlich\", \"vermutet\", value)))"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Anzahl",
+    "expression": "grel:cells[\"Stempel\"].value.cross(\"SA_Stempel_Vorkommen\", \"Stempel_Bild\").length()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Anzahl using expression grel:cells[\"Stempel\"].value.cross(\"SA_Stempel_Vorkommen\", \"Stempel_Bild\").length()"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Anzahl",
+    "expression": "grel:cells[\"Stempel\"].value.cross(\"SA_Stempel_Vorkommen\", \"Stempel_Bild\").length()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Anzahl using expression grel:cells[\"Stempel\"].value.cross(\"SA_Stempel_Vorkommen\", \"Stempel_Bild\").length()"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Sicherheit",
+    "newColumnName": "Zuschreibung",
+    "description": "Rename column Sicherheit to Zuschreibung"
+  }
+]

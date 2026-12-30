@@ -1,0 +1,37 @@
+﻿tabelle;spalte;bedeutung;quelle;herleitung
+Vorkommen;Beschreibung;Formulierung des Katalogs zu diesem Stempel;RISM;aus 500/541/561/245, je Stempel ausgewählt (OpenRefine)
+Vorkommen;Grundlage;worauf die Zuordnung beruht;abgeleitet;Bildabgleich / Analogie / Katalog (Formel, s. vorkommen_history)
+Formen;groesse_mm;Breite × Höhe des Referenzabdrucks;abgeleitet;aus Pixelmaß und Blattformat 300$c
+Formen;form_id;Kennung der Stempelform;abgeleitet;bei Erstellung der Tabelle vergeben
+Formen;stempel;Name des Stempels;abgeleitet;wie Register.Stempel und Vorkommen.Stempel_Bild
+Formen;form;Form bei Stempeln mit mehreren Formen;Bild;"nach Abgleich der Abdrucke; wie Vorkommen.Form"
+Formen;beschreibung;Form, Farbe, Text oder Motiv des Stempels;Bild;aus den Angaben des Referenzabdrucks
+Formen;besitzer_gnd;GND des Besitzers;GND;aus Register.GND
+Formen;stempel_gnd;GND-Datensatz des Stempels, falls vorhanden;GND;"aus Abdrucke.gnd_stempel; nur für drei Stempel vorhanden"
+Formen;zuschreibung;Grundlage der Besitzerzuschreibung;abgeleitet;aus Register.Zuschreibung
+Formen;referenzabdruck;Abdruck, der die Form vertritt;Bild;"Abdrucke.datei; gewählt nach Vollständigkeit und Lesbarkeit"
+Formen;bild;Bildausschnitt des Referenzabdrucks;abgeleitet;aus Abdrucke.url_ausschnitt (IIIF Image API)
+Register;Stempel;Name des Stempels in normierter Form;abgeleitet;aus den Formulierungen des Katalogs gebildet (Formulierungen.Stempel_Maria), nach Bildabgleich bereinigt
+Register;Zuschreibung;"genannt = im Katalog ohne Vorbehalt; vermutet = im Katalog „vermutlich“ oder erschlossen; Zelter-Katalog = aus zweiter Hand; leer = unbekannt";abgeleitet;Formel, s. register_history
+Register;GND_Name;Ansetzung des Besitzers in der GND;GND;Abgleich über lobid-gnd, manuell geprüft
+Register;GND;GND-Nummer des Besitzers;GND;aus dem Abgleich
+Register;GND_Stempel;GND-Datensatz des Stempels;GND;"manuell eingetragen (Kiew); Sing-Akademie A s. Vorkommen"
+Register;Anzahl;Zahl der Vorkommen;abgeleitet;Zählung in Vorkommen.Stempel_Bild
+Vorkommen;rism_id;RISM-ID des Datensatzes;RISM;unverändert
+Vorkommen;Digitalisat;"Link zum Digitalisat; „Band: …“ = Link des übergeordneten Bandes";RISM;aus 856$u (Formel, s. vorkommen_history)
+Vorkommen;Stempel;Stempel nach dem Katalogtext;abgeleitet;Zuordnung der Formulierung zum Register (Texte.Stempel_gesamt)
+Vorkommen;Stempel_Bild;Stempel nach Bildabgleich;abgeleitet;"Kopie von Stempel, korrigiert nach Bildabgleich; s. Manuelle Einzelkorrekturen"
+Vorkommen;Form;"Sing-Akademie: A, B, unbestimmt; Nicolai: Sinfonie NICOLAJ/NICOLAI, Trio NICOLAI/NICOLIA, unbestimmt";abgeleitet;"Regel auf den Katalogtext; SA 3850 und N.Mus. SA 6 manuell"
+Vorkommen;GND_Stempel;GND-Datensatz des Stempels;GND;"aus Register; bei Sing-Akademie nur Form A"
+Vorkommen;GND;GND des Besitzers;GND;aus Register
+Vorkommen;852$c;Signatur;RISM;unverändert
+Abdrucke;id, befund, datei, signatur, rism_id;Kennung, Befund, Dateiname des Ausschnitts, Signatur und RISM-ID;abgeleitet;"id und datei vom Werkzeug vergeben; Signatur und ID nach RISM"
+Abdrucke;stempel, variante, gnd_besitzer, gnd_stempel;Stempel, Stempelform, GND des Besitzers und des Stempels;Bild;"Auswahl im Werkzeug; GND aus dem Register"
+Abdrucke;lesung, vermerk, form, farbe, technik, motiv, zustand, lage;Text des Stempels, handschriftlicher Vermerk daneben, Form, Farbe, Technik, Motiv, Erhaltung, Lage auf dem Blatt;Bild;eigene Erfassung am Digitalisat
+Abdrucke;mm_b, mm_h, verhaeltnis, abweichung_pct, format_h, format_b, format_rism;Größe in mm, Seitenverhältnis, Abweichung der Maßstäbe in %, Blattformat in cm, Angabe aus RISM;abgeleitet;"Maßstab aus markiertem Blatt und 300$c; Näherungswert"
+Abdrucke;vergleich, kommentar, sicherheit;Vergleich mit dem Katalog, Kommentar mit Katalogzitat, Sicherheit der Bestimmung;Bild;eigene Beurteilung
+Abdrucke;katalog;"Katalogtext des im Werkzeug gewählten Objekts, nicht unbedingt zu diesem Stempel; Katalogtext je Stempel s. Vorkommen.Beschreibung";RISM;vom Werkzeug übernommen
+Abdrucke;bearbeitet, erfasst;Bearbeiterin, Datum der Erfassung;abgeleitet;vom Werkzeug eingetragen
+Abdrucke;ebene, ppn, seite_nr, seite, abschnitt, manifest, canvas;Art des Digitalisats (vollständig, Schriftprobe, Sammelband), PPN, Bildnummer, Blattzählung, Abschnitt, IIIF-Manifest und -Canvas;abgeleitet;aus dem IIIF-Manifest der Stabi
+Abdrucke;x, y, w, h, blatt_x, blatt_y, blatt_w, blatt_h, bild_w, bild_h;Pixelkoordinaten des Abdrucks und des Blattes, Bildgröße;abgeleitet;im Werkzeug markiert
+Abdrucke;url_ausschnitt, url_exakt, url_seite, lizenz;Links zum Ausschnitt (mit Rand / exakt) und zur Seite, Lizenz laut Manifest;abgeleitet;aus Bildserver und Koordinaten (IIIF Image API)

@@ -1,0 +1,2240 @@
+[
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Formulierung",
+    "expression": "grel:value",
+    "onError": "set-to-blank",
+    "newColumnName": "Cluster",
+    "columnInsertIndex": 2,
+    "description": "Create column Cluster at index 2 based on column Formulierung using expression grel:value"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Cluster",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Stempel Archiv-Museum Kiew, Stempel Konservatorium Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 1 | ngram 1 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 7 | ppm 8 | ppm 9"
+      },
+      {
+        "from": [
+          "Stempel Konservatorium  Kiew, Stempel Archiv-Museum Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 1 | ngram 1 | lev2 5 | lev2 11 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 8 | ppm 9"
+      },
+      {
+        "from": [
+          "Stempel Konservatorium Kiew, Archiv-Museum Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 1 | ngram 14 | lev2 30 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 8 | ppm 9"
+      },
+      {
+        "from": [
+          "Stempel Konservatorium Kiew, Archivmuseum Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 1 | ngram 14 | lev2 30 | ppm 1 | ppm 3 | ppm 4 | ppm 5 | ppm 7 | ppm 8 | ppm 9"
+      },
+      {
+        "from": [
+          "Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 1 | ngram 1 | lev2 5 | lev2 11 | lev2 12 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 8 | ppm 9"
+      },
+      {
+        "from": [
+          "Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 1 | ngram 1 | lev2 5 | lev2 11 | lev2 12 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 7 | ppm 8 | ppm 9"
+      },
+      {
+        "from": [
+          "Stempel Konservatorium Kiew, Stempel Archivmuseum Kiew"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 1 | ngram 1 | lev2 5 | lev2 12 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 7 | ppm 8 | ppm 9"
+      },
+      {
+        "from": [
+          "Stempel Konservatorium Kiew, Stempel Archivmuseum Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 1 | ngram 1 | lev2 5 | lev2 11 | lev2 12 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 7 | ppm 8 | ppm 9"
+      },
+      {
+        "from": [
+          "[03] Stempel Konservatorium Kiew, Archivmuseum Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 2 | ppm 1 | ppm 2 | ppm 4 | ppm 5 | ppm 7 | ppm 8"
+      },
+      {
+        "from": [
+          "[03] Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 2 | ngram 17 | lev2 1 | lev2 4 | lev2 10 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 7 | ppm 8 | ppm 9"
+      },
+      {
+        "from": [
+          "[03] Stempel Konservatorium Kiew, Stempel Archivmuseum Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 2 | ngram 17 | lev2 1 | lev2 4 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 7"
+      },
+      {
+        "from": [
+          "[02] Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 3 | ngram 5 | lev2 1 | lev2 10 | ppm 1 | ppm 2 | ppm 3 | ppm 5 | ppm 7 | ppm 8 | ppm 9"
+      },
+      {
+        "from": [
+          "[02] Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 3 | ngram 5 | lev2 1 | lev2 4 | lev2 10 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 7 | ppm 8 | ppm 9"
+      },
+      {
+        "from": [
+          "[02] Stempel Konservatorium Kiew, Stempel Archivmuseum Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 3 | ngram 5 | lev2 1 | lev2 4 | lev2 10 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 7"
+      },
+      {
+        "from": [
+          "Mit blauem Besitzstempel \"S Lev.\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 4 | ngram 4 | lev2 8 | lev2 27 | lev2 41 | ppm 21 | ppm 22 | ppm 26 | ppm 27 | ppm 63"
+      },
+      {
+        "from": [
+          "Mit blauem Besitzstempel: \"S Lev.\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 4 | ngram 4 | lev2 27 | lev2 41 | ppm 22 | ppm 63"
+      },
+      {
+        "from": [
+          "Stempel Konservatorium Kiew"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 5 | ngram 16 | lev2 40 | ppm 17 | ppm 20 | ppm 47"
+      },
+      {
+        "from": [
+          "Stempel Konservatorium Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 5 | ngram 16 | lev2 40 | ppm 16 | ppm 17 | ppm 47"
+      },
+      {
+        "from": [
+          "Auf dem Titelblatt jeweils oben und unten ein schwarzer Rundstempel."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 6 | ppm 50"
+      },
+      {
+        "from": [
+          "Auf dem Titelblatt oben und unten jeweils ein schwarzer Rundstempel."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 6 | ppm 50"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"Z Wulff\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 7 | ngram 7 | ppm 39 | ppm 49 | ppm 70"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel: Z. Wulff."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 7 | ngram 7"
+      },
+      {
+        "from": [
+          "Mit blauem Besitzstempel \"S Lev[i]\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 8 | ngram 3 | lev2 8 | lev2 18 | lev2 21 | ppm 21 | ppm 22 | ppm 26 | ppm 30 | ppm 64"
+      },
+      {
+        "from": [
+          "Mit blauem Besitzstempel \"S Levi\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 8 | ngram 3 | lev2 8 | lev2 14 | lev2 17 | lev2 21 | lev2 27 | ppm 21 | ppm 22 | ppm 26 | ppm 27 | ppm 40"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"D ItZ\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 9 | ngram 21 | ppm 62"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel: \"D Itz.\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 9 | ngram 21"
+      },
+      {
+        "from": [
+          "[04] Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 10 | ngram 20 | lev2 1 | lev2 4 | lev2 10 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 7 | ppm 8 | ppm 9"
+      },
+      {
+        "from": [
+          "[04] Stempel Konservatorium Kiew, Stempel Archivmuseum Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 10 | ngram 20 | lev2 1 | lev2 4 | ppm 1 | ppm 2 | ppm 3 | ppm 4 | ppm 5 | ppm 7"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit blauem Besitzstempel \"S Levi\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 11 | ngram 2 | lev2 13 | lev2 22 | lev2 26 | ppm 28 | ppm 35"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit blauem Besitzstempel \"S. Levi\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 11 | ngram 2 | lev2 13 | lev2 26 | ppm 28 | ppm 35"
+      },
+      {
+        "from": [
+          "[03] Stempel Konservatorium Kiew"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 12 | ngram 9 | lev2 6 | ppm 16 | ppm 20 | ppm 47"
+      },
+      {
+        "from": [
+          "[03] Stempel Konservatorium Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 12 | ngram 9 | lev2 6 | ppm 16 | ppm 17 | ppm 20"
+      },
+      {
+        "from": [
+          "Stempel \"SING-AKADEMIE ZU BERLIN\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 13 | ngram 18 | lev2 39"
+      },
+      {
+        "from": [
+          "Stempel Sing-Akademie zu Berlin"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 13 | ngram 18 | lev2 39 | ppm 54"
+      },
+      {
+        "from": [
+          "Mit blauem Besitzstempel \"S Levi\"; der Name \"Z Wulff\" im früheren ovalen roten Besitzstempel wurde unkenntlich gemacht."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 14 | ngram 10 | ppm 76"
+      },
+      {
+        "from": [
+          "Mit blauem Besitzstempel \"S Levi\"; der Name \"Z Wulff\"(?) im früheren ovalen roten Besitzstempel wurde unkenntlich gemacht."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 14 | ngram 10 | ppm 76"
+      },
+      {
+        "from": [
+          "Stempel Archiv-Museum Kiew"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 15 | ngram 13 | lev2 44 | ppm 46 | ppm 65 | ppm 69"
+      },
+      {
+        "from": [
+          "Stempel Archiv-Museum Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 15 | ngram 13 | lev2 44 | ppm 46 | ppm 65"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Stempel \"SLev\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 16 | ngram 6 | lev2 7 | lev2 16 | ppm 13 | ppm 15 | ppm 19 | ppm 23 | ppm 24 | ppm 25"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Stempel \"SLev\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 16 | ngram 6 | lev2 7 | lev2 16 | lev2 20 | ppm 13 | ppm 15 | ppm 19 | ppm 23 | ppm 24 | ppm 25 | ppm 57 | ppm 72"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel \"S Levi\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 17 | ngram 12 | lev2 19 | lev2 31 | lev2 35 | ppm 21 | ppm 40 | ppm 68"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel \"S. Levi\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 17 | ngram 12 | lev2 19 | lev2 35 | ppm 40 | ppm 68"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit blauem Besitzstempel \"SLevi\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 18 | ngram 2 | lev2 13 | lev2 22 | lev2 26 | ppm 28 | ppm 35 | ppm 38"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit blauem Besitzstempel SLev[i]."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 18 | ngram 2 | ppm 28 | ppm 38"
+      },
+      {
+        "from": [
+          "Schwarzer Rundstempel \"SING-ACADEMIE\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 19 | ngram 19 | lev2 34 | ppm 58"
+      },
+      {
+        "from": [
+          "Schwarzer Rundstempel \"SINGACADEMIE\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 19 | ngram 19 | lev2 34 | ppm 58"
+      },
+      {
+        "from": [
+          "Mit blauem Besitzstempel \"SLev[i]\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 20 | ngram 3 | lev2 14 | lev2 18 | lev2 21 | ppm 26 | ppm 27 | ppm 30"
+      },
+      {
+        "from": [
+          "Mit blauem Besitzstempel \"SLevi\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "fp 20 | ngram 3 | lev2 8 | lev2 14 | lev2 17 | lev2 18 | ppm 21 | ppm 22 | ppm 27 | ppm 30"
+      },
+      {
+        "from": [
+          "Mit blauem Besitzstempel \"SLev\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ngram 4 | lev2 8 | lev2 14 | lev2 17 | ppm 21 | ppm 22 | ppm 27 | ppm 30"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Stempel \"S. Lev\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ngram 6 | lev2 7 | lev2 20 | ppm 13 | ppm 15 | ppm 19 | ppm 23 | ppm 24"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"ZWulff.\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ngram 7 | ppm 49 | ppm 70"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel \"Z. Wulff\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ngram 8 | lev2 32 | ppm 39 | ppm 56"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel \"ZWulff\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ngram 8 | lev2 32 | ppm 39 | ppm 49 | ppm 56"
+      },
+      {
+        "from": [
+          "Stempel \"RUNGENHAGEN'S VERMAECHTNISS AN DIE SING ACADEMIE\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ngram 11 | lev2 29 | lev2 46"
+      },
+      {
+        "from": [
+          "Stempel \"Rungenhagen's Vermaechtniss an die Sing-Academie\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ngram 11 | lev2 29 | lev2 36 | lev2 46 | ppm 32"
+      },
+      {
+        "from": [
+          "Mit Rundstempel \"S. Lev\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ngram 15 | lev2 38 | ppm 44 | ppm 59"
+      },
+      {
+        "from": [
+          "Mit Rundstempel \"SLev\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ngram 15 | lev2 38 | ppm 44 | ppm 59 | ppm 73"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"FR. NICOLAI | SINFONIE NO. 30\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 2 | lev2 3 | lev2 9 | lev2 25 | ppm 6 | ppm 10 | ppm 11 | ppm 12 | ppm 14"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"FR. NICOLAI | SINFONIE NO. 33\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 2 | lev2 3 | lev2 9 | ppm 6 | ppm 10 | ppm 11 | ppm 12 | ppm 14"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"FR. NICOLAI | SINFONIE NO. 37\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 2 | lev2 3 | lev2 9 | ppm 6 | ppm 10 | ppm 11 | ppm 12 | ppm 14"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"FR. NICOLAI | SINFONIE NO. 39\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 2 | lev2 3 | lev2 9 | ppm 6 | ppm 10 | ppm 11 | ppm 12 | ppm 14"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"FR. NICOLAI | SINFONIE NO. 40\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 2 | lev2 3 | lev2 25 | ppm 6 | ppm 10 | ppm 11 | ppm 12 | ppm 14 | ppm 18 | ppm 31 | ppm 33"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"FR. NICOLAI | SINFONIE NO. 46.\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 2 | lev2 45 | ppm 6 | ppm 10 | ppm 11 | ppm 12 | ppm 18"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"FR. NICOLAI | SINFONIE NO. 49\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 2 | lev2 3 | lev2 9 | lev2 25 | lev2 45 | ppm 6 | ppm 10 | ppm 11 | ppm 12 | ppm 18"
+      },
+      {
+        "from": [
+          "[02] Stempel Konservatorium Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 6 | ppm 16 | ppm 17 | ppm 20"
+      },
+      {
+        "from": [
+          "[04] Stempel Konservatorium Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 6 | ppm 16 | ppm 17 | ppm 20"
+      },
+      {
+        "from": [
+          "[05] Stempel Konservatorium Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 6 | ppm 16 | ppm 17 | ppm 20"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Stempel \"SLevy\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 7 | lev2 16 | ppm 13 | ppm 15 | ppm 19 | ppm 23 | ppm 24 | ppm 61"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Stempel \"SSLev\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 7 | lev2 16 | lev2 20 | ppm 13 | ppm 15 | ppm 19 | ppm 23 | ppm 24"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit blauem Besitzstempel \"SLev\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 13 | lev2 22 | ppm 28 | ppm 35 | ppm 38"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Stempel \"FR. NICOLAI TRIO NO 17\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 15 | ppm 36"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Stempel \"FR. NICOLAI TRIO NO 36\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 15 | ppm 36"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Stempel \"FR. NICOLAI TRIO NO 4\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 15 | ppm 36"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Stempel \"FR. NICOLAI TRIO NO 6\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 15 | ppm 36"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel: \"S Levy\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 19 | lev2 31"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel: \"FR. NICOLAI SINFONIE NO. 31\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 23 | ppm 6 | ppm 12 | ppm 14 | ppm 18 | ppm 31"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel: \"FR. NICOLAI SINFONIE NO. 48\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 23 | ppm 6 | ppm 11 | ppm 14 | ppm 18 | ppm 31"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel: \"FR. NICOLAI SINFONIE NO. 51\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 23 | ppm 6 | ppm 14 | ppm 18 | ppm 31"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel (p. I), Monogramm \"DKC\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 24 | lev2 37 | ppm 43"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel (p.1), Monogramm \"DLC\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 24 | lev2 42 | ppm 43"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel (p.I), Monogramm \"DLC\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 24 | lev2 37 | lev2 42 | ppm 43"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel \"FR. NICOLAI | SINFONIE NO. 22\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 28 | ppm 6 | ppm 10 | ppm 33"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel \"FR. NICOLAI | SINFONIE NO. 45\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 28 | ppm 6 | ppm 10 | ppm 11 | ppm 12 | ppm 33 | ppm 45"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel \"FR. NICOLAI | SINFONIE NO. 47\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 28 | ppm 6 | ppm 10 | ppm 11 | ppm 12 | ppm 33 | ppm 45"
+      },
+      {
+        "from": [
+          "Stempel \"Rungenhagen's Vermaechtniss an die Sing-Akademie\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 29 | lev2 36 | ppm 32"
+      },
+      {
+        "from": [
+          "Titelblatt mit blauem Rundstempel \"SLev\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 33 | ppm 67"
+      },
+      {
+        "from": [
+          "Titleblatt mit blauem Rundstempel \"SLev\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 33 | ppm 67"
+      },
+      {
+        "from": [
+          "Mit Possessor-Stempel (vermutlich von Schmidt)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 43 | ppm 41 | ppm 74 | ppm 77"
+      },
+      {
+        "from": [
+          "Mit Possessor-Stempeln (vermutlich von Schmidt)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "lev2 43 | ppm 41 | ppm 77"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel \"FR NICOLAJ | SINFONIE NO. 4\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 10 | ppm 45"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Rundstempel \"SLev\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 13 | ppm 15 | ppm 23 | ppm 25 | ppm 34 | ppm 60"
+      },
+      {
+        "from": [
+          "Beide Stimmen mit Stempel \"SLev\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 13 | ppm 15 | ppm 72"
+      },
+      {
+        "from": [
+          "Stimme mit Stempel \"SLev\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 13 | ppm 57"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Stempel \"Sara Levy\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 19 | ppm 61"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Rundstempel \"SLev\" versehen."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 25 | ppm 34 | ppm 51"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit blauem Rundstempel \"SLev\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 25 | ppm 60"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"S Lev[i]\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 26 | ppm 64"
+      },
+      {
+        "from": [
+          "Auf den meisten Stimmen Stempel des Kiewer Konservatoriums sowie des Archiv-Museums Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 29 | ppm 42 | ppm 52"
+      },
+      {
+        "from": [
+          "Auf sämtlichen Stimmen Stempel des Kiewer Konservatoriums sowie des Archiv-Museums Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 29 | ppm 42 | ppm 48"
+      },
+      {
+        "from": [
+          "Auf sämtlichen Stimmen Stempel des Kiewer Konservatoriums sowie größtenteils auch des Archiv-Museums Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 29 | ppm 48"
+      },
+      {
+        "from": [
+          "Auf sämtlichen Stimmen Stempel des Kiewer Konservatoriums sowie teilweise auch des Archiv-Museums Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 29 | ppm 48"
+      },
+      {
+        "from": [
+          "Stempel \"Rungenhagen's Vermächtniss an die Sing-Academie\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 32"
+      },
+      {
+        "from": [
+          "Stempel \"Rungenhagens Vermächtniss an die Sing-Akademie\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 32"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Besitzstempel \"SLev\" versehen."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 34 | ppm 51"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Stempel \"SLev\" versehen."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 34 | ppm 51"
+      },
+      {
+        "from": [
+          "Auf dem Titelblatt zwei Rundstempel mit innenliegender Rankenornamentik (vermutlich von G. F. Schmidt)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 37 | ppm 75"
+      },
+      {
+        "from": [
+          "Auf der Titelseite Rundstempel mit innenliegender Rankenmotivik (vermutlich von G. F. Schmidt)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 37 | ppm 53"
+      },
+      {
+        "from": [
+          "Auf der Titelseite zwei Rundstempel mit innenliegender Rankenmotivik (vermutlich von G. F. Schmidt)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 37 | ppm 53"
+      },
+      {
+        "from": [
+          "Auf der Titelseite zwei Rundstempel mit innenliegender Rankenornamentik (vermutlich von G. F. Schmidt)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 37 | ppm 53 | ppm 75"
+      },
+      {
+        "from": [
+          "Mit Possessoren-Stempel (vermutlich von G. F. Schmidt)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 41 | ppm 74"
+      },
+      {
+        "from": [
+          "Auf diversen Seiten Stempel des Kiewer Konservatoriums sowie des Archiv-Museums Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 42 | ppm 52 | ppm 71"
+      },
+      {
+        "from": [
+          "Mit blauem Rundstempel \"SLev\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 44 | ppm 73"
+      },
+      {
+        "from": [
+          "[02] Stempel Archiv-Museum Kiew"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 46 | ppm 69"
+      },
+      {
+        "from": [
+          "Auf dem Titelblatt oben und unten ein schwarzer Rundstempel."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 50"
+      },
+      {
+        "from": [
+          "Auf der ersten Seite überdies Stempel des Kiewer Konservatoriums sowie des Archiv-Museums Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 52 | ppm 71"
+      },
+      {
+        "from": [
+          "Stempel der Sing-Akademie zu Berlin"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 54"
+      },
+      {
+        "from": [
+          "Im ersten Possessoren-Stempel auf dem Titelblatt die Tintennotiz \"aud.\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 55"
+      },
+      {
+        "from": [
+          "Im ersten Possessoren-Stempel auf dem Titelblatt die Tintennotiz \"audire\" (?)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 55"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel \"D ItZ\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 62"
+      },
+      {
+        "from": [
+          "Neben dem Possessorvermerk auf dem Titelblatt ein schwarzer Rundstempel."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 66"
+      },
+      {
+        "from": [
+          "Über dem Possessorvermerk auf dem Titelblatt ein schwarzer Rundstempel."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ppm 66"
+      }
+    ],
+    "description": "Mass edit cells in column Cluster"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Cluster",
+    "expression": "grel:if(value==cells[\"Formulierung\"].value, \"\", value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Cluster using expression grel:if(value==cells[\"Formulierung\"].value, \"\", value)"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Formulierung",
+    "expression": "grel:with(value, v, filter([if(and(v.find(/(?i)konservator/).length()>0, v.find(/(?i)kiew/).length()>0), \"Kiew Konservatorium\", \"\"), if(v.find(/(?i)archiv-?\\s?museum/).length()>0, \"Kiew Archiv-Museum\", \"\"), if(v.find(/(?i)lev[iy]?\\b|lev\\[|levys?\\b/).length()>0, \"Levy\" + if(v.find(/\"[^\"]*[Ll]ev[^\"]*\"/).length()>0, \" \" + v.find(/\"[^\"]*[Ll]ev[^\"]*\"/)[0], \"\") + if(v.find(/(?i)samuel/).length()>0, \" (Sara und Samuel)\", \"\"), \"\"), if(v.find(/(?i)sing-?\\s?akademie/).length()>0, \"Sing-Akademie\", \"\"), if(v.find(/(?i)wulff/).length()>0, \"Wulff\", \"\"), if(v.find(/(?i)schmidt/).length()>0, \"Schmidt (G. F.?)\", \"\"), if(v.find(/(?i)rungenhagen/).length()>0, \"Rungenhagen\", \"\"), if(v.find(/(?i)nicolai/).length()>0, \"Nicolai\", \"\"), if(v.find(/(?i)p(o|ö|oe)lchau/).length()>0, \"Poelchau\", \"\"), if(v.find(/(?i)zelter/).length()>0, \"Zelter\", \"\")], x, x!=\"\").join(\" + \"))",
+    "onError": "set-to-blank",
+    "newColumnName": "Vorschlag_Stempel",
+    "columnInsertIndex": 3,
+    "description": "Create column Vorschlag_Stempel at index 3 based on column Formulierung using expression grel:with(value, v, filter([if(and(v.find(/(?i)konservator/).length()>0, v.find(/(?i)kiew/).length()>0), \"Kiew Konservatorium\", \"\"), if(v.find(/(?i)archiv-?\\s?museum/).length()>0, \"Kiew Archiv-Museum\", \"\"), if(v.find(/(?i)lev[iy]?\\b|lev\\[|levys?\\b/).length()>0, \"Levy\" + if(v.find(/\"[^\"]*[Ll]ev[^\"]*\"/).length()>0, \" \" + v.find(/\"[^\"]*[Ll]ev[^\"]*\"/)[0], \"\") + if(v.find(/(?i)samuel/).length()>0, \" (Sara und Samuel)\", \"\"), \"\"), if(v.find(/(?i)sing-?\\s?akademie/).length()>0, \"Sing-Akademie\", \"\"), if(v.find(/(?i)wulff/).length()>0, \"Wulff\", \"\"), if(v.find(/(?i)schmidt/).length()>0, \"Schmidt (G. F.?)\", \"\"), if(v.find(/(?i)rungenhagen/).length()>0, \"Rungenhagen\", \"\"), if(v.find(/(?i)nicolai/).length()>0, \"Nicolai\", \"\"), if(v.find(/(?i)p(o|ö|oe)lchau/).length()>0, \"Poelchau\", \"\"), if(v.find(/(?i)zelter/).length()>0, \"Zelter\", \"\")], x, x!=\"\").join(\" + \"))"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Formulierung",
+    "expression": "grel:\"\"",
+    "onError": "set-to-blank",
+    "newColumnName": "Stempel_Maria",
+    "columnInsertIndex": 4,
+    "description": "Create column Stempel_Maria at index 4 based on column Formulierung using expression grel:\"\""
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Stempel_Maria",
+    "expression": "grel:if(isBlank(value), cells[\"Formulierung\"].value, value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Stempel_Maria using expression grel:if(isBlank(value), cells[\"Formulierung\"].value, value)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Stempel_Maria",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Mit Possessoren-Stempel (vermutlich von G. F. Schmidt)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Schmidt, G. F. (vermutlich)"
+      },
+      {
+        "from": [
+          "Mit Stempel von Zippora Wulff."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Wulff, Zippora"
+      },
+      {
+        "from": [
+          "Mit blauem Tinten-Stempel \"Sing-Akademie\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sing-Akademie, Variante offen"
+      },
+      {
+        "from": [
+          "Stempel Konservatorium Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Kiew Konservatorium"
+      },
+      {
+        "from": [
+          "Stempel \"SING-AKADEMIE ZU BERLIN\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sing-Akademie, Variante offen"
+      },
+      {
+        "from": [
+          "Mit blauem Tintenstempel \"Sing-Akademie zu Berlin\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sing-Akademie, Variante offen"
+      },
+      {
+        "from": [
+          "[04] Stempel Konservatorium Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Kiew Konservatorium"
+      },
+      {
+        "from": [
+          "Auf dem Titelblatt oben und unten jeweils ein schwarzer Rundstempel."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "unbekannt (schwarzer Rundstempel; Schmidt?)"
+      },
+      {
+        "from": [
+          "Auf dem Titelblatt zwei Rundstempel mit innenliegender Rankenornamentik (vermutlich von G. F. Schmidt)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Schmidt, G. F. (vermutlich)"
+      },
+      {
+        "from": [
+          "Beide Stimmen mit Stempel \"SLev\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Variante offen"
+      },
+      {
+        "from": [
+          "f. 1r mit schwarzem Rundstempel versehen, der in Musikalien aus dem ehemaligen Besitz des Berliner Kupferstechers G. F. Schmidt auftritt."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Schmidt, G. F. (vermutlich)"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel \"S. Levi\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Variante offen"
+      },
+      {
+        "from": [
+          "Mit blauem Rundstempel \"SLev\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Variante offen"
+      },
+      {
+        "from": [
+          "Mit Possessor-Stempel (vermutlich von Schmidt)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Schmidt, G. F. (vermutlich)"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel in allen Stimmen: \"FR. NICOLAI SINFONIE NO.23\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Sämtlich mit Stempel \"Sing-Akademie\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sing-Akademie, Variante offen"
+      },
+      {
+        "from": [
+          "Schwarzer Rundstempel \"SING-ACADEMIE\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sing-Akademie, Variante offen"
+      },
+      {
+        "from": [
+          "Stempel \"Rungenhagen's Vermaechtniss an die Sing-Akademie\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Rungenhagens Vermächtnis (Sing-Akademie)"
+      },
+      {
+        "from": [
+          "Stempel Konservatorium Kiew"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Kiew Konservatorium"
+      },
+      {
+        "from": [
+          "Stempel Sing-Akademie zu Berlin"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sing-Akademie, Variante offen"
+      },
+      {
+        "from": [
+          "Stimmen und Umschlag tragen einen rot-braunen Rundstempel (vermutlich drei Köpfe)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "unbekannt (rot-braun, drei Köpfe)"
+      },
+      {
+        "from": [
+          "Titelblatt mit Namenszug \"CFRungenhagen\"; Stempel \"RUNGENHAGEN'S VERMÄCHTNISS AN DIE SING-ACADEMIE.\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Rungenhagens Vermächtnis (Sing-Akademie)"
+      },
+      {
+        "from": [
+          "[02] Stempel Archiv-Museum Kiew"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Kiew Archiv-Museum"
+      },
+      {
+        "from": [
+          "[02] Stempel Konservatorium Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Kiew Konservatorium"
+      },
+      {
+        "from": [
+          "[03] Stempel Konservatorium Kiew"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Kiew Konservatorium"
+      },
+      {
+        "from": [
+          "[03] Stempel Konservatorium Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Kiew Konservatorium"
+      },
+      {
+        "from": [
+          "[05] Stempel Konservatorium Kiew."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Kiew Konservatorium"
+      },
+      {
+        "from": [
+          "Alle Stimen mit Stempel \"DItz.\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Itzig, Daniel"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Besitzstempel \"FR. NICOLAI | SINFONIE NO 14\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit blauem Besitzstempel \"SLev\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Variante offen"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit rotem Besitzstempel \"D Itzig\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Itzig, Daniel"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit rotem Besitzstempel (3 Köpfe?)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "unbekannt (rot-braun, drei Köpfe)"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Stempel \"FR. NICOLAI TRIO NO 17\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Stempel \"FR. NICOLAI TRIO NO 36\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Stempel \"FR. NICOLAI TRIO NO 4\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Stempel \"FR. NICOLAI TRIO NO 6\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Stempel \"SLev\" und von der Hand von Anon."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Variante offen"
+      },
+      {
+        "from": [
+          "Alle Stimmen mit Stempel \"Z Wulff\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Wulff, Zippora"
+      },
+      {
+        "from": [
+          "Alle Stimmen tragen den blauen Besitzstempel \"SLev\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Variante offen"
+      },
+      {
+        "from": [
+          "Alle Stimmen tragen den Stempel \"SLev\". Stimmen von der Hand von Anon."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Variante offen"
+      },
+      {
+        "from": [
+          "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy (innerhalb der Sammlung \"No: 42\")."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Variante offen"
+      },
+      {
+        "from": [
+          "Anmerkung von Zelters Hand mit brauner Tinte auf dem Titelblatt, vol. 1: \"Geschenk der Verlagshandlung.\"; beide Titelblätter mit Besitzstempel  (undeutliche Initialen)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "unbekannt (Initialen)"
+      },
+      {
+        "from": [
+          "Auf dem Titelblatt jeweils oben und unten ein schwarzer Rundstempel."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "unbekannt (schwarzer Rundstempel; Schmidt?)"
+      },
+      {
+        "from": [
+          "Auf dem Titelblatt oben und unten ein schwarzer Rundstempel."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "unbekannt (schwarzer Rundstempel; Schmidt?)"
+      },
+      {
+        "from": [
+          "Auf dem Titelblatt schwarzer Rundstempel (Motiv: gekreuzte Schwerter auf Schild, umrankt von Zweigen)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "unbekannt (gekreuzte Schwerter auf Schild)"
+      },
+      {
+        "from": [
+          "Auf dem vorderen blauen Vorsatzblatt oben alte Zählung mit schwarzer Tinte: \"№ 1792\"; darunter Stempel der Sing-Akademie zu Berlin."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sing-Akademie, Variante offen"
+      },
+      {
+        "from": [
+          "Auf den Titelblättern der Stimmen mit den sechs Duos jeweils rechts oben der Eintrag \"No: 17. | in duplo | transport\" sowie in der Mitte der Stempel \"SLev\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Variante offen"
+      },
+      {
+        "from": [
+          "Auf den Titelseiten fast aller Sonaten Possessor-Stempel (vermutlich von Schmidt)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Schmidt, G. F. (vermutlich)"
+      },
+      {
+        "from": [
+          "Auf der Rückseite des Titelblatts: \"Ce Livres apartes à moy qui mapelles Antoine Laurens\" [sic]. Auf dem hinteren Spiegel Stempel \"CWP\", mit Blei ergänzt zu \"[P]ossin\". Es könnte sich dabei um Christoph Wilhelm Possin handeln, den 1762 geborenen jüngeren Bruder Johann Samuel Carl Possins (vgl."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Possin, Christoph Wilhelm (vermutlich, \"CWP\")"
+      },
+      {
+        "from": [
+          "Auf der Titelseite als Bestandteil des Drucks Stempel mit den Initialen des Komponisten (\"JH\")."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "kein Provenienzstempel (Teil des Drucks)"
+      },
+      {
+        "from": [
+          "Auf der Titelseite die Tintennotiz \"aud\" im ersten (vermutlich Schmidt zugehörigen) Stempel."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Schmidt, G. F. (vermutlich)"
+      },
+      {
+        "from": [
+          "Auf der Titelseite Rundstempel mit innenliegender Rankenmotivik (vermutlich von G. F. Schmidt)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Schmidt, G. F. (vermutlich)"
+      },
+      {
+        "from": [
+          "Auf der Titelseite zwei Rundstempel mit innenliegender Rankenmotivik (vermutlich von G. F. Schmidt)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Schmidt, G. F. (vermutlich)"
+      },
+      {
+        "from": [
+          "Auf der Titelseite zwei Rundstempel mit innenliegender Rankenornamentik (vermutlich von G. F. Schmidt)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Schmidt, G. F. (vermutlich)"
+      },
+      {
+        "from": [
+          "Auf diversen Seiten Stempel des Kiewer Konservatoriums."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Kiew Konservatorium"
+      },
+      {
+        "from": [
+          "Blauer Umschlag mit Stempel: Zippora Wulff."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Wulff, Zippora"
+      },
+      {
+        "from": [
+          "Cembalo-Stimme mit Stempel von Zippora Wulff."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Wulff, Zippora"
+      },
+      {
+        "from": [
+          "Das Impressum Imbault ist zweifach überklebt, 1. Überklebung nicht identifizierbar; Titelseite mit Verlagsstempel."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Verlagsstempel (kein Vorbesitz)"
+      },
+      {
+        "from": [
+          "Das Titelblatt enthält unter dem Incipit einen schwarzen Stempel: gekrönter Schild mit gekreuzten Schwertern, darüber stehender Löwe mit Zepter."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "unbekannt (gekrönter Schild, Schwerter, Löwe)"
+      },
+      {
+        "from": [
+          "Dem Kirnberger-Druck liegt (fälschlich) ein autographer Umschlag zu einem Quadro von J. G. Janitsch aus dem ehemaligen Besitz von J. F. Nicolai bei (alte Zelter-Signatur ZD 1699x). Der Umschlagtitel lautet: \"Dis dur | Suonata da Camera | a 4tro | 1 Oboe | 1 Violino | 1 Viola | con | Cembalo | di Janitsch.\". Darunter der Stempel von Nicolai: \"FR NICOLAI TRIO NO 44\". Die Stimmen dazu sind offenbar verloren."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "f. 1r mit rotem Rundstempel \"Z. Wulff\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Wulff, Zippora"
+      },
+      {
+        "from": [
+          "f. 1r: Rundstempel von Zippora Wulff."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Wulff, Zippora"
+      },
+      {
+        "from": [
+          "Im ersten Possessoren-Stempel auf dem Titelblatt die Tintennotiz \"aud.\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Schmidt, G. F. (vermutlich)"
+      },
+      {
+        "from": [
+          "Im ersten Possessoren-Stempel auf dem Titelblatt die Tintennotiz \"audire\" (?)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Schmidt, G. F. (vermutlich)"
+      },
+      {
+        "from": [
+          "Im Zelter-Katalog ist unter \"No: 1483\" der Hinweis zu finden: \"ist theilweise mit dem Stempel der Mad."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Variante offen (laut Zelter-Katalog)"
+      },
+      {
+        "from": [
+          "Im ZelterKatalog ist der Hinweis mit roter Tinte vorhanden: \"No: 1382. ist mit dem Stempel der Mad."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Variante offen (laut Zelter-Katalog)"
+      },
+      {
+        "from": [
+          "Konvolut in einer braunen Pappmappe, die der Sammlung Sara Levy entstammt (f. I Stempel) und ursprünglich für andere Zwecke bestimmt war."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Variante offen"
+      },
+      {
+        "from": [
+          "Loses, wohl später hinzugefügtes Titelblatt (p. I/II) mit handschriftlichem Titel und Stempel \"SSLev\". Außerdem mit dem Vermerk \"Nom: 4. 5. et 6\" in roter Tinte, der sich  -  ebenso wie der \"SSLev\"-Stempel  -  auch auf den Titelblättern der gedruckten Stimmen befindet."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Variante offen"
+      },
+      {
+        "from": [
+          "Mit Ausnahme der Dublette der Cembalostimme (f. 9-18) tragen die übrigen Stimmen den Stempel \"SLev\". Auch die Dublette der Cembalostimme entstammt der Sammlung von Sara Levy, wie der Besitzvermerk auf dem Titelblatt (f. 9r) belegt."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Variante offen"
+      },
+      {
+        "from": [
+          "Mit Ausnahme der offenbar später dem Stimmensatz hinzugefügten Dublette der Flötenstimme (f. 5-8) weisen alle übrigen Stimmen den Rundstempel \"SLev\" auf."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Variante offen"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel \"D ItZ\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Itzig, Daniel"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel \"FR NICOLAI SINFONIEN No. 050\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel \"FR NICOLAJ | SINFONIE NO. 4\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel \"FR. NICOLAI | SINFONIE NO. 22\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel \"FR. NICOLAI | SINFONIE NO. 45\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel \"FR. NICOLAI | SINFONIE NO. 47\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel \"Z. Wulff\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Wulff, Zippora"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel \"ZWulff\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Wulff, Zippora"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel (p. I), Monogramm \"DKC\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "unbekannt (Monogramm DLC/DKC)"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel (p.1), Monogramm \"DLC\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "unbekannt (Monogramm DLC/DKC)"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel (p.I), Monogramm \"DLC\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "unbekannt (Monogramm DLC/DKC)"
+      },
+      {
+        "from": [
+          "Mit Besitzstempel: gekröntes Monogramm CLB."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Bachmann, Carl Ludwig (vermutlich, \"CLB\")"
+      },
+      {
+        "from": [
+          "Mit blauem Besitzstempel \"S Levi\"; der Name \"Z Wulff\" im früheren ovalen roten Besitzstempel wurde unkenntlich gemacht."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Variante offen + Wulff, Zippora (getilgt)"
+      },
+      {
+        "from": [
+          "Mit blauem Besitzstempel \"S Levi\"; der Name \"Z Wulff\"(?) im früheren ovalen roten Besitzstempel wurde unkenntlich gemacht."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Variante offen + Wulff, Zippora (getilgt)"
+      },
+      {
+        "from": [
+          "Mit blauem Tinten-Rundstempel \"SING-AKADEMIE ZU BERLIN\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sing-Akademie, Variante offen"
+      },
+      {
+        "from": [
+          "Mit handschriftlichem Namenszug auf dem Titelblatt: \"CL. Bachmann\" und Besitzstempel."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Bachmann, Carl Ludwig (vermutlich, \"CLB\")"
+      },
+      {
+        "from": [
+          "Mit Possessor-Stempeln (vermutlich von Schmidt)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Schmidt, G. F. (vermutlich)"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"D ItZ\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Itzig, Daniel"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"FR. NICOLAI | SINFONIE NO. 29\", bei beiden Ex. der vl 2 auch als handschriftlicher Vermerk vorhanden."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"FR. NICOLAI | SINFONIE NO. 30\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"FR. NICOLAI | SINFONIE NO. 33\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"FR. NICOLAI | SINFONIE NO. 37\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"FR. NICOLAI | SINFONIE NO. 39\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"FR. NICOLAI | SINFONIE NO. 40\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"FR. NICOLAI | SINFONIE NO. 46.\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"FR. NICOLAI | SINFONIE NO. 49\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"Z Wulff\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Wulff, Zippora"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel \"ZWulff.\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Wulff, Zippora"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel: \"D Itz.\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Itzig, Daniel"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel: \"FR. NICOLAI SINFONIE NO. 31\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel: \"FR. NICOLAI SINFONIE NO. 48\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel: \"FR. NICOLAI SINFONIE NO. 51\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Mit rotem Besitzstempel: Z. Wulff."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Wulff, Zippora"
+      },
+      {
+        "from": [
+          "Mit schwarzem Stempel auf dem Titelblatt."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "unbekannt (schwarzer Stempel)"
+      },
+      {
+        "from": [
+          "Mit Stempel \"Sing-Akademie\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sing-Akademie, Variante offen"
+      },
+      {
+        "from": [
+          "Mit Stempel \"Z. Wulff\" (f. 1r)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Wulff, Zippora"
+      },
+      {
+        "from": [
+          "Mit Stempel \"ZWulff\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Wulff, Zippora"
+      },
+      {
+        "from": [
+          "Mit Tinten-Rundstempel der Sing-Akademie zu Berlin."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sing-Akademie, Variante offen"
+      },
+      {
+        "from": [
+          "Neben dem Possessorvermerk auf dem Titelblatt ein schwarzer Rundstempel."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "unbekannt (schwarzer Rundstempel)"
+      },
+      {
+        "from": [
+          "p. (V) und (VII): jeweils Stempel \"RUNGENHAGENS VERMAECHTNISS AN DIE SING ACADEMIE\" sowie Stempel \"SINGACADEMIE\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Rungenhagens Vermächtnis (Sing-Akademie) + Sing-Akademie, Variante offen"
+      },
+      {
+        "from": [
+          "p. 113 oben rechts Stempel \"CLB\". Sollte mit dem Kürzel Carl Ludwig Bachmann gemeint sein, würde dies auf die Provenienz der Stimme aus dem von ihm geleiteten \"Konzert der Musikliebhaber\" hinweisen."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Bachmann, Carl Ludwig (vermutlich, \"CLB\")"
+      },
+      {
+        "from": [
+          "p. V. und VII Stempel \"ZWulff\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Wulff, Zippora"
+      },
+      {
+        "from": [
+          "p.LXII: Besitzstempel, Monogramm \"DLC\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "unbekannt (Monogramm DLC/DKC)"
+      },
+      {
+        "from": [
+          "Pappmappe aus der Notensammlung Sara Levys (innen Stempel \"SLevy\"), wo sie der Aufbewahrung von Sonatinen von C. Ph. E. Bach diente."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Variante offen"
+      },
+      {
+        "from": [
+          "Rötelsignaturen auf allen Stimmen von weiterer Hand, ebenso die Autorzuweisung auf den Orchesterstimmen (\"di Richter\"). Alle Stimmen mit Rundstempel \"ZWulff\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Wulff, Zippora"
+      },
+      {
+        "from": [
+          "Roter Besitzstempel auf allen Stimmen: \"F. NICOLAI | SINFONIE NO. 13\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Roter Besitzstempel auf dem Titelblatt: \"FR. NICOLAI | SINFONIE NO. 28\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nicolai, Friedrich"
+      },
+      {
+        "from": [
+          "Roter Besitzstempel auf dem Titelblatt: Zippora Wulff."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Wulff, Zippora"
+      },
+      {
+        "from": [
+          "Rundstempel \"RUNGENHAGENS VERMAECHTNIS AN DIE SING-ACADEMIE\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Rungenhagens Vermächtnis (Sing-Akademie)"
+      },
+      {
+        "from": [
+          "Sämtliche Stimmen mit Stempel \"Z Wulff\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Wulff, Zippora"
+      },
+      {
+        "from": [
+          "Schwarzer Rundstempel \"RUNGENHAGENS | VERMAECHTNISS | AN DIE | SING ACADEMIE\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Rungenhagens Vermächtnis (Sing-Akademie)"
+      },
+      {
+        "from": [
+          "Schwarzer Rundstempel \"SINGACADEMIE\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sing-Akademie, Variante offen"
+      },
+      {
+        "from": [
+          "Stempel \"Rungenhagen's Vermächtniss an die Sing-Academie\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Rungenhagens Vermächtnis (Sing-Akademie)"
+      },
+      {
+        "from": [
+          "Stempel \"RUNGENHAGEN'S VERMAECHTNISS AN DIE SING ACADEMIE\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Rungenhagens Vermächtnis (Sing-Akademie)"
+      },
+      {
+        "from": [
+          "Stempel \"Rungenhagen's Vermaechtniss an die Sing-Academie\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Rungenhagens Vermächtnis (Sing-Akademie)"
+      },
+      {
+        "from": [
+          "Stempel \"Rungenhagens Vermächtniss an die Sing-Akademie\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Rungenhagens Vermächtnis (Sing-Akademie)"
+      },
+      {
+        "from": [
+          "Stempel \"Sing-Akademie zu Berlin\" auf der ersten Partiturseite (f. 2r)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sing-Akademie, Variante offen"
+      },
+      {
+        "from": [
+          "Stempel der Sing-Akademie auf dem Deckeletikett und auf der Titelseite sämtlicher Stimmen."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sing-Akademie, Variante offen"
+      },
+      {
+        "from": [
+          "Stempel der Sing-Akademie auf den Vorsatzblättern, auf dem Titelblatt (mehrmals) und auf p. 1, 3 und 147."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sing-Akademie, Variante offen"
+      },
+      {
+        "from": [
+          "Stempel der Sing-Akademie auf der (sonst leeren) Rückseite des Blatts."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sing-Akademie, Variante offen"
+      },
+      {
+        "from": [
+          "Stempel der Sing-Akademie oben auf p. 1 beider Stimmen."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sing-Akademie, Variante offen"
+      },
+      {
+        "from": [
+          "Stempel der Sing-Akademie zu Berlin"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sing-Akademie, Variante offen"
+      },
+      {
+        "from": [
+          "Stimmen mit Rundstempel \"Z Wulff\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Wulff, Zippora"
+      },
+      {
+        "from": [
+          "Stimmen tragen jeweils den roten Rundstempel \"D Itzig\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Itzig, Daniel"
+      },
+      {
+        "from": [
+          "Stimmensatz mit zwei Ouverturen zu Werken von G. F. Händel aus dem Besitz von Daniel Itzig (roter Stempel)."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Itzig, Daniel"
+      },
+      {
+        "from": [
+          "Titelblatt enthält Stempel: \"RUNGENHAGEN'S VERMAECHTNISS AN DIE SING ACADEMIE\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Rungenhagens Vermächtnis (Sing-Akademie)"
+      },
+      {
+        "from": [
+          "Titelseite mit Verlagsstempel und Stempel \"Cherubini\"."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Verlagsstempel + Stempel \"Cherubini\""
+      },
+      {
+        "from": [
+          "Über dem Possessorvermerk auf dem Titelblatt ein schwarzer Rundstempel."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "unbekannt (schwarzer Rundstempel)"
+      },
+      {
+        "from": [
+          "Unter dem Besitzstempel \"Sing-Akademie zu Berlin\" ist mit Blaustift eine nicht genau erkennbare Numerierung \"4357\" notiert."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sing-Akademie, Variante offen"
+      },
+      {
+        "from": [
+          "Verschiedene Stempel der Sing-Akademie auf der Titelseite sämtlicher Stimmen."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sing-Akademie, Variante offen"
+      },
+      {
+        "from": [
+          "Vorbesitzer: G. F. Schmidt (s. Stempel) und A. Kohne (vgl. \"No XI.\")"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Schmidt, G. F. (vermutlich)"
+      }
+    ],
+    "description": "Mass edit cells in column Stempel_Maria"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Stempel_Maria",
+    "expression": "grel:value.replace(\"Sing-Akademie, Variante offen\", \"Sing-Akademie\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Stempel_Maria using expression grel:value.replace(\"Sing-Akademie, Variante offen\", \"Sing-Akademie\")"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Stempel_Maria",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Benjamin Itzig + Levy, Variante offen"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Itzig, Benjamin + Levy, Variante offen"
+      }
+    ],
+    "description": "Mass edit cells in column Stempel_Maria"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Stempel_Maria",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Sara Levy + Samuel Levy"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Levy, Sara + Levy, Samuel"
+      }
+    ],
+    "description": "Mass edit cells in column Stempel_Maria"
+  }
+]

@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stempelabdrucke erfassen</title>
+<style>
+:root{--bg:#fff;--ink:#141414;--mut:#666;--line:#d6d6d6;--acc:#c4002b;--blatt:#0a6cff;--st:#c4002b;--alt:#888}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+h1{font-size:20px;margin:0}
+h2{font-size:15px;margin:14px 0 6px}
+button,select,input,textarea{font:inherit}
+button{border:1px solid var(--ink);background:#fff;padding:6px 10px;border-radius:4px;cursor:pointer}
+button.on{background:var(--ink);color:#fff}
+button.acc{background:var(--acc);border-color:var(--acc);color:#fff}
+button:disabled{opacity:.4;cursor:default}
+button:hover:not(:disabled){filter:brightness(.93)}
+button:active:not(:disabled){transform:translateY(1px) scale(.98);filter:brightness(.82);box-shadow:inset 0 2px 4px rgba(0,0,0,.25)}
+button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+button{transition:transform .05s,filter .1s}
+button.blink{animation:blink .5s}
+@keyframes blink{0%{box-shadow:0 0 0 0 rgba(0,128,0,.7)}100%{box-shadow:0 0 0 8px rgba(0,128,0,0)}}
+input,select,textarea{border:1px solid var(--line);border-radius:4px;padding:5px 7px;width:100%;background:#fff}
+label{display:block;font-size:13px;color:var(--mut);margin-top:8px}
+.mut{color:var(--mut);font-size:13px}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.badge{display:inline-block;font-size:12px;padding:1px 6px;border-radius:10px;border:1px solid var(--line)}
+.b-Digitalisat{background:#e6f4ea;border-color:#9fd1ad}
+.b-Sammelband{background:#e8f0fe;border-color:#a8c3f5}
+.b-Schriftprobe{background:#fff4e0;border-color:#f0c879}
+header{padding:12px 16px;border-bottom:3px solid var(--ink);display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+#app{display:grid;grid-template-columns:330px minmax(0,1fr) 330px;gap:0;height:calc(100vh - 56px)}
+aside,#form{overflow:auto;padding:10px 14px;border-right:1px solid var(--line)}
+#form{border-right:0;border-left:1px solid var(--line)}
+#mitte{display:flex;flex-direction:column;overflow:hidden}
+#werkzeug{padding:8px 10px;border-bottom:1px solid var(--line)}
+#bild{flex:1;overflow:auto;background:#3a3a3a;position:relative;touch-action:none}
+#wrap{position:relative;display:inline-block;user-select:none}
+#wrap img{display:block;max-width:none}
+.box{position:absolute;border:2px solid;pointer-events:none}
+.box.blatt{border-color:var(--blatt);border-style:dashed}
+.box.st{border-color:var(--st);box-shadow:0 0 0 2000px rgba(0,0,0,.0)}
+.box.alt{border-color:#ffd400;border-width:1px}
+.box .lab{position:absolute;left:-2px;top:100%;margin-top:2px;background:#fff;color:#111;font:600 12px/1.3 system-ui,sans-serif;padding:1px 5px;white-space:nowrap;border:1px solid var(--st);border-radius:3px}
+.box.blatt .lab{border-color:var(--blatt);top:auto;bottom:100%;margin:0 0 2px}
+#liste{max-height:300px;overflow:auto;border:1px solid var(--line);border-radius:4px}
+#liste button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:6px 8px}
+#liste button.sel{background:#f1f1f1}
+#liste .k{font-size:12px;color:var(--mut);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#objekt{margin-top:8px;font-size:14px}
+#katalog{background:#f6f6f6;padding:6px 8px;border-radius:4px;font-size:13px;margin:6px 0}
+#status{font-size:13px;margin:6px 0;color:var(--acc);min-height:1em}
+.calc{background:#f6f6f6;border-radius:4px;padding:6px 8px;font-size:13px;margin-top:8px}
+.calc b{font-weight:600}
+.chk label{display:inline-flex;gap:4px;align-items:center;margin:2px 8px 2px 0;color:var(--ink)}
+.chk input{width:auto}
+#tab{padding:10px 16px;border-top:3px solid var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{border-bottom:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}
+.scroll{overflow-x:auto}
+@media(max-width:1100px){#app{grid-template-columns:1fr;height:auto}#bild{height:70vh}aside,#form{border:0}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Stempelabdrucke erfassen</h1>
+  <span class="mut">Archiv der Sing-Akademie zu Berlin · Digitalisate der Staatsbibliothek (IIIF) · Daten bleiben in diesem Browser, regelmäßig sichern</span>
+</header>
+<div id="app">
+<aside>
+  <h2>1 Objekt wählen</h2>
+  <label for="fStempel">Stempel</label>
+  <select id="fStempel"></select>
+  <label for="fSuche">Signatur suchen</label>
+  <input id="fSuche" placeholder="z. B. SA 3966">
+  <div class="row mut" style="margin:6px 0"><label style="margin:0"><input type="checkbox" id="fNurVoll" style="width:auto"> nur vollständige Digitalisate</label></div>
+  <div id="liste"></div>
+  <div id="objekt"></div>
+  <label for="fSig">Signatur, unter der gespeichert wird</label>
+  <div class="row"><input id="fSig" style="flex:1" placeholder="z. B. SA 4046 (10)"><button id="bSig" title="Signatur in RISM prüfen und Katalogtext holen">prüfen</button></div>
+  <div id="sigInfo" class="mut"></div>
+  <h2>2 Digitalisat laden</h2>
+  <div class="mut">Digitalisat öffnen, die Adresse der Werkansicht (mit „PPN…“) kopieren und hier einfügen.</div>
+  <label for="fPPN">PPN oder Adresse</label>
+  <div class="row"><input id="fPPN" style="flex:1" placeholder="PPN855620366"><button id="bLaden">Laden</button></div>
+  <div id="status"></div>
+  <div id="manifest" class="mut"></div>
+  <label for="fSeite">Seite</label>
+  <div class="row"><button id="bZur" title="vorige Seite">‹</button><select id="fSeite" style="flex:1"></select><button id="bVor" title="nächste Seite">›</button></div>
+  <div id="teilHinweis" class="mut" style="margin-top:6px"></div>
+</aside>
+<section id="mitte">
+  <div id="werkzeug" class="row">
+    <button id="mBlatt" title="Rechteck um das ganze Blatt ziehen">Blatt markieren</button>
+    <button id="mStempel" title="Rechteck um den Stempel ziehen">Stempel markieren</button>
+    <span style="width:12px"></span>
+    <button id="zMinus" title="verkleinern">−</button>
+    <button id="zFit" title="einpassen">Einpassen</button>
+    <button id="zPlus" title="vergrößern">+</button>
+    <span id="zInfo" class="mut"></span>
+  </div>
+  <div id="bild"><div id="wrap"><img id="img" alt="" draggable="false"></div></div>
+</section>
+<section id="form">
+  <h2>3 Abdruck beschreiben</h2>
+  <label for="fSt">Stempel (Register)</label>
+  <input id="fSt" list="dlStempel">
+  <datalist id="dlStempel"></datalist>
+  <label for="fVariante">Stempelform (welcher Stempel genau)</label>
+  <input id="fVariante" list="dlVariante" placeholder="aus der Liste wählen oder neu benennen">
+  <datalist id="dlVariante"></datalist>
+  <label for="fLesung">Lesung der Legende (wie sichtbar, nur Text im Stempel)</label>
+  <input id="fLesung" placeholder="z. B. FR.NICOLAI TRIO NO 36">
+  <label for="fVermerk">Handschriftlicher Vermerk neben dem Stempel</label>
+  <input id="fVermerk" placeholder="z. B. Besitzvermerk, Transkription">
+  <div class="row" style="gap:8px">
+    <div style="flex:1"><label for="fForm">Form</label><select id="fForm"></select></div>
+    <div style="flex:1"><label for="fFarbe">Farbe</label><select id="fFarbe"></select></div>
+  </div>
+  <label for="fTechnik">Technik</label><select id="fTechnik"></select>
+  <label for="fMotiv">Bild / Motiv</label><input id="fMotiv" placeholder="z. B. Harfe, Rankenornamentik">
+  <label>Zustand</label><div class="chk" id="fZustand"></div>
+  <label for="fVergleich">Vergleich mit dem Katalog</label><select id="fVergleich"></select>
+  <label for="fKommentar">Kommentar</label><textarea id="fKommentar" rows="2"></textarea>
+  <label for="fSicher">Zuordnung</label><select id="fSicher"></select>
+  <div class="row" style="gap:8px">
+    <div style="flex:1"><label for="fH">Blatt Höhe (cm)</label><input id="fH" inputmode="decimal"></div>
+    <div style="flex:1"><label for="fB">Blatt Breite (cm)</label><input id="fB" inputmode="decimal"></div>
+  </div>
+  <div class="row" style="margin-top:4px"><span class="mut" id="fmtQuelle"></span></div>
+  <div class="mut" style="font-size:12px">Höhe und Breite werden automatisch dem markierten Blatt angepasst (längere Seite zu längerer Seite).</div>
+  <div class="calc" id="calc">Noch kein Stempel markiert.</div>
+  <label for="fBearb">Bearbeitet von</label><input id="fBearb">
+  <div class="row" style="margin-top:12px"><button class="acc" id="bSpeichern">Speichern</button><button id="bNicht" title="Stempel im Digitalisat nicht gefunden: ohne Rechteck speichern, geprüfte Seiten im Kommentar">nicht gefunden</button><button id="bNeu">Leeren</button></div>
+  <div class="mut" id="editInfo"></div>
+</section>
+</div>
+<section id="tab">
+  <div class="row" style="justify-content:space-between">
+    <h2 style="margin:0">Erfasste Abdrucke (<span id="nAbdr">0</span>)</h2>
+    <div class="row">
+      <button id="xCSV">CSV herunterladen</button>
+      <button id="xAnn">Annotationen (JSON-LD)</button>
+      <button id="xSich">Sicherung (JSON)</button>
+      <label class="mut" style="margin:0">Sicherung laden <input type="file" id="xLaden" accept=".json" style="width:auto"></label>
+    </div>
+  </div>
+  <div class="scroll"><table><thead><tr><th>Signatur</th><th>Seite</th><th>Stempel</th><th>Lesung</th><th>Stempel (mm) · Blatt (cm)</th><th>Katalog</th><th>Ausschnitt</th><th></th></tr></thead><tbody id="tbody"></tbody></table></div>
+</section>
+
+<script>
+// Objekte mit Digitalisat je Stempel (Stand 27.12.2026, aus SA_Stempel_Texte; Levy-Formen zu „Levy, Sara“ und schwarzer Rundstempel zu „Schmidt, G. F.“ zusammengeführt nach Bildabgleich)
+// [Stempel, Signatur, rism_id, Digitalisat, Ebene, Format (300$c), Katalogtext]
+const ROWS = [
+["Sing-Akademie", "SA 18", "469001800", "R:SBB00023F9A00000000", "Digitalisat", "[01] 32,5-33,5 x 20,5-21 cm", "Stempel Sing-Akademie zu Berlin, Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew."],
+["Sing-Akademie", "SA 19", "469001900", "R:SBB0002654F00000000", "Digitalisat", "[01] 32 (33) x 20,5 (21) cm || [02] 33,5 x 21,5 cm", "Stempel Sing-Akademie zu Berlin"],
+["Sing-Akademie", "SA 22", "469002200", "R:SBB00026F0F00000000", "Digitalisat", "[01] 32 (33) x 20,5 (21) cm", "Stempeln der Sing-Akademie zu Berlin, des Kiewer Konservatoriums und des Archiv-Museums Kiew. || Stempel \"SING-AKADEMIE ZU BERLIN\""],
+["Sing-Akademie", "SA 23", "469002300", "R:SBB000272F900000000", "Digitalisat", "[01] 31,5 (32,5) x 20,5 (21) cm", "Stempel \"Sing-Akademie zu Berlin\" auf dem zweiten Umschlag, Stempel des Archiv-Museums Kiew auf der ersten Notenseite, Stempel des Kiewer Konservatoriums in allen Stimmen. || Stempel \"SING-AKADEMIE ZU BERLIN\""],
+["Sing-Akademie", "SA 24", "469002400", "R:SBB000272FA00000000", "Digitalisat", "[01] 32 (33) x 20,5 (21) cm", "Stempel \"Sing-Akademie zu Berlin\" auf p. III, Stempel des Archiv-Museums Kiew auf dem Titelblatt, auf p. III und auf p. 9, Stempel des Kiewer Konservatoriums in allen Stimmen. || Stempel \"SING-AKADEMIE ZU BERLIN\""],
+["Rungenhagens Vermächtnis (Sing-Akademie)", "SA 167", "469016700", "https://resolver.staatsbibliothek-berlin.de/SBB00038C8000000000", "Digitalisat", "", "Stempel \"Rungenhagen's Vermaechtniss an die Sing-Academie\"."],
+["Sing-Akademie", "SA 243", "469024300", "R:SBB0002730500000000", "Digitalisat", "[01] 33,5 (34) x 21,5 cm || [02] 33,5 x 21 cm", "Stempel \"Sing-Akademie zu Berlin\" auf der ersten Partiturseite (f. 2r). || Stempel Sing-Akademie zu Berlin"],
+["Sing-Akademie", "SA 267", "469026700", "R:SBB0002754B00000000", "Digitalisat", "[01] 33,5 (33) x 21,5 (21) cm || [02] 32 (33) x 21 cm || [03] 32,5 (33) x 21 cm || [04] 23,5 x 28,5 cm", "Stempeln der Sing-Akademie zu Berlin, des Kiewer Konservatoriums und des Archiv-Museums Kiew. || Stempel \"SING-AKADEMIE ZU BERLIN\""],
+["Levy, Sara", "SA 270", "469027000", "R:SBB00017AB200000000", "Digitalisat", "[01] Different sizes", "Die Mappe stammt aus der Musiksammlung von Sara Levy (Stempel \"SLevy\"), wo sie der Beschriftung auf der Innenseite zufolge der Aufbewahrung von Trios diente."],
+["Levy, Sara", "SA 330", "469033000", "R:SBB000151A800000000", "Schriftprobe", "[01] 32,5 x 20,5 cm || [02] different sizes (37 x 23 cm / 18,5 x 22,5 cm)", "[02] Pappmappe aus der Notensammlung Sara Levys (innen Stempel \"SLevy\"), wo sie der Aufbewahrung von Flötensoli u.a. von \"Bach\", Friedrich d. Gr., \"Graun\", Benda, Hofmann und Pleyel diente."],
+["Wulff, Zippora", "SA 1236", "469123600", "R:SBB0001AA9500000000", "Digitalisat", "[01] 36 x 21 cm / 34 x 20,5 cm || [02] 36,5 x 22 cm / 34 x 21 cm", "Blauer Umschlag mit Stempel: Zippora Wulff."],
+["Wulff, Zippora", "SA 1758 (1)", "469175801", "R:SBB0001AAE600000000", "Sammelband", "[01] 23 cm x 31 cm", "f. 1r mit rotem Rundstempel \"Z. Wulff\"."],
+["Levy, Sara", "SA 1950", "469195000", "R:SBB0001CF0A00000000", "Digitalisat", "[01] 36,5 x 21,5 cm", "Mit Besitzstempel \"S Levi\"."],
+["Levy, Sara", "SA 1951", "469195100", "R:SBB0001CF0F00000000", "Digitalisat", "[01] 36 x 21,5 (22,5 ) cm", "Mit Besitzstempel \"S Levi\"."],
+["Levy, Sara", "SA 1956", "469195600", "R:SBB0000B6C700000000", "Schriftprobe", "[01] 37,5 x 23 cm / 36 x 23,5 cm || [02] 34 x 22,5 cm || [03] 33 x 21,5 cm || [04] 19 x 23 cm", "Mit Besitzstempel \"S Levi\": Stimmen von Hesses Hand."],
+["Levy, Sara", "SA 2026", "469202600", "R:SBB0001E61B00000000", "Schriftprobe", "[01] 33,5 x 21 cm", "Mit Besitzstempel \"S. Levi\"."],
+["Levy, Sara", "SA 2039", "469203900", "R:SBB0001C27300000000", "Schriftprobe", "[01] 36,5 x 23 cm", "Mit Besitzstempel \"S Levi\"."],
+["Levy, Sara", "SA 2062", "469206200", "R:SBB0001BF7B00000000", "Schriftprobe", "[01] 36 x 22 cm", "Mit Besitzstempel: \"S Levy\"."],
+["Nicolai, Friedrich", "SA 2084", "469208400", "R:SBB0002581800000000", "Digitalisat", "[01] 35 x 22 cm", "Mit rotem Besitzstempel \"FR. NICOLAI | SINFONIE NO. 49\""],
+["unbekannt (rot-braun, drei Köpfe)", "SA 2118", "469211800", "R:SBB0001BF6700000000", "Schriftprobe", "[01] 36,5 x 22 cm", "Stimmen und Umschlag tragen einen rot-braunen Rundstempel (vermutlich drei Köpfe)."],
+["Levy, Sara", "SA 2221", "469222100", "R:SBB0001E62F00000000", "Schriftprobe", "[01] 36 x 21 cm / 34,5 x 20,5 cm", "Mit blauem Besitzstempel \"SLev[i]\"."],
+["Levy, Sara", "SA 2234", "469223400", "R:SBB0001AAE800000000", "Digitalisat", "[01] 35 x 22 cm", "Mit blauem Besitzstempel \"SLev[i]\"."],
+["Nicolai, Friedrich", "SA 2265", "469226500", "https://resolver.staatsbibliothek-berlin.de/SBB000344D400000000", "Digitalisat", "[01] 37 x 24 cm", "Mit rotem Besitzstempel \"FR. NICOLAI | SINFONIE NO. 37\""],
+["Nicolai, Friedrich", "SA 2471", "469247100", "R:SBB00014C2900000000", "Schriftprobe", "[01] 30,5 x 24 cm / 31 x 20,5 cm", "Mit Besitzstempel \"FR NICOLAJ | SINFONIE NO. 4\"."],
+["Levy, Sara", "SA 2492", "469249200", "R:SBB00014FEB00000000", "Digitalisat", "[01] 36 x 22 cm", "Mit Besitzstempel \"S Levi\"."],
+["Levy, Sara", "SA 2558", "469255800", "https://resolver.staatsbibliothek-berlin.de/SBB000345B900000000", "Digitalisat", "[01] 35 x 21 cm", "Mit Rundstempel \"S. Lev\"."],
+["Levy, Sara", "SA 2583", "469258300", "R:SBB0001588900000000", "Digitalisat", "[01] 36 x 21,5 cm || [02] 36,5 x 22 cm", "Mit blauem Besitzstempel \"S Lev.\""],
+["Wulff, Zippora", "SA 2612 (2)", "469261202", "R:SBB0001EEC100000000", "Sammelband", "[01] 35 x 21 cm", "Stimmen mit Rundstempel \"Z Wulff\"."],
+["Wulff, Zippora", "SA 2635", "469263500", "R:SBB000182D000000000", "Digitalisat", "[01] different sizes (38 x 24 / 35,5 x 21 cm) || [02] 34 x 20 cm", "Sämtliche Stimmen mit Stempel \"Z Wulff\"."],
+["Levy, Sara", "SA 2779", "469277900", "R:SBB0001AAE900000000", "Digitalisat", "[01] 37 x 22,5 cm", "Alle Stimmen mit Stempel \"Sara Levy\"."],
+["Itzig, Daniel", "SA 2801", "469280100", "R:SBB0001734000000000", "Digitalisat", "[01] 34 x 21 cm", "Stimmen tragen jeweils den roten Rundstempel \"D Itzig\"."],
+["Levy, Sara", "SA 2875", "469287500", "R:SBB0002650600000000", "Digitalisat", "[01] 35 x 21,5 cm", "Alle Stimmen mit Rundstempel \"SLev\"."],
+["Levy, Sara", "SA 2876", "469287600", "R:SBB0001E49B00000000", "Digitalisat", "[01] 35,5 x 21 cm", "Alle Stimmen mit Rundstempel \"SLev\"."],
+["Levy, Sara", "SA 2901", "469290100", "R:SBB0002C40200000000", "Digitalisat", "[01] different sizes (35,5 x 22,0 cm / 33,0 x 20,5 cm)", "Alle Stimmen tragen den blauen Besitzstempel \"SLev\"."],
+["Levy, Sara", "SA 2929", "469292900", "R:SBB0002C41A00000000", "Digitalisat", "[01] 35 x 21,5 cm", "Alle Stimmen mit blauem Besitzstempel \"SLevi\"."],
+["Levy, Sara", "SA 2933", "469293300", "R:SBB0001C2A900000000", "Digitalisat", "[01] 35 x 21 cm", "Alle Stimmen mit blauem Besitzstempel \"SLevi\"."],
+["Levy, Sara", "SA 2950", "469295000", "R:SBB00014CA200000000", "Schriftprobe", "[01] 35 x 22 cm", "Mit blauem Besitzstempel \"S Levi\"."],
+["Stempel „K“ (Besitzer unbekannt)", "SA 3060", "469306000", "R:SBB00014E6900000000", "Schriftprobe", "[01] 37 x 23 cm", "[245] [bottom down black stamp \"K\"]"],
+["Stempel „K“ (Besitzer unbekannt)", "SA 3061", "469306100", "R:SBB00014C2200000000", "Schriftprobe", "[01] 37 x 22 cm", "[245] [bottom down black stamp \"K\"]"],
+["Itzig, Daniel", "SA 3069", "469306900", "https://resolver.staatsbibliothek-berlin.de/SBB000385CE00000000", "Digitalisat", "[01] 35,5 x 22,5 cm", "Mit rotem Besitzstempel: \"D Itz.\""],
+["Levy, Sara", "SA 3070", "469307000", "https://resolver.staatsbibliothek-berlin.de/SBB000385CF00000000", "Digitalisat", "[01] 34 x 21 cm", "Mit blauem Besitzstempel: \"S Lev.\""],
+["Levy, Sara", "SA 3072", "469307200", "https://resolver.staatsbibliothek-berlin.de/SBB000385D100000000", "Digitalisat", "[01] 36 x 21,5 cm / 21 x 17,5 cm", "Mit blauem Besitzstempel \"S Lev.\""],
+["Levy, Sara", "SA 3073", "469307300", "https://resolver.staatsbibliothek-berlin.de/SBB000385D200000000", "Digitalisat", "[01] 34 x 21,5 cm", "Mit blauem Besitzstempel \"S Lev.\""],
+["Levy, Sara", "SA 3074", "469307400", "https://resolver.staatsbibliothek-berlin.de/SBB000385D300000000", "Digitalisat", "[01] 36 x 22 cm", "Mit blauem Besitzstempel \"S Lev.\""],
+["Levy, Sara", "SA 3079", "469307900", "https://resolver.staatsbibliothek-berlin.de/SBB000385D800000000", "Digitalisat", "[01] 35,5 x 21,5 cm", "Alle Stimmen mit blauem Besitzstempel \"S. Levi\"."],
+["Levy, Sara", "SA 3080", "469308000", "https://resolver.staatsbibliothek-berlin.de/SBB000385D900000000", "Digitalisat", "[01] 35 x 21,5 cm", "Alle Stimmen mit blauem Besitzstempel \"S. Levi\"."],
+["Nicolai, Friedrich", "SA 3081", "469308100", "https://resolver.staatsbibliothek-berlin.de/SBB000385DA00000000", "Digitalisat", "[01] 34 x 23 cm / 32,5 x 20,5 cm", "Mit rotem Besitzstempel \"FR. NICOLAI | SINFONIE NO. 29\", bei beiden Ex. der vl 2 auch als handschriftlicher Vermerk vorhanden."],
+["Nicolai, Friedrich", "SA 3084", "469308400", "https://resolver.staatsbibliothek-berlin.de/SBB000385DD00000000", "Digitalisat", "[01] 35 x 21 (23) cm", "Mit Besitzstempel \"FR. NICOLAI | SINFONIE NO. 22\"."],
+["Levy, Sara", "SA 3088", "469308800", "https://resolver.staatsbibliothek-berlin.de/SBB000385E100000000", "Digitalisat", "[01] 36 x 21,5 cm", "Alle Stimmen mit blauem Besitzstempel \"S Levi\"."],
+["Levy, Sara", "SA 3090", "469309000", "https://resolver.staatsbibliothek-berlin.de/SBB000385E300000000", "Digitalisat", "[01] 34,5 x 21 cm", "Alle Stimmen mit blauem Besitzstempel \"S Levi\"."],
+["Levy, Sara", "SA 3091", "469309100", "https://resolver.staatsbibliothek-berlin.de/SBB000385E400000000", "Digitalisat", "[01] 36,5 x 22 cm", "Alle Stimmen mit blauem Besitzstempel \"S Levi\"."],
+["Levy, Sara", "SA 3093", "469309300", "https://resolver.staatsbibliothek-berlin.de/SBB000385E600000000", "Digitalisat", "[01] 35 x 21,5 cm", "Alle Stimmen mit blauem Besitzstempel \"S Levi\"."],
+["Levy, Sara", "SA 3094", "469309400", "https://resolver.staatsbibliothek-berlin.de/SBB000385E700000000", "Digitalisat", "[01] 35 x 22 cm", "Alle Stimmen mit blauem Besitzstempel \"S Levi\"."],
+["Levy, Sara", "SA 3095", "469309500", "https://resolver.staatsbibliothek-berlin.de/SBB000385E900000000", "Digitalisat", "[01] 35 x 21 cm / 33 x 20,5 cm", "Auf allen Stimmen ist eine zusätzliche Komponistenzuweisung \"di Graun jun\" angegeben; jeweils mit Besitzstempel \"S Lev[i]\"."],
+["Levy, Sara", "SA 3096", "469309600", "https://resolver.staatsbibliothek-berlin.de/SBB000385EA00000000", "Digitalisat", "[01] 36 x 21,5 cm", "Mit Besitzstempel \"S Levi\"."],
+["Levy, Sara", "SA 3101", "469310100", "https://resolver.staatsbibliothek-berlin.de/SBB000385EF00000000", "Digitalisat", "[01] 35,5 x 21,5 cm", "Alle Stimmen mit blauem Rundstempel \"SLev\"."],
+["Levy, Sara", "SA 3103", "469310300", "https://resolver.staatsbibliothek-berlin.de/SBB000385F200000000", "Digitalisat", "[01] 34,5 x 21 cm", "Stimmensatz mit zwei Ouvertüren zu Werken von G. F. Händel aus dem Besitz von Sarah Levy (blauer Stempel)."],
+["Itzig, Daniel", "SA 3104", "469310400", "https://resolver.staatsbibliothek-berlin.de/SBB000385F400000000", "Digitalisat", "[01] 33,5 x 20,5 cm", "Stimmensatz mit zwei Ouverturen zu Werken von G. F. Händel aus dem Besitz von Daniel Itzig (roter Stempel)."],
+["Itzig, Daniel", "SA 3106", "469310600", "R:SBB00021C3500000000", "Digitalisat", "[01] 36 x 22,5 cm", "Alle Stimmen mit rotem Besitzstempel \"D Itzig\"."],
+["Levy, Sara", "SA 3107", "469310700", "R:SBB00021C3600000000", "Digitalisat", "[01] 36 x 22,5 cm", "Alle Stimmen mit blauem Besitzstempel \"SLev\"."],
+["Levy, Sara", "SA 3133", "469313300", "https://resolver.staatsbibliothek-berlin.de/SBB00038BC400000000", "Digitalisat", "[01] 32,5 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3134", "469313440", "https://resolver.staatsbibliothek-berlin.de/SBB00038BD000000000", "Digitalisat", "[01] 32,5 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3135", "469313500", "R:SBB0001EF7700000000", "Digitalisat", "[01] 32 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3136", "469313600", "R:SBB0001DB5700000000", "Digitalisat", "[01] 32,5 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3137", "469313700", "R:SBB0001EF7400000000", "Digitalisat", "[01] 33 x 24 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3138", "469313800", "https://resolver.staatsbibliothek-berlin.de/SBB00038BD700000000", "Digitalisat", "[01] 33 x 24 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3139", "469313900", "R:SBB00020BF000000000", "Digitalisat", "[01] 32,5 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3140", "469314000", "R:SBB0001DB5800000000", "Digitalisat", "[01] 32,5 x 24 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3141", "469314100", "https://resolver.staatsbibliothek-berlin.de/SBB00038BD800000000", "Digitalisat", "[01] 33 x 24 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3142", "469314200", "R:SBB0001DB0B00000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3143", "469314300", "R:SBB0001CAAE00000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3144", "469314400", "R:SBB0001D28E00000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3145", "469314500", "https://resolver.staatsbibliothek-berlin.de/SBB00038BD900000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3146", "469314600", "R:SBB0002E8FF00000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3147", "469314700", "R:SBB0001E50700000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3148", "469314800", "R:SBB0001E50800000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3149", "469314900", "R:SBB000152B200000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3150", "469315000", "https://resolver.staatsbibliothek-berlin.de/SBB00038BDF00000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3151", "469315100", "R:SBB0001D25D00000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3152", "469315200", "https://resolver.staatsbibliothek-berlin.de/SBB00038BDA00000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3153", "469315300", "R:SBB0002D23100000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3154", "469315400", "R:SBB0001E50500000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3155", "469315500", "R:SBB0001D26800000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3156", "469315600", "https://resolver.staatsbibliothek-berlin.de/SBB00038BDB00000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3157", "469315700", "R:SBB0001EE3000000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3158", "469315800", "R:SBB0001ADF700000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3159", "469315900", "R:SBB00018CE700000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3160", "469316000", "https://resolver.staatsbibliothek-berlin.de/SBB00038BDD00000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3161", "469316100", "R:SBB0002D81F00000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3162", "469316200", "https://resolver.staatsbibliothek-berlin.de/SBB00038BDE00000000", "Digitalisat", "[01] 33 x 23,5 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3166", "469316600", "https://resolver.staatsbibliothek-berlin.de/SBB00038C5E00000000", "Digitalisat", "[01] 34,5 x 22 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3305", "469330500", "R:SBB0001F09900000000", "Digitalisat", "[01] 36 x 22 cm", "Mit blauem Besitzstempel \"S Lev[i]\"."],
+["Levy, Sara", "SA 3346", "469334600", "R:SBB000182D200000000", "Digitalisat", "[01] 36,5 (36) x 22 (22,5) cm", "Mit rotem Besitzstempel \"S Lev[i]\"."],
+["Levy, Sara", "SA 3358", "469335800", "R:SBB0001D67700000000", "Digitalisat", "[01] 37 x 22 cm", "Mit blauem Besitzstempel \"S Levi\"."],
+["Levy, Sara", "SA 3371", "469337100", "R:SBB0001992600000000", "Digitalisat", "[01] 35,5 x 21,5 cm", "Alle Stimmen mit Stempel \"SLev\". Titel der einzelnen Stimmen von weiterer Hand."],
+["Levy, Sara", "SA 3378", "469337800", "R:SBB0001992C00000000", "Digitalisat", "[01] 35 x 22 cm", "Alle Stimmen tragen den Stempel \"SLev\"."],
+["Levy, Sara", "SA 3396", "469339600", "R:SBB0001BF5100000000", "Schriftprobe", "[01] 34,5 x 21 cm", "Mit blauem Besitzstempel \"S Lev[i]\"."],
+["Levy, Sara", "SA 3431", "469343100", "R:SBB0001E51400000000", "Digitalisat", "[01] 33,7 x 20,8 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3432", "469343200", "R:SBB0001D23E00000000", "Digitalisat", "[01] 35 x 22 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3433", "469343300", "R:SBB0001DAA300000000", "Schriftprobe", "[01] 35 x 22 cm", "Alle Stimmen tragen den Stempel der Sammlung von Sara Levy."],
+["Levy, Sara", "SA 3442", "469344200", "R:SBB0001EF7500000000", "Digitalisat", "[01] 34,7 x 21 cm", "Alle Stimmen weisen die Besitzstempel von Sara Levy auf."],
+["Nicolai, Friedrich", "SA 3599", "469359900", "R:SBB0002C42100000000", "Digitalisat", "[01] 36 x 21,5 cm", "Alle Stimmen mit Stempel \"FR. NICOLAI TRIO NO 4\"."],
+["Nicolai, Friedrich", "SA 3600", "469360000", "R:SBB000191E400000000", "Digitalisat", "[01] 36 x 21,5 cm", "Alle Stimmen mit Stempel \"FR. NICOLAI TRIO NO 36\"."],
+["Nicolai, Friedrich", "SA 3624", "469362400", "R:SBB0001AE3C00000000", "Digitalisat", "[01] 35,5 x 22 cm", "[245] [stamp:] FR. NICOLAI TRIO NO 20"],
+["Levy, Sara", "SA 3637", "469363700", "R:SBB00014BFC00000000", "Schriftprobe", "[01] 36,5 x 22 cm / 35,5 cm x 22 cm", "Alle Stimmen mit Stempel \"SLev\"."],
+["Levy, Sara", "SA 3645", "469364500", "R:SBB00029AFD00000000", "Digitalisat", "[01] 35,5 x 22,5 cm", "Alle Stimmen mit Stempel \"SLev\"."],
+["Levy, Sara", "SA 3646", "469364600", "R:SBB0002042700000000", "Digitalisat", "[01] 34,5 x 21 cm", "Alle Stimmen mit Stempel \"SLev\"."],
+["Levy, Sara", "SA 3665", "469366500", "R:SBB0001BF4600000000", "Schriftprobe", "[01] 34,5 x 21,5 cm", "Alle Stimmen mit Stempel \"SLev\""],
+["Levy, Sara", "SA 3701", "469370100", "R:SBB0001AE3F00000000", "Digitalisat", "[01] 35 x 21,5 cm", "Alle Stimmen mit Stempel \"SLev\"."],
+["Levy, Sara", "SA 3734", "469373400", "R:SBB0001BF4200000000", "Schriftprobe", "[01] 35,5 x 21,5 cm", "Alle Stimmen mit Stempel \"SLev\"."],
+["Levy, Sara", "SA 3736", "469373600", "R:SBB0001AD7A00000000", "Digitalisat", "[01] 36 x 22 cm", "Alle Stimmen mit Stempel \"SLev\"."],
+["Levy, Sara", "SA 3742", "469374200", "R:SBB0001BE9500000000", "Schriftprobe", "[01] 35 x 20,5 cm / 34,5 x 21 cm", "Alle Stimmen mit Stempel \"SLev\"."],
+["Levy, Sara", "SA 3746", "469374600", "R:SBB0001F0B000000000", "Digitalisat", "[01] 36 x 21,5 cm", "Alle Stimmen mit Stempel \"SLev\"."],
+["Levy, Sara", "SA 3749", "469374900", "R:SBB0001C01900000000", "Schriftprobe", "[01] 36 x 21,5 cm", "Alle Stimmen mit Stempel \"SLev\"."],
+["Levy, Sara", "SA 3799", "469379900", "R:SBB0001F1A400000000", "Digitalisat", "[01] 35,5 x 22 cm", "Alle Stimmen mit Stempel \"SLev\" versehen."],
+["Levy, Sara", "SA 3820", "469382000", "R:SBB0002E8D900000000", "Digitalisat", "[01] 26 x 21,5 cm", "Alle Stimmen mit Stempel \"SLev\"."],
+["Levy, Sara", "SA 3827", "469382700", "R:SBB00020A2300000000", "Digitalisat", "[01] 36,5 x 22,5 cm", "Alle Stimmen mit Stempel \"SLev\"."],
+["Nicolai, Friedrich", "SA 3849", "469384900", "R:SBB000153E300000000", "Schriftprobe", "[01] 32,5 x 21,5 cm", "[245] [stamp: \"FR: NICOLAI TRIO NO 25\"]"],
+["Nicolai, Friedrich", "SA 3850", "469385000", "R:SBB000153E000000000", "Schriftprobe", "[01] 35 x 24 cm", "[245] [stamp: \"FR. NICOLAI TRIO NO 26\"]"],
+["Nicolai, Friedrich", "SA 3872", "469387200", "R:SBB0001C32B00000000", "Schriftprobe", "[01] 34 x 21 cm", "[245] [stamp: \"FR.NICOLIA [!] TRIO NO 29\"]"],
+["Levy, Sara", "SA 3902", "469390200", "R:SBB0001F0C000000000", "Digitalisat", "[01] 35,5 x 21,5 cm (Umschlag)", "Stempel \"SLev\" auf dem Titelblatt der ersten Flöte."],
+["Levy, Sara", "SA 3902 (1)", "469390201", "R:SBB0001F0C000000000", "Sammelband", "", "Stempel \"SLev\" auf dem Titelblatt der fl 1."],
+["Levy, Sara", "SA 3903", "469390300", "R:SBB0001F1A600000000", "Digitalisat", "[01] 36,5 x 22,5 cm (Umschlag)", "Stempel \"SLev\" (beide Stimmen)."],
+["Levy, Sara", "SA 3906", "469390600", "R:SBB0001F1A700000000", "Digitalisat", "[01] 36 x 22,5 cm", "Alle Stimmen (mit Ausnahme der Gambenstimme) mit Stempel \"SLev\"."],
+["Levy, Sara", "SA 3912", "469391200", "R:SBB0002FF3200000000", "Digitalisat", "[01] 35,5 x 22 cm", "Mit Stempel \"SLev\" versehen."],
+["Levy, Sara", "SA 3913", "469391300", "R:SBB0002FF3300000000", "Digitalisat", "[01] 35,5 x 22 cm", "Mit Stempel \"SLev\" versehen."],
+["Levy, Sara", "SA 3914", "469391400", "R:SBB0002FF3400000000", "Digitalisat", "[01] 35,5 x 22 cm", "Mit Stempel \"SLev\" versehen."],
+["Levy, Sara", "SA 3921", "469392100", "R:SBB0002FF3100000000", "Digitalisat", "[01] different sizes (34 x 21,5 cm) / (35,5 x 20,5 cm)", "Besitzstempel Sara und Samuel Levy."],
+["Levy, Sara", "SA 3921 (1)", "469392101", "R:SBB0002FF3100000000", "Sammelband", "[01] 35,5 x 20,5 cm", "Besitzstempel Sara und Samuel Levy."],
+["Schmidt, G. F.", "SA 3966", "469396600", "R:SBB0002215C00000000", "Digitalisat", "[01] 36,5 x 23 cm", "f. 1r mit schwarzem Rundstempel versehen, der in Musikalien aus dem ehemaligen Besitz des Berliner Kupferstechers G. F. Schmidt auftritt."],
+["Levy, Sara", "SA 3970", "469397000", "R:SBB0002093500000000", "Digitalisat", "[01] 35 x 21,5 cm", "Auf den Titelblättern der Stimmen mit den sechs Duos jeweils rechts oben der Eintrag \"No: 17. | in duplo | transport\" sowie in der Mitte der Stempel \"SLev\"."],
+["Levy, Sara", "SA 3993", "469399300", "R:SBB0002093700000000", "Digitalisat", "[01] 35,5 x 21 cm", "Mit blauem Besitzstempel \"S Lev[i]\"."],
+["Schmidt, G. F.", "SA 4046 (10)", "469404610", "R:SBB0001CB5700000000", "Sammelband", "[01] 36,5 x 21,5 cm", "Über dem Possessorvermerk auf dem Titelblatt ein schwarzer Rundstempel."],
+["Schmidt, G. F.", "SA 4046 (11)", "469404611", "R:SBB0001CB5700000000", "Sammelband", "[01] 35,5 x 21,5 cm", "Auf dem Titelblatt oben und unten ein schwarzer Rundstempel."],
+["Schmidt, G. F.", "SA 4046 (13)", "469404613", "R:SBB0001CB5700000000", "Sammelband", "[01] 36,5 x 22,5 cm", "Neben dem Possessorvermerk auf dem Titelblatt ein schwarzer Rundstempel."],
+["Schmidt, G. F.", "SA 4046 (14)", "469404614", "R:SBB0001CB5700000000", "Sammelband", "[01] 36,5 x 22,5 cm", "Auf dem Titelblatt oben und unten jeweils ein schwarzer Rundstempel."],
+["Schmidt, G. F.", "SA 4046 (15)", "469404615", "R:SBB0001CB5700000000", "Sammelband", "[01] 36,5 x 23 cm", "Auf dem Titelblatt oben und unten jeweils ein schwarzer Rundstempel."],
+["Schmidt, G. F.", "SA 4046 (26)", "469404626", "R:SBB0001CB5700000000", "Sammelband", "[01] 34,5 x 21 cm", "Auf dem Titelblatt jeweils oben und unten ein schwarzer Rundstempel."],
+["Levy, Sara", "SA 4061", "469406100", "R:SBB0001540600000000", "Schriftprobe", "[01] different sizes: 35,5 x 22 cm / 32 x 21 cm", "Folio 1 - 4 mit Stempel \"SLev\"."],
+["Levy, Sara", "SA 4062", "469406200", "R:SBB0003085400000000", "Digitalisat", "[01] 36,5 x 22,5 cm", "Mit Stempel \"SLev\"."],
+["Schmidt, G. F.", "SA 4110 (16)", "469411016", "R:SBB0001C2C000000000", "Sammelband", "[01] 34,5 x 23 cm", "[245] [black stamp]  || [black stamp]"],
+["Wulff, Zippora", "SA 4436", "469443600", "R:SBB0001AAF000000000", "Digitalisat", "[01] 23,5 x 31,5 cm", "[245] [stamp Zippora Wulff]"],
+["Levy, Sara", "SA 4466", "469446600", "R:SBB0001F1A800000000", "Digitalisat", "[01] 34,5 x 21 cm", "Alle Stimmen mit Stempel \"SSLev\"."],
+["Levy, Sara", "SA 4467", "469446700", "R:SBB0001F1A900000000", "Digitalisat", "[01] 36 x 21,5 cm", "Alle Stimmen mit Stempel \"S. Lev\"."],
+["Levy, Sara", "SA 4468", "469446800", "R:SBB0001F1AC00000000", "Digitalisat", "[01] 36 x 21,5 cm", "Alle Stimmen mit Stempel \"S. Lev\"."],
+["Wulff, Zippora", "SA 4617", "469461700", "R:SBB0001AAF400000000", "Digitalisat", "[01] 23 x 36,5 cm", "Mit Stempel von Zippora Wulff. || [245] [stamp \"ZWulff\"]"],
+["Wulff, Zippora", "SA 4617 (1)", "469461701", "R:SBB0001AAF400000000", "Sammelband", "[01] 23 x 36,5 cm", "Mit Stempel von Zippora Wulff."],
+["Sing-Akademie", "SA 4657", "469465700", "R:SBB0002831000000000", "Digitalisat", "[01] 32,5 (33) x 20,5 (21) cm || [02] 33 (32) x 21 (20,5) cm", "Auf der Titelseite der Partitur Stempel der Sing-Akademie zu Berlin, des Kiewer Konservatoriums sowie des Archiv-Museums Kiew. || Stempel der Sing-Akademie zu Berlin"],
+["Sing-Akademie", "SA 4659", "469465900", "R:SBB000229B500000000", "Digitalisat", "[01] 31 x 19,5 cm", "Stempel \"Sing-Academie\", Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew."],
+["Sing-Akademie", "SA 4660", "469466000", "R:SBB0002CD1E00000000", "Digitalisat", "[01] 32 x 20 cm", "Stempel \"Sing-Academie\", Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew."],
+["Levy, Sara", "SA 4835", "469483500", "R:SBB000182D500000000", "Digitalisat", "[01] 36 x 22,5 cm", "Alle Stimmen mit Stempel \"SLev\"."],
+["Levy, Sara", "SA 4865", "469486500", "R:SBB0001D07F00000000", "Digitalisat", "[01] 35,5 x 21,5 cm", "Titelblatt mit blauem Rundstempel \"SLev\"."],
+["Levy, Sara", "SA 4870", "469487000", "R:SBB000301F700000000", "Digitalisat", "[01] 37 x 22,5 cm", "Alle Stimmen mit Stempel \"SLev\"."],
+["Levy, Sara", "SA 4876", "469487600", "R:SBB0001AE4100000000", "Digitalisat", "[01] 34 x 21,5 cm", "Titelblatt mit blauem Rundstempel \"SLev\"."],
+["Levy, Sara", "SA 4877", "469487700", "R:SBB000153AF00000000", "Schriftprobe", "[01] 36,5 x 22,5 cm", "Titelblatt mit blauem Rundstempel \"SLev\"."],
+["Levy, Sara", "SA 4904", "469490400", "R:SBB0002E8CF00000000", "Digitalisat", "[01] different sizes: 35 x 22 cm / 34,5 x 21 cm", "Alle Stimmen mit Stempel \"SLev\"."],
+["Levy, Sara", "SA 4914", "469491400", "R:SBB00014C8500000000", "Schriftprobe", "[01] 35,5 x 22 cm", "Alle Stimmen mit Stempel \"SLev\"."],
+["Sing-Akademie", "SA 4939", "469493900", "R:SBB00022FF600000000", "Digitalisat", "[01] different sizes", "Mit blauem Tinten-Stempel \"Sing-Akademie\"."],
+["Sing-Akademie", "SA 4939 (1)", "469493901", "R:SBB00022FF600000001", "Digitalisat", "[01] 17 x 27 cm", "Mit blauem Tinten-Stempel \"Sing-Akademie\"."],
+["Sing-Akademie", "SA 4939 (2)", "469493902", "R:SBB00022FF600000003", "Digitalisat", "[01] 27 x 16 cm", "Mit blauem Tinten-Stempel \"Sing-Akademie\"."],
+["Sing-Akademie", "SA 4939 (4)", "469493904", "R:SBB00022FF600000005", "Digitalisat", "[01] 27 x 16 cm", "Mit blauem Tinten-Stempel \"Sing-Akademie\"."],
+["Sing-Akademie", "SA 4939 (5)", "469493905", "R:SBB00022FF600000006", "Digitalisat", "[01] 27 x 16 cm", "Mit blauem Tinten-Stempel \"Sing-Akademie\"."],
+["Sing-Akademie", "SA 4939 (6)", "469493906", "R:SBB00022FF600000007", "Digitalisat", "[01] different sizes: 33,5 x 27 cm / 6,5 x 33,5 cm", "Mit blauem Tinten-Stempel \"Sing-Akademie\"."],
+["Sing-Akademie", "SA 5127", "469512700", "R:SBB0000EE2600000000", "Digitalisat", "[01] 32 x 20 cm", "Schwarzer Rundstempel \"SINGACADEMIE\"."],
+["Wulff, Zippora", "55 Depos SA 1487", "990033769", "R:SBB0001A9D300000000", "Digitalisat", "28 x 33 cm", "Mit rotem Besitzstempel: Z. Wulff."],
+["Kiew Konservatorium", "SA 1", "469000100", "https://resolver.staatsbibliothek-berlin.de/SBB00038E4400000000", "Digitalisat", "[01] 31 x 20 cm", "Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew."],
+["Kiew Archiv-Museum", "SA 1", "469000100", "https://resolver.staatsbibliothek-berlin.de/SBB00038E4400000000", "Digitalisat", "[01] 31 x 20 cm", "Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew."],
+["Kiew Konservatorium", "SA 4", "469000400", "R:SBB00021B9D00000000", "Digitalisat", "[01] 33,5 x 21 cm [33 x 20,5 cm]", "Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew."],
+["Kiew Archiv-Museum", "SA 4", "469000400", "R:SBB00021B9D00000000", "Digitalisat", "[01] 33,5 x 21 cm [33 x 20,5 cm]", "Stempel Konservatorium Kiew, Stempel Archiv-Museum Kiew."],
+["Kiew Konservatorium", "SA 5", "469000500", "R:SBB00021B9E00000000", "Digitalisat", "[01] 20 x 33 cm", "Stempel Konservatorium Kiew."]
+];
+// Register: Stempel -> [GND Besitzer, GND Stempel]
+const REG = {
+"Bachmann, Carl Ludwig (vermutlich, \"CLB\")":["135838940", ""],
+"Itzig, Benjamin":["1285183665", ""],
+"Itzig, Daniel":["117212822", ""],
+"Kiew Archiv-Museum":["10082385-3", "1140058126"],
+"Kiew Konservatorium":["3008379-5", "114006097X"],
+"Levy, Sara":["124505937", ""],
+"Levy, Variante offen (laut Zelter-Katalog)":["124505937", ""],
+"Nicolai, Friedrich":["118587668", ""],
+"Possin, Christoph Wilhelm (vermutlich, \"CWP\")":["", ""],
+"Rungenhagens Vermächtnis (Sing-Akademie)":["116707801", ""],
+"Schmidt, G. F.":["104160802", ""],
+"Sing-Akademie":["2118215-2", "1140057324"],
+"Stempel \"Cherubini\"":["118520377", ""],
+"Stempel „K“ (Besitzer unbekannt)":["", ""],
+"unbekannt":["", ""],
+"unbekannt (gekreuzte Schwerter auf Schild)":["", ""],
+"unbekannt (gekrönter Schild, Schwerter, Löwe)":["", ""],
+"unbekannt (Initialen)":["", ""],
+"unbekannt (Monogramm DLC/DKC)":["", ""],
+"unbekannt (rot-braun, drei Köpfe)":["", ""],
+"unbekannt (schwarzer Stempel)":["", ""],
+"Wulff, Zippora":["1065846525", ""],
+"Wulff, Zippora (getilgt)":["1065846525", ""]
+};
+// Stempelformen je Stempel: [Bezeichnung, GND Stempel]. Hat ein Stempel mehrere Formen, gilt die GND nur für die gewählte Form.
+const VARIANTEN = {
+ "Sing-Akademie": [
+  [
+   "A: Harfe, „SING-AKADEMIE ZU BERLIN“",
+   "1140057324"
+  ],
+  [
+   "B: Lyra im Kranz, „SINGACADEMIE“",
+   ""
+  ]
+ ],
+ "Nicolai, Friedrich": [
+  [
+   "Sinfonie: „FR. NICOLAJ | SINFONIE NO.“",
+   ""
+  ],
+  [
+   "Sinfonie: „FR. NICOLAI | SINFONIE NO.“",
+   ""
+  ],
+  [
+   "Trio: „FR.NICOLAI TRIO NO“",
+   ""
+  ],
+  [
+   "Trio: „FR.NICOLIA TRIO NO“ (Druckfehler im Stempel)",
+   ""
+  ]
+ ],
+ "Levy, Sara": [
+  [
+   "„SSLev“, Kursive mit verschlungenem Doppel-S, hochgestelltes i, Doppelkreis",
+   ""
+  ]
+ ],
+ "Schmidt, G. F.": [
+  [
+   "Spiegelmonogramm im Doppelkreis",
+   ""
+  ]
+ ],
+ "Rungenhagens Vermächtnis (Sing-Akademie)": [
+  [
+   "rund, „RUNGENHAGEN'S VERMAECHTNISS AN DIE SING ACADEMIE“",
+   ""
+  ]
+ ],
+ "Kiew Archiv-Museum": [
+  [
+   "rechteckig, „Державний комітет архівів України …“",
+   "1140058126"
+  ]
+ ],
+ "Kiew Konservatorium": [
+  [
+   "rechteckig, „Киевская ордена Ленина Госконсерватория …“",
+   "114006097X"
+  ]
+ ]
+};
+
+</script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const VOC = {
+  fForm: ['', 'rund', 'oval', 'rechteckig', 'quadratisch', 'achteckig', 'Schild-/Wappenform', 'unregelmäßig', 'sonstige'],
+  fFarbe: ['', 'schwarz', 'blau', 'violett', 'rot', 'rotbraun', 'braun', 'grün', 'farblos (blind)', 'sonstige'],
+  fTechnik: ['Farbstempel', 'Blindprägung', 'Trocken-/Prägestempel', 'Etikett', 'unklar'],
+  fVergleich: ['', 'stimmt überein', 'teilweise', 'widerspricht', 'im Katalog nicht erwähnt'],
+  fSicher: ['sicher', 'wahrscheinlich', 'unsicher']
+};
+const ZUSTAND = ['vollständig', 'verblasst', 'teilweise abgedruckt', 'beschnitten', 'getilgt/gestrichen', 'überdeckt/überstempelt', 'beschädigt'];
+const KEY = 'sa_stempel_abdrucke_v1';
+const S = { obj: null, teil: null, ppn: '', manifestId: '', canvases: [], secs: [], meta: {}, idx: -1, info: null, natW: 0, natH: 0, f: 1, zoom: 1, mode: '', blatt: null, st: null, edit: null, rec: [] };
+const V = typeof VARIANTEN === 'object' ? VARIANTEN : {};
+const BINDUNG = /^(\[Sammel|Einband|Vorderdeckel|Rückdeckel|Deckel|Spiegel|Umschlag|Buchrücken|Rücken|Farbinformation|Farbkeil|Vorsatz|Nachsatz|Schnitt)/i;
+// RISM-ID aus der Signatur: SA 4046 (9) -> 469404609 (gilt für fast alle SA-Signaturen; wird in RISM geprüft)
+const rismIdAus = sig => { const m = String(sig).trim().match(/^SA\s*(\d+)(?:\s*\((\d+)\))?$/i); return m ? '469' + String(m[1]).padStart(4, '0') + String(m[2] || 0).padStart(2, '0') : ''; };
+const basisSig = sig => String(sig).replace(/\s*\(\d+\)\s*$/, '').trim();
+function gndStempel(st, va) {
+  const vs = V[st];
+  if (vs) { const hit = vs.find(v => v[0] === va); if (hit) return hit[1]; if (vs.length > 1) return ''; }
+  return (REG[st] || ['', ''])[1];
+}
+function fillVarianten(st) { $('dlVariante').innerHTML = (V[st] || []).map(v => `<option value="${esc(v[0])}">`).join(''); }
+
+// ---------- Hilfen ----------
+const expand = u => u.startsWith('R:') ? 'http://resolver.staatsbibliothek-berlin.de/' + u.slice(2) : u.startsWith('M:') ? 'https://content.staatsbibliothek-berlin.de/dc/' + u.slice(2) : u;
+function parsePPN(s) {
+  s = (s || '').trim();
+  const m = s.match(/PPN\s*([0-9]+[0-9Xx]?)/i) || s.match(/\/dc\/(?:PPN)?([0-9]+[0-9Xx]?)\/manifest/i) || s.match(/^([0-9]{6,12}[0-9Xx]?)$/);
+  return m ? m[1].toUpperCase() : '';
+}
+const num = s => { const v = parseFloat(String(s || '').replace(',', '.')); return isFinite(v) && v > 0 ? v : 0; };
+function parseFormat(f) {
+  const m = String(f || '').match(/(\d+(?:[.,]\d+)?)\s*(?:\(\d+(?:[.,]\d+)?\s*\))?\s*(?:cm)?\s*x\s*(\d+(?:[.,]\d+)?)/i);
+  return m ? [m[1].replace('.', ','), m[2].replace('.', ',')] : ['', ''];
+}
+const val = v => Array.isArray(v) ? v.map(val).filter(Boolean).join(' | ') : (v && typeof v === 'object') ? (v['@value'] ?? '') : (v ?? '');
+const pad = (n, l = 3) => String(n).padStart(l, '0');
+const slug = s => String(s).normalize('NFC').replace(/[^0-9A-Za-zÄÖÜäöüß]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
+const uuid = () => (crypto.randomUUID ? crypto.randomUUID() : 'id-' + Date.now() + '-' + Math.random().toString(16).slice(2));
+const today = () => { const d = new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1, 2) + '-' + pad(d.getDate(), 2); };
+function status(t, ok) { $('status').textContent = t || ''; $('status').style.color = ok ? '#1a7f37' : 'var(--acc)'; }
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S.rec)); } catch (e) { status('Speichern im Browser nicht möglich – bitte „Sicherung (JSON)“ herunterladen.'); } }
+function load() { try { S.rec = JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { S.rec = []; } try { $('fBearb').value = localStorage.getItem(KEY + '_bearb') || 'Maria Bogdanovich'; } catch (e) { $('fBearb').value = 'Maria Bogdanovich'; } }
+function download(name, text, type) {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([text], { type }));
+  a.download = name; document.body.appendChild(a); a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+}
+
+// ---------- Auswahl ----------
+function fillSelects() {
+  const cnt = {};
+  ROWS.forEach(r => cnt[r[0]] = (cnt[r[0]] || 0) + 1);
+  $('fStempel').innerHTML = '<option value="">– alle Stempel –</option>' + Object.keys(REG).map(k => `<option value="${esc(k)}">${esc(k)} (${cnt[k] || 0})</option>`).join('');
+  $('dlStempel').innerHTML = Object.keys(REG).map(k => `<option value="${esc(k)}">`).join('');
+  for (const [id, list] of Object.entries(VOC)) $(id).innerHTML = list.map(v => `<option value="${esc(v)}">${esc(v || '–')}</option>`).join('');
+  $('fZustand').innerHTML = ZUSTAND.map((z, i) => `<label><input type="checkbox" id="z${i}" value="${esc(z)}">${esc(z)}</label>`).join('');
+}
+function renderListe() {
+  const st = $('fStempel').value, q = $('fSuche').value.trim().toLowerCase(), voll = $('fNurVoll').checked;
+  const rows = ROWS.map((r, i) => [r, i]).filter(([r]) => (!st || r[0] === st) && (!q || r[1].toLowerCase().includes(q)) && (!voll || r[4] === 'Digitalisat'));
+  const done = {};
+  S.rec.forEach(r => { const k = r.signatur + '|' + r.stempel; if (r.befund === 'nicht gefunden') done[k] = done[k] || ' – nicht gefunden'; else done[k] = ' ✓'; });
+  $('liste').innerHTML = rows.map(([r, i]) => `<button data-i="${i}" class="${S.obj === i ? 'sel' : ''}"><b>${esc(r[1])}</b> <span class="badge b-${esc(r[4])}">${esc(r[4])}</span>${done[r[1] + '|' + r[0]] || ''}<span class="k">${esc(r[0])} · ${esc(r[6])}</span></button>`).join('') || '<div class="mut" style="padding:8px">Keine Objekte.</div>';
+}
+function waehleObjekt(i) {
+  if (S.dirty && !confirm('Ungespeicherte Änderungen im Formular verwerfen?')) return;
+  S.dirty = false;
+  S.obj = i; const r = ROWS[i];
+  const [h, b] = parseFormat(r[5]);
+  $('fH').value = h; $('fB').value = b; $('fmtQuelle').textContent = r[5] ? 'aus 300$c: ' + r[5] : 'kein Format in RISM';
+  $('fSt').value = r[0]; fillVarianten(r[0]);
+  S.teil = { sig: r[1], rism: r[2], katalog: r[6], format: r[5] }; $('fSig').value = r[1]; $('sigInfo').textContent = '';
+  const hint = r[4] === 'Schriftprobe' ? '<div class="mut">Nur Schriftprobe: wenige Seiten, der Stempel ist vielleicht nicht abgebildet.</div>' : r[4] === 'Sammelband' ? '<div class="mut">Digitalisat des ganzen Sammelbands. Liegt der Stempel in einem anderen Teil, die Signatur unten anpassen (Vorschlag erscheint unter der Seitenauswahl).</div>' : '';
+  $('objekt').innerHTML = `<b>${esc(r[1])}</b> <span class="badge b-${esc(r[4])}">${esc(r[4])}</span>
+    <div id="katalog">${esc(r[6])}</div>${hint}
+    <div class="row"><a href="${esc(expand(r[3]))}" target="_blank" rel="noopener">Digitalisat öffnen</a> · <a href="https://rism.online/sources/${esc(r[2])}" target="_blank" rel="noopener">RISM</a></div>`;
+  const p = parsePPN(r[3].startsWith('M:') ? expand(r[3]) : '');
+  if (p) { $('fPPN').value = 'PPN' + p; ladeManifest(); }
+  renderListe();
+}
+// Signatur eines anderen Teils übernehmen und in RISM prüfen
+async function pruefeSig() {
+  const sig = $('fSig').value.trim().replace(/\s+/g, ' ');
+  if (!sig) return;
+  $('fSig').value = sig;
+  const zeile = ROWS.find(x => x[1] === sig);
+  if (zeile) S.teil = { sig, rism: zeile[2], katalog: zeile[6], format: zeile[5] };
+  else S.teil = { sig, rism: rismIdAus(sig), katalog: '', format: '' };
+  if (!S.teil.rism) { $('sigInfo').textContent = 'Keine RISM-ID ableitbar. Wird ohne RISM-Verknüpfung gespeichert.'; return; }
+  $('sigInfo').textContent = 'Prüfe in RISM …';
+  try {
+    const j = await fetch('https://rism.online/sources/' + S.teil.rism, { headers: { Accept: 'application/ld+json' } }).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+    const lab = val((j.label || {}).de || (j.label || {}).en || '');
+    const texte = new Set();
+    (function lauf(o) { if (typeof o === 'string') { if (/stempel|stamp|possessor/i.test(o) && o.length < 600) texte.add(o.trim()); } else if (o && typeof o === 'object') Object.values(o).forEach(lauf); })([j.contents, j.referencesNotes, j.exemplars, j.notes]);
+    const fm = JSON.stringify(j.materialGroups || {}).match(/\d+(?:,\d+)?\s*x\s*\d+(?:,\d+)?\s*cm/);
+    if (!zeile) { S.teil.katalog = [...texte].join(' || '); S.teil.format = fm ? '[01] ' + fm[0] : ''; }
+    const [h, b] = parseFormat(S.teil.format); if (h) { $('fH').value = h; $('fB').value = b; $('fmtQuelle').textContent = 'aus 300$c: ' + S.teil.format; }
+    const passt = lab.includes(sig);
+    $('sigInfo').innerHTML = `${passt ? '✓' : '⚠ Signatur passt nicht zur RISM-ID'} RISM: <a href="https://rism.online/sources/${esc(S.teil.rism)}" target="_blank" rel="noopener">${esc(lab)}</a><br>Katalog zum Stempel: ${esc(S.teil.katalog || '– (kein Stempel vermerkt)')}`;
+  } catch (e) { $('sigInfo').textContent = 'RISM nicht erreichbar (' + e.message + '). RISM-ID ' + S.teil.rism + ' wird trotzdem gespeichert.'; }
+}
+// Vorschlag: welcher Teil eines Sammelbands gehört zur aktuellen Seite (nach der Reihenfolge der Abschnitte im Digitalisat)
+function teilHinweis() {
+  const el = $('teilHinweis'), c = S.canvases[S.idx], r = S.obj != null ? ROWS[S.obj] : null;
+  el.innerHTML = '';
+  if (!c || !r || !/\(\d+\)\s*$/.test(r[1]) || c.secNr == null) return;
+  const vorschlag = basisSig(r[1]) + ' (' + c.secNr + ')';
+  if (vorschlag === $('fSig').value.trim()) { el.textContent = `Abschnitt ${c.secNr} von ${S.secs.length} – passt zur Signatur.`; return; }
+  el.innerHTML = `Abschnitt ${c.secNr} von ${S.secs.length}: „${esc(S.secs[c.secNr - 1])}“ → Vorschlag <b>${esc(vorschlag)}</b> <button id="bTeil">übernehmen</button>`;
+  $('bTeil').onclick = () => { $('fSig').value = vorschlag; pruefeSig(); teilHinweis(); };
+}
+
+// ---------- IIIF ----------
+async function ladeManifest(start = 0) {
+  const ppn = parsePPN($('fPPN').value);
+  if (!ppn) { status('Keine PPN erkannt. Bitte die Adresse der Werkansicht mit „PPN…“ einfügen.'); return; }
+  status('Lade Manifest …', true);
+  try {
+    const url = `https://content.staatsbibliothek-berlin.de/dc/PPN${ppn}/manifest`;
+    const m = await fetch(url).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+    const sec = {}, secNr = {}, alle = ((m.sequences || [])[0]?.canvases || []).length;
+    S.secs = [];
+    (m.structures || []).forEach(rg => {
+      const cs = rg.canvases || [], lab = val(rg.label);
+      cs.forEach(c => sec[c] = lab);
+      // Unterabschnitte (alle Seiten schon einem Abschnitt zugeordnet) zählen nicht als eigener Teil
+      if (cs.length && cs.length < alle && !BINDUNG.test(lab.trim()) && !cs.every(c => secNr[c] != null)) { S.secs.push(lab); cs.forEach(c => secNr[c] = S.secs.length); }
+    });
+    S.ppn = ppn; S.manifestId = url;
+    S.canvases = ((m.sequences || [])[0]?.canvases || []).map((c, i) => {
+      const svc = c.images?.[0]?.resource?.service; const sid = Array.isArray(svc) ? svc[0]['@id'] : svc?.['@id'];
+      return { i, id: c['@id'], label: val(c.label).trim(), w: c.width, h: c.height, service: sid, sec: sec[c['@id']] || '', secNr: secNr[c['@id']] ?? null };
+    });
+    S.meta = {}; (m.metadata || []).forEach(x => S.meta[val(x.label)] = val(x.value));
+    $('manifest').innerHTML = `<div><b>${esc(val(m.label)).slice(0, 160)}</b></div><div>Signatur: ${esc(S.meta['Signatur'] || '–')}</div><div>Lizenz: ${esc(S.meta['Lizenz'] || '–')}</div>`;
+    $('fSeite').innerHTML = S.canvases.map(c => `<option value="${c.i}">${esc(c.label)}${c.sec ? ' — ' + esc(c.sec).slice(0, 50) : ''}</option>`).join('');
+    status(`${S.canvases.length} Seiten geladen.`, true);
+    return zeigeSeite(start);
+  } catch (e) { status('Manifest nicht geladen (' + e.message + '). PPN prüfen.'); }
+}
+async function zeigeSeite(i) {
+  if (!S.canvases.length) return;
+  i = Number.isFinite(+i) ? +i : 0;
+  i = Math.max(0, Math.min(S.canvases.length - 1, i));
+  const tok = S.tok = (S.tok || 0) + 1;
+  S.idx = i; $('fSeite').value = i; S.blatt = null; S.st = null; S.edit = null; $('editInfo').textContent = '';
+  const c = S.canvases[i];
+  status('Lade Seite …', true);
+  try {
+    const info = await fetch(c.service + '/info.json').then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+    if (tok !== S.tok) return;
+    S.info = info;
+    S.base = String(info['@id'] || c.service).replace(/\/$/, '');
+    const w = Math.min(2000, S.info.width);
+    const img = $('img');
+    img.onload = () => { S.natW = img.naturalWidth; S.natH = img.naturalHeight; S.f = S.info.width / S.natW; fit(); status('', true); };
+    img.onerror = () => status('Bild nicht geladen (evtl. zu viele Anfragen). Kurz warten und erneut wählen.');
+    img.src = S.base + (w < S.info.width ? `/full/${w},/0/default.jpg` : '/full/full/0/default.jpg');
+  } catch (e) { status('Seite nicht geladen (' + e.message + ').'); }
+  calc(); teilHinweis();
+}
+
+// ---------- Anzeige und Zeichnen ----------
+function fit() { const b = $('bild'); if (S.natW) setZoom(Math.min((b.clientWidth - 20) / S.natW, (b.clientHeight - 20) / S.natH)); }
+function setZoom(z) { S.zoom = Math.max(0.05, Math.min(4, z)); $('img').style.width = S.natW * S.zoom + 'px'; $('zInfo').textContent = Math.round(S.zoom * 100) + ' %'; boxes(); }
+function boxes() {
+  [...$('wrap').querySelectorAll('.box')].forEach(b => b.remove());
+  const k = S.zoom / S.f, add = (r, cls) => { if (!r) return; const d = document.createElement('div'); d.className = 'box ' + cls; Object.assign(d.style, { left: r.x * k + 'px', top: r.y * k + 'px', width: r.w * k + 'px', height: r.h * k + 'px' }); $('wrap').appendChild(d); };
+  const c = S.canvases[S.idx];
+  if (c) S.rec.filter(r => r.canvas === c.id && r.id !== S.edit).forEach(r => add(r, 'alt'));
+  add(S.blatt, 'blatt'); add(S.st, 'st');
+  // Beschriftung direkt am Bild: Blatt und Größe des Stempels
+  const lab = (cls, text) => { const d = $('wrap').querySelector('.box.' + cls); if (!d) return; const s = document.createElement('span'); s.className = 'lab'; s.textContent = text; d.appendChild(s); };
+  if (S.blatt) lab('blatt', 'Blatt');
+  if (S.st && S.info) { const m = messung(), H = num($('fH').value), B = num($('fB').value);
+    lab('st', m.mm_b ? 'ca. ' + m.mm_b.replace('.', ',') + ' × ' + m.mm_h.replace('.', ',') + ' mm' : !S.blatt ? 'Größe: Blatt markieren' : (!H || !B) ? 'Größe: Blattformat (cm) eintragen' : 'Größe: –'); }
+}
+function setMode(m) { S.mode = S.mode === m ? '' : m; $('mBlatt').classList.toggle('on', S.mode === 'blatt'); $('mStempel').classList.toggle('on', S.mode === 'st'); $('bild').style.cursor = S.mode ? 'crosshair' : 'grab'; }
+let drag = null;
+function pt(e) { const r = $('img').getBoundingClientRect(); return { x: (e.clientX - r.left) / S.zoom * S.f, y: (e.clientY - r.top) / S.zoom * S.f }; }
+$('bild').addEventListener('pointerdown', e => {
+  if (!S.natW) return;
+  try { $('bild').setPointerCapture(e.pointerId); } catch (_) {}
+  if (S.mode) { const p = pt(e); drag = { mode: S.mode, x0: p.x, y0: p.y }; }
+  else drag = { pan: true, sx: e.clientX, sy: e.clientY, l: $('bild').scrollLeft, t: $('bild').scrollTop };
+});
+$('bild').addEventListener('pointermove', e => {
+  if (!drag) return;
+  if (drag.pan) { $('bild').scrollLeft = drag.l - (e.clientX - drag.sx); $('bild').scrollTop = drag.t - (e.clientY - drag.sy); return; }
+  const p = pt(e), W = S.info.width, H = S.info.height;
+  const x1 = Math.max(0, Math.min(W, Math.min(drag.x0, p.x))), y1 = Math.max(0, Math.min(H, Math.min(drag.y0, p.y)));
+  const x2 = Math.max(0, Math.min(W, Math.max(drag.x0, p.x))), y2 = Math.max(0, Math.min(H, Math.max(drag.y0, p.y)));
+  const r = { x: Math.round(x1), y: Math.round(y1), w: Math.round(x2 - x1), h: Math.round(y2 - y1) };
+  if (drag.mode === 'blatt') S.blatt = r; else S.st = r;
+  boxes();
+});
+$('bild').addEventListener('pointerup', () => {
+  if (drag && !drag.pan) { const r = drag.mode === 'blatt' ? S.blatt : S.st; if (r && (r.w < 5 || r.h < 5)) { if (drag.mode === 'blatt') S.blatt = null; else S.st = null; } setMode(''); boxes(); calc(); }
+  drag = null;
+});
+$('bild').addEventListener('wheel', e => { if (e.ctrlKey) { e.preventDefault(); setZoom(S.zoom * (e.deltaY < 0 ? 1.15 : 1 / 1.15)); } }, { passive: false });
+
+// ---------- Berechnung ----------
+function regionURL(r, rand) {
+  const c = S.canvases[S.idx]; if (!c || !r) return '';
+  let { x, y, w, h } = r;
+  if (rand) { const dx = Math.round(w * rand), dy = Math.round(h * rand); x = Math.max(0, x - dx); y = Math.max(0, y - dy); w = Math.min(S.info.width - x, w + 2 * dx); h = Math.min(S.info.height - y, h + 2 * dy); }
+  return `${S.base}/${x},${y},${w},${h}/full/0/default.jpg`;
+}
+function messung() {
+  const r = S.st, b = S.blatt, H = num($('fH').value), B = num($('fB').value);
+  const out = { mm_b: '', mm_h: '', verh: r ? (r.w / r.h).toFixed(2) : '', abw: '', massstab: '', pos: '' };
+  if (r) {
+    const ref = b || { x: 0, y: 0, w: S.info.width, h: S.info.height };
+    const cx = (r.x + r.w / 2 - ref.x) / ref.w, cy = (r.y + r.h / 2 - ref.y) / ref.h;
+    const v = cy < 1 / 3 ? 'oben' : cy < 2 / 3 ? 'Mitte' : 'unten', hz = cx < 1 / 3 ? 'links' : cx < 2 / 3 ? 'Mitte' : 'rechts';
+    out.pos = v === 'Mitte' && hz === 'Mitte' ? 'Mitte' : v + ' ' + hz;
+  }
+  if (r && b && H && B) {
+    const sH = H * 10 / b.h, sB = B * 10 / b.w, s = (sH + sB) / 2;
+    out.mm_b = (r.w * s).toFixed(1); out.mm_h = (r.h * s).toFixed(1);
+    out.abw = (Math.abs(sH - sB) / s * 100).toFixed(1); out.massstab = (s * 1000).toFixed(1);
+  }
+  return out;
+}
+// Hoch/Quer: Blattformat immer so ausrichten wie das markierte Blatt im Bild
+function richteFormat() {
+  const b = S.blatt, H = num($('fH').value), B = num($('fB').value);
+  if (b && H && B && H !== B && (H > B) !== (b.h > b.w)) { const h = $('fH').value; $('fH').value = $('fB').value; $('fB').value = h; S.dirty = true;
+    status('Blattformat an das markierte Blatt angepasst: Höhe ' + $('fH').value + ' cm, Breite ' + $('fB').value + ' cm.', true); return true; }
+  return false;
+}
+function calc() {
+  richteFormat();
+  if (!S.st) { $('calc').innerHTML = S.blatt ? 'Blatt markiert. Jetzt den Stempel markieren.' : 'Noch kein Stempel markiert. Für die Größe zuerst das Blatt markieren.'; return; }
+  const m = messung();
+  $('calc').innerHTML = `<div>Region (px): <b>${S.st.x}, ${S.st.y}, ${S.st.w} × ${S.st.h}</b></div>
+    <div>Größe: <b>${m.mm_b ? 'ca. ' + m.mm_b.replace('.', ',') + ' × ' + m.mm_h.replace('.', ',') + ' mm' : !S.blatt ? '– zuerst das Blatt markieren' : (!num($('fH').value) || !num($('fB').value)) ? '– kein Blattformat: Höhe und Breite des Blatts in cm eintragen (z. B. am Original gemessen)' : '–'}</b></div>
+    <div>Verhältnis B/H: <b>${m.verh.replace('.', ',')}</b> · Lage: <b>${esc(m.pos)}</b></div>
+    ${m.abw ? `<div>Maßstab: ${m.massstab.replace('.', ',')} µm/px · Abweichung Höhe/Breite: <b>${m.abw.replace('.', ',')} %</b>${+m.abw > 8 ? ' – Format passt schlecht zum Blatt (Hoch/Quer vertauscht? anderes Blatt?)' : ''}</div>` : ''}
+    <div><a href="${esc(regionURL(S.st, 0.15))}" target="_blank" rel="noopener">Ausschnitt ansehen</a></div>`;
+}
+
+// ---------- Speichern ----------
+function formWerte() {
+  return {
+    stempel: $('fSt').value.trim(), variante: $('fVariante').value.trim(), lesung: $('fLesung').value.trim(), vermerk: $('fVermerk').value.trim(), form: $('fForm').value, farbe: $('fFarbe').value, technik: $('fTechnik').value,
+    motiv: $('fMotiv').value.trim(), zustand: ZUSTAND.filter((z, i) => $('z' + i).checked).join('; '), vergleich: $('fVergleich').value,
+    kommentar: $('fKommentar').value.trim(), sicherheit: $('fSicher').value, format_h: $('fH').value.trim(), format_b: $('fB').value.trim(), bearbeitet: $('fBearb').value.trim()
+  };
+}
+function leeren() {
+  ['fVariante', 'fLesung', 'fVermerk', 'fMotiv', 'fKommentar'].forEach(id => $(id).value = '');
+  ['fForm', 'fFarbe', 'fVergleich'].forEach(id => $(id).selectedIndex = 0);
+  $('fTechnik').selectedIndex = 0; $('fSicher').selectedIndex = 0;
+  ZUSTAND.forEach((z, i) => $('z' + i).checked = false);
+  S.st = null; S.edit = null; S.dirty = false; $('editInfo').textContent = ''; boxes(); calc();
+}
+function speichern() {
+  const c = S.canvases[S.idx];
+  if (!c || !S.st) { status('Bitte erst einen Stempel auf einer Seite markieren.'); return; }
+  const f = formWerte();
+  if (!f.stempel) { status('Bitte den Stempel angeben.'); return; }
+  const r = S.obj != null ? ROWS[S.obj] : null, m = messung(), reg = REG[f.stempel] || ['', ''], alt = S.edit ? S.rec.find(x => x.id === S.edit) : null;
+  const t = S.teil || (r ? { sig: r[1], rism: r[2], katalog: r[6], format: r[5] } : { sig: S.meta['Signatur'] || '', rism: '', katalog: '', format: '' });
+  const sig = t.sig;
+  const n = S.rec.filter(x => x.signatur === sig && x.seite_nr === c.i + 1 && x.id !== S.edit).length + 1;
+  const rec = Object.assign({
+    id: S.edit || uuid(), befund: 'Abdruck', signatur: sig, rism_id: t.rism, katalog: t.katalog, format_rism: t.format, ebene: r ? r[4] : (alt?.ebene || ''),
+    gnd_besitzer: reg[0], gnd_stempel: gndStempel(f.stempel, f.variante), ppn: 'PPN' + S.ppn, manifest: S.manifestId, canvas: c.id, canvas_w: c.w, canvas_h: c.h,
+    service: c.service, bild_w: S.info.width, bild_h: S.info.height, seite_nr: c.i + 1, seite: c.label, abschnitt: c.sec,
+    x: S.st.x, y: S.st.y, w: S.st.w, h: S.st.h,
+    blatt_x: S.blatt ? S.blatt.x : '', blatt_y: S.blatt ? S.blatt.y : '', blatt_w: S.blatt ? S.blatt.w : '', blatt_h: S.blatt ? S.blatt.h : '',
+    mm_b: m.mm_b, mm_h: m.mm_h, verhaeltnis: m.verh, abweichung_pct: m.abw, lage: m.pos,
+    url_ausschnitt: regionURL(S.st, 0.15), url_exakt: regionURL(S.st, 0), url_seite: S.base + '/full/full/0/default.jpg', bildserver: S.base,
+    lizenz: S.meta['Lizenz'] || '', datei: (alt && alt.datei && alt.signatur === sig && alt.stempel === f.stempel) ? alt.datei : slug(sig) + '_s' + pad(c.i + 1) + '_' + slug(f.stempel.split(/[,(]/)[0]) + (n > 1 ? '_' + n : ''),
+    erfasst: (S.edit && S.rec.find(x => x.id === S.edit)?.erfasst) || today()
+  }, f);
+  const k = S.rec.findIndex(x => x.id === rec.id);
+  if (k >= 0) S.rec[k] = rec; else S.rec.push(rec);
+  try { localStorage.setItem(KEY + '_bearb', f.bearbeitet); } catch (e) {}
+  save(); tabelle(); renderListe(); S.dirty = false;
+  if (alt) { S.edit = rec.id; $('editInfo').textContent = 'Gespeichert ✓ ' + rec.datei + ' – das Formular bleibt offen, weitere Änderungen mit „Speichern“.'; } else leeren();
+  status('Gespeichert: ' + rec.datei + (rec.kommentar ? ' · Kommentar: „' + rec.kommentar.slice(0, 60) + (rec.kommentar.length > 60 ? '…' : '') + '“' : ''), true); const bs = $('bSpeichern'); bs.classList.remove('blink'); void bs.offsetWidth; bs.classList.add('blink');
+}
+// Stempel im Digitalisat nicht gefunden: Datensatz ohne Rechteck, geprüfte Seiten im Kommentar
+function nichtGefunden() {
+  const r = S.obj != null ? ROWS[S.obj] : null, f = formWerte(), alt = S.edit ? S.rec.find(x => x.id === S.edit) : null;
+  const t = S.teil || (r ? { sig: r[1], rism: r[2], katalog: r[6], format: r[5] } : null);
+  if (!t || !t.sig) { status('Bitte erst ein Objekt wählen.'); return; }
+  if (!f.stempel) { status('Bitte den Stempel angeben.'); return; }
+  if (!f.kommentar) { status('Bitte im Kommentar notieren, welche Seiten geprüft wurden (z. B. „alle Seiten“, „1r–10v“).'); return; }
+  const reg = REG[f.stempel] || ['', ''];
+  const rec = Object.assign({
+    id: S.edit || uuid(), befund: 'nicht gefunden', signatur: t.sig, rism_id: t.rism, katalog: t.katalog, format_rism: t.format, ebene: r ? r[4] : (alt?.ebene || ''),
+    gnd_besitzer: reg[0], gnd_stempel: gndStempel(f.stempel, f.variante), ppn: S.ppn ? 'PPN' + S.ppn : '', manifest: S.manifestId, canvas: '', canvas_w: '', canvas_h: '',
+    service: '', bild_w: '', bild_h: '', seite_nr: '', seite: '', abschnitt: '', x: '', y: '', w: '', h: '', blatt_x: '', blatt_y: '', blatt_w: '', blatt_h: '',
+    mm_b: '', mm_h: '', verhaeltnis: '', abweichung_pct: '', lage: '', url_ausschnitt: '', url_exakt: '', url_seite: '', bildserver: '', lizenz: S.meta['Lizenz'] || '',
+    datei: slug(t.sig) + '_' + slug(f.stempel.split(/[,(]/)[0]) + '_nicht-gefunden', erfasst: alt?.erfasst || today()
+  }, f);
+  const k = S.rec.findIndex(x => x.id === rec.id);
+  if (k >= 0) S.rec[k] = rec; else S.rec.push(rec);
+  save(); tabelle(); renderListe(); leeren(); status('Als „nicht gefunden“ gespeichert: ' + t.sig, true);
+}
+function bearbeiten(id) {
+  const r = S.rec.find(x => x.id === id); if (!r) return;
+  if (S.dirty && !confirm('Ungespeicherte Änderungen im Formular verwerfen?')) return;
+  const nicht = r.befund === 'nicht gefunden' || r.x === '' || r.x == null;
+  // 1. Formular SOFORT füllen – danach wird es nicht mehr überschrieben, auch wenn die Seite noch lädt
+  S.teil = { sig: r.signatur, rism: r.rism_id, katalog: r.katalog, format: r.format_rism }; $('fSig').value = r.signatur; $('sigInfo').textContent = '';
+  $('fSt').value = r.stempel; fillVarianten(r.stempel); $('fVariante').value = r.variante || ''; $('fLesung').value = r.lesung; $('fVermerk').value = r.vermerk || '';
+  $('fForm').value = r.form; $('fFarbe').value = r.farbe; $('fTechnik').value = r.technik; $('fMotiv').value = r.motiv;
+  ZUSTAND.forEach((z, i) => $('z' + i).checked = (r.zustand || '').split('; ').includes(z)); $('fVergleich').value = r.vergleich; $('fKommentar').value = r.kommentar; $('fSicher').value = r.sicherheit;
+  $('fH').value = r.format_h; $('fB').value = r.format_b; $('fmtQuelle').textContent = r.format_rism ? 'aus 300$c: ' + r.format_rism : 'kein Format in RISM';
+  S.dirty = false;
+  const sperren = an => { $('bSpeichern').disabled = an; $('bNicht').disabled = an; };
+  // 2. Rechtecke erst setzen, wenn die Seite geladen ist
+  const fertig = () => { S.edit = id; S.st = nicht ? null : { x: r.x, y: r.y, w: r.w, h: r.h }; S.blatt = !nicht && r.blatt_w !== '' && r.blatt_w != null ? { x: +r.blatt_x, y: +r.blatt_y, w: +r.blatt_w, h: +r.blatt_h } : null;
+    sperren(false); $('editInfo').textContent = 'Bearbeite ' + r.datei + (nicht ? ' (nicht gefunden) – „nicht gefunden“ überschreibt.' : ' – Speichern überschreibt.'); boxes(); calc(); teilHinweis(); };
+  let oi = ROWS.findIndex(x => x[1] === r.signatur && x[0] === r.stempel);
+  if (oi < 0) oi = ROWS.findIndex(x => basisSig(x[1]) === basisSig(r.signatur) && x[0] === r.stempel);
+  if (oi >= 0 && S.obj !== oi) { S.obj = oi; renderListe(); }
+  if (nicht || !r.ppn) { fertig(); return; }
+  const laden = S.ppn !== r.ppn.replace('PPN', '') ? (($('fPPN').value = r.ppn), ladeManifest(r.seite_nr - 1)) : S.idx !== r.seite_nr - 1 ? zeigeSeite(r.seite_nr - 1) : null;
+  if (!laden) { fertig(); return; }
+  sperren(true); $('editInfo').textContent = 'Seite wird geladen … gleich kann gespeichert werden. Eingaben im Formular bleiben erhalten.';
+  laden.then(() => { const c = S.canvases[S.idx]; if (c && c.id === r.canvas) fertig(); else { sperren(false); status('Seite des Abdrucks nicht geladen. Bitte „bearbeiten“ noch einmal drücken – das Formular bleibt.'); } })
+       .catch(() => { sperren(false); status('Seite nicht geladen. Bitte „bearbeiten“ noch einmal drücken.'); });
+}
+function tabelle() {
+  $('nAbdr').textContent = S.rec.length;
+  $('tbody').innerHTML = S.rec.map(r => `<tr><td>${esc(r.signatur)}</td><td>${r.befund === 'nicht gefunden' ? '<b>nicht gefunden</b>' : esc(r.seite)}</td><td>${esc(r.stempel)}${r.variante ? '<br><span class="mut">' + esc(r.variante) + '</span>' : ''}</td><td>${esc(r.lesung)}${r.vermerk ? '<br><span class="mut">Vermerk: ' + esc(r.vermerk) + '</span>' : ''}${r.kommentar ? '<br><span class="mut">Kommentar: ' + esc(r.kommentar) + '</span>' : ''}</td>
+    <td>${r.mm_b ? esc(String(r.mm_b).replace('.', ',') + ' × ' + String(r.mm_h).replace('.', ',')) : (r.befund === 'nicht gefunden' ? '–' : (r.blatt_w === '' || r.blatt_w == null ? '<span class="mut">Blatt fehlt</span>' : '–'))}${r.format_h ? '<br><span class="mut">Blatt ' + esc(r.format_h) + ' × ' + esc(r.format_b) + '</span>' : '<br><span class="mut">kein Blattformat</span>'}</td><td>${esc(r.vergleich)}</td>
+    <td>${r.url_ausschnitt ? `<a href="${esc(r.url_ausschnitt)}" target="_blank" rel="noopener">ansehen</a>` : '–'}</td>
+    <td class="row"><button data-e="${esc(r.id)}">bearbeiten</button><button data-d="${esc(r.id)}">löschen</button></td></tr>`).join('');
+}
+
+// ---------- Export ----------
+const SP = ['id', 'befund', 'datei', 'signatur', 'rism_id', 'stempel', 'variante', 'gnd_besitzer', 'gnd_stempel', 'lesung', 'vermerk', 'form', 'farbe', 'technik', 'motiv', 'zustand', 'lage', 'mm_b', 'mm_h', 'verhaeltnis', 'abweichung_pct', 'format_h', 'format_b', 'format_rism', 'vergleich', 'katalog', 'kommentar', 'sicherheit', 'bearbeitet', 'erfasst', 'ebene', 'ppn', 'seite_nr', 'seite', 'abschnitt', 'x', 'y', 'w', 'h', 'blatt_x', 'blatt_y', 'blatt_w', 'blatt_h', 'bild_w', 'bild_h', 'url_ausschnitt', 'url_exakt', 'url_seite', 'manifest', 'canvas', 'lizenz'];
+function csv() {
+  const q = v => { const s = String(v ?? ''); return /[;"\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+  return '\ufeff' + [SP.join(';')].concat(S.rec.map(r => SP.map(k => q(r[k])).join(';'))).join('\r\n');
+}
+function annotationen() {
+  const gnd = id => 'https://d-nb.info/gnd/' + id;
+  const items = S.rec.filter(r => r.befund !== 'nicht gefunden' && r.x !== '' && r.x != null).map(r => {
+    const kx = r.canvas_w ? r.canvas_w / r.bild_w : 1, ky = r.canvas_h ? r.canvas_h / r.bild_h : 1;
+    const body = [{ type: 'TextualBody', purpose: 'tagging', value: r.stempel, language: 'de' }];
+    if (r.variante) body.push({ type: 'TextualBody', purpose: 'classifying', value: 'Stempelform: ' + r.variante, language: 'de' });
+    if (r.gnd_stempel) body.push({ type: 'SpecificResource', purpose: 'identifying', source: gnd(r.gnd_stempel) });
+    if (r.gnd_besitzer) r.gnd_besitzer.split(/\s*\|\|\s*/).forEach(g => body.push({ type: 'SpecificResource', purpose: 'linking', source: gnd(g) }));
+    if (r.lesung) body.push({ type: 'TextualBody', purpose: 'transcribing', value: r.lesung });
+    if (r.vermerk) body.push({ type: 'TextualBody', purpose: 'describing', value: 'Handschriftlicher Vermerk neben dem Stempel: ' + r.vermerk, language: 'de' });
+    const besch = [r.form && 'Form: ' + r.form, r.farbe && 'Farbe: ' + r.farbe, r.technik && 'Technik: ' + r.technik, r.motiv && 'Motiv: ' + r.motiv, r.mm_b && `Größe: ca. ${r.mm_b} × ${r.mm_h} mm`, r.lage && 'Lage: ' + r.lage, r.zustand && 'Zustand: ' + r.zustand].filter(Boolean).join('; ');
+    if (besch) body.push({ type: 'TextualBody', purpose: 'describing', value: besch, language: 'de' });
+    body.push({ type: 'TextualBody', purpose: 'assessing', value: `Zuordnung: ${r.sicherheit}` + (r.vergleich ? `; Katalog: ${r.vergleich}` : '') + (r.kommentar ? `; ${r.kommentar}` : ''), language: 'de' });
+    if (r.rism_id) body.push({ type: 'SpecificResource', purpose: 'linking', source: 'https://rism.online/sources/' + r.rism_id });
+    return {
+      id: 'urn:uuid:' + r.id, type: 'Annotation', motivation: ['identifying', 'describing'], created: r.erfasst,
+      creator: { type: 'Person', name: r.bearbeitet }, body,
+      target: [
+        { type: 'SpecificResource', source: r.canvas, partOf: r.manifest, selector: { type: 'FragmentSelector', conformsTo: 'http://www.w3.org/TR/media-frags/', value: `xywh=${Math.round(r.x * kx)},${Math.round(r.y * ky)},${Math.round(r.w * kx)},${Math.round(r.h * ky)}` } },
+        { type: 'SpecificResource', source: r.service, selector: { type: 'ImageApiSelector', region: `${r.x},${r.y},${r.w},${r.h}` } }
+      ]
+    };
+  });
+  return JSON.stringify({ '@context': 'http://www.w3.org/ns/anno.jsonld', type: 'AnnotationPage', label: 'Stempelabdrucke im Archiv der Sing-Akademie zu Berlin', items }, null, 2);
+}
+
+// ---------- Ereignisse ----------
+$('fStempel').onchange = renderListe; $('fSuche').oninput = renderListe; $('fNurVoll').onchange = renderListe;
+$('liste').onclick = e => { const b = e.target.closest('button[data-i]'); if (b) waehleObjekt(+b.dataset.i); };
+$('bLaden').onclick = () => ladeManifest(0); $('fPPN').onkeydown = e => { if (e.key === 'Enter') ladeManifest(); };
+$('fSeite').onchange = () => zeigeSeite(+$('fSeite').value);
+$('bZur').onclick = () => zeigeSeite(S.idx - 1); $('bVor').onclick = () => zeigeSeite(S.idx + 1);
+$('mBlatt').onclick = () => setMode('blatt'); $('mStempel').onclick = () => setMode('st');
+$('zMinus').onclick = () => setZoom(S.zoom / 1.25); $('zPlus').onclick = () => setZoom(S.zoom * 1.25); $('zFit').onclick = fit;
+['fH', 'fB'].forEach(id => $(id).oninput = () => { boxes(); calc(); });
+
+const FORMFELDER = new Set(['fVariante','fLesung','fVermerk','fMotiv','fKommentar','fForm','fFarbe','fTechnik','fVergleich','fSicher','fSt']);
+['input', 'change'].forEach(ev => document.addEventListener(ev, e => { const id = e.target && e.target.id || ''; if (FORMFELDER.has(id) || /^z\d+$/.test(id)) S.dirty = true; }));
+window.addEventListener('beforeunload', e => { if (S.dirty) { e.preventDefault(); e.returnValue = ''; } });
+$('bSpeichern').onclick = speichern; $('bNeu').onclick = leeren; $('bNicht').onclick = nichtGefunden;
+$('bSig').onclick = () => { pruefeSig().then(teilHinweis); }; $('fSig').onkeydown = e => { if (e.key === 'Enter') pruefeSig().then(teilHinweis); };
+$('fSt').oninput = () => fillVarianten($('fSt').value.trim());
+$('tbody').onclick = e => {
+  const d = e.target.closest('button[data-d]'), ed = e.target.closest('button[data-e]');
+  if (d) { if (d.dataset.armed) { S.rec = S.rec.filter(x => x.id !== d.dataset.d); save(); tabelle(); renderListe(); boxes(); } else { d.dataset.armed = 1; d.textContent = 'wirklich?'; setTimeout(() => { if (d.isConnected) { delete d.dataset.armed; d.textContent = 'löschen'; } }, 3000); } }
+  if (ed) bearbeiten(ed.dataset.e);
+};
+$('xCSV').onclick = () => download('SA_Stempel_Abdrucke.csv', csv(), 'text/csv;charset=utf-8');
+$('xAnn').onclick = () => download('SA_Stempel_Annotationen.jsonld', annotationen(), 'application/ld+json');
+$('xSich').onclick = () => download('SA_Stempel_Abdrucke_Sicherung_' + today() + '.json', JSON.stringify(S.rec, null, 1), 'application/json');
+$('xLaden').onchange = async e => {
+  const f = e.target.files[0]; if (!f) return;
+  try {
+    const arr = JSON.parse(await f.text()).filter(r => r && r.id);
+    if (S.rec.length && confirm(`Alle ${S.rec.length} Abdrucke im Browser durch die ${arr.length} Abdrucke der Sicherung ERSETZEN?\n\nOK = ersetzen (z. B. für eine korrigierte Sicherung)\nAbbrechen = nur neue Abdrucke ergänzen`)) {
+      download('SA_Stempel_Abdrucke_vor_Ersetzen_' + today() + '.json', JSON.stringify(S.rec, null, 1), 'application/json');
+      S.rec = arr; save(); tabelle(); renderListe(); boxes(); status(arr.length + ' Abdrucke aus der Sicherung geladen; der alte Stand wurde vorher heruntergeladen.', true);
+    } else {
+      const ids = new Set(S.rec.map(r => r.id)); let n = 0; arr.forEach(r => { if (!ids.has(r.id)) { S.rec.push(r); n++; } }); save(); tabelle(); renderListe(); status(n + ' Abdrucke aus der Sicherung übernommen.', true);
+    }
+  }
+  catch (err) { status('Sicherung nicht lesbar: ' + err.message); }
+  e.target.value = '';
+};
+addEventListener('resize', () => { if (S.natW) boxes(); });
+
+load(); fillSelects(); renderListe(); tabelle(); setMode(''); calc();
+}
+</script>
+</body>
+</html>
